@@ -73,6 +73,8 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- The first rule of freelancing (seths.blog, favorites)
+- gocomics.com (gocomics.com, favorites)
 - The invention that changed reading forever (and it wasn’t the Kindle) (bigthink.com, favorites)
 - Recent Outages Have Economic Causes (schneier.com, favorites)
 - ‘A Scandal at the Center of the Economy’ (daringfireball.net, favorites)
@@ -101,6 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - You’re a Christian and a Buddhist (whether you like it or not) (bigthink.com, favorites)
 - How to Install & Use the Homebrew GUI App on Mac (osxdaily.com, favorites)
 - ‘Modern Day Typographer’ (daringfireball.net, bookmarks)
-- How to Remember a Person’s Name (And What to Do When You Can’t) (artofmanliness.com, favorites)
-- What Every Man Should Keep in His Glove Box (artofmanliness.com, favorites)
 <!-- recent-favorites:end -->
