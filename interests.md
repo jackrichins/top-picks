@@ -73,6 +73,7 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- Warren Buffett Dies at 96 (daringfireball.net, favorites)
 - The first rule of freelancing (seths.blog, favorites)
 - gocomics.com (gocomics.com, favorites)
 - The invention that changed reading forever (and it wasn’t the Kindle) (bigthink.com, favorites)
@@ -102,5 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - 26 New Rules of Digital Etiquette (artofmanliness.com, bookmarks)
 - You’re a Christian and a Buddhist (whether you like it or not) (bigthink.com, favorites)
 - How to Install & Use the Homebrew GUI App on Mac (osxdaily.com, favorites)
-- ‘Modern Day Typographer’ (daringfireball.net, bookmarks)
 <!-- recent-favorites:end -->
