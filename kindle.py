@@ -776,8 +776,14 @@ def build(cfg, picks, out_path, briefing=None):
             front_html.append(f"<li><a href='{fname}'>{html.escape(p['title'])}</a> "
                               f"<span class='meta'>({html.escape(p['feed'])})</span></li>")
             ch = epub.EpubHtml(title=p["title"], file_name=fname, lang="en")
+            # the feed name links to the original page, so highlights can be traced back to it
+            # (kindle_notes.py on Jack's Mac reads this link when it files Kindle highlights in Apple Notes)
+            url = archive_original(p.get("link") or "") or p.get("link") or ""
+            feed = html.escape(p["feed"])
+            if url.startswith(("http://", "https://")):
+                feed = f"<a class='source' href=\"{html.escape(url, quote=True)}\">{feed}</a>"
             ch.content = (f"<h1>{html.escape(p['title'])}</h1>"
-                          f"<p class='meta'>{html.escape(p['feed'])} | {html.escape(sec)}</p>{body}")
+                          f"<p class='meta'>{feed} | {html.escape(sec)}</p>{body}")
             ch.add_item(style)
             for im in images:
                 book.add_item(im)
