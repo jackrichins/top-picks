@@ -73,6 +73,7 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- The Whisky War (cgpgrey.substack.com, favorites)
 - The Internet Needs New Locks. Don't Let NSA Pick Them. (soghoian.net, favorites)
 - Warren Buffett Dies at 96 (daringfireball.net, favorites)
 - The first rule of freelancing (seths.blog, favorites)
@@ -102,5 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - Measuring Human Cryptanalysis Effort (schneier.com, bookmarks)
 - The Second Amendment has a hidden origin story (bigthink.com, bookmarks)
 - 26 New Rules of Digital Etiquette (artofmanliness.com, bookmarks)
-- You’re a Christian and a Buddhist (whether you like it or not) (bigthink.com, favorites)
 <!-- recent-favorites:end -->
