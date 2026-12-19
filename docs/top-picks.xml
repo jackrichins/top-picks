@@ -2,7 +2,438 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
 <title>Top Picks</title><link>https://jackrichins.github.io/top-picks</link>
 <description>The best of my feeds, picked by Claude.</description>
-<lastBuildDate>Fri, 18 Dec 2026 00:17:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:17:09 +0000</lastBuildDate>
+<item>
+<title>Calvin and Hobbes - 2026-12-18</title>
+<link>https://www.gocomics.com/calvinandhobbes/2026/12/18</link>
+<guid isPermaLink="false">5a8f8f759c398139</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Calvin and Hobbes</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-18 Calvin and Hobbes&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
+<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-18</p>
+    <div class="comic-panel" style="margin: 15px 0;">
+        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/ef143e90b42f013fd085005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
+        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
+    </div>
+</div>]]></content:encoded>
+</item>
+<item>
+<title>XKCD: ‘Internet Friends’</title>
+<link>https://daringfireball.net/linked/2026/12/17/xkcd-internet-friends</link>
+<guid isPermaLink="false">80fea948dc83f752</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber calls this xkcd sublime, and xkcd is a favorite source of whimsy. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Randall Munroe’s XKCD is always good, but sometimes utterly sublime. Don’t miss this one. Link: xkcd.com/3338/&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Gruber calls this xkcd sublime, and xkcd is a favorite source of whimsy. (score 8)<p>From <b>Daring Fireball</b>.</p><hr/>
+    <p>By John Gruber</p>
+    <p>WorkOS: Give AI agents their own identity</p>
+    <p>Randall Munroe’s XKCD is always good, but sometimes utterly sublime. Don’t miss this one.</p>
+    <p>★ Thursday, 17 December 2026</p>
+    <p>Display Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
+<link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+<guid isPermaLink="false">13d9f4c53b1a217d</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A real breach at a password manager, with lessons on developer token theft and production code review. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;An attacker used a stolen developer token to push unreviewed code to one of 1Password&amp;#x27;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A real breach at a password manager, with lessons on developer token theft and production code review. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"/>
+    <p>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.</p>
+    <p>The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.</p>
+    <p>The company <a href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html">disclosed the theft on November 25</a> and said an employee's corporate GitHub account had been compromised, but not how. The new reports supply the answer, starting with a fake job interview.</p>
+    <p>The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise. The developer ran it on a personal computer on November 14, and the exercise carried malicious code.</p>
+    <p>From that computer, "our investigation indicates," the attacker crossed an existing SSH connection to the developer's corporate Linux device and took a GitHub token for the company's internal repositories, the technical report says. The Linux machine was running only part of the required security tooling.</p>
+    <p>The token was first used on November 17 to list and copy private repositories, two days before any code shipped. Fake coding tests sent by fake recruiters have been used in <a href="https://thehackernews.com/2026/07/north-korea-linked-hackers-hide.html">earlier campaigns</a> against developers, though the company has not attributed this attack to any group.</p>
+    <p>Merging code at the company required a second person's review. Shipping it did not: tag and release rules were set repository by repository, with gaps, and the deployment pipeline assumed that any release tag pointed to approved code.</p>
+    <p>On November 19, the attacker tagged their own unreviewed commit as a release, and the pipeline built and deployed it. Five pushes produced three live deployments in 21 minutes, all to one backend service.</p>
+    <p>The first malicious version went live at 13:46:49 UTC and wrote its first export files one second later, per the timeline in the company's <a href="https://1password.com/blog/security-incident-technical-analysis-nov-2026">technical analysis</a>. The first files were downloaded via the content delivery network at about 13:53, and responders rolled back the service at 14:11, 24 minutes after the code went live.</p>
+    <p>Revoking the stolen token did not end the intrusion because the attacker had also rewritten workflows on unprotected branches, causing CI runs to log repository secrets.</p>
+    <p>Those logs exposed three GitHub App private keys with write access to code and releases, which the attacker turned to after the revocation, the report says, trying 11 times in two minutes to unsuspend one of the Apps. No later release reached production, and the last trace of the attacker's activity is dated November 26.</p>
+    <p>The attacker has not been identified. The company says several traits of the operation, including its speed, its detailed commit messages, and user agents tied to an AI coding tool called OpenCode, make AI assistance plausible rather than proven.</p>
+    <h3>What Was Taken, and What Was Not</h3>
+    <p>1Password traced the downloads to rows from two database tables, users and file_references, in its U.S. hosting environment. Accounts hosted in its Canadian, European, and other regions were not affected, and not every user record was taken.</p>
+    <p>The user rows held names, email addresses, language settings, account identifiers, and metadata such as permissions and preferences, along with sign-in material: public keys, Secure Remote Password (SRP) parameters, the non-secret format and identifier at the start of a Secret Key, and tokens used in verification emails. The file rows connect item and vault identifiers and carry no file names or contents.</p>
+    <p>The last-sign-in timestamps in the stolen rows stopped updating in early 2023, although the company's <a href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html">November disclosure</a> had listed last sign-in times as among the data taken.</p>
+    <p>The SRP verifier alone cannot sign someone in or read a vault. SRP proves a user's account password and Secret Key without sending either over the network, and neither is ever stored on the company's servers, per its <a href="https://support.1password.com/secure-remote-password/">SRP documentation</a>.</p>
+    <p>In its root cause report, the company writes: "We have concluded that encrypted vaults were not taken." The conclusion rests on its review of access logs, the attacker's activity, and the malicious code itself.</p>
+    <p>Some rows also held tokens from emailed invitation and recovery links. A token alone cannot open an account, the company says, and it has found no evidence of attempts to abuse the flows that use them.</p>
+    <p>Completing an invitation or recovery also requires a single sign-on login or a code sent to the user's email, and those codes were lengthened in November from six digits to ten letters and numbers.</p>
+    <p>A review found no tampering with the web app, the client apps, the browser extensions, the command-line tool, the SCIM Bridge, or software updates, staff wrote in <a href="https://www.1password.community/announcements-52/update-on-a-security-incident-involving-1password-s-backend-systems-customer-vaults-were-not-affected-and-all-vault-contents-remain-secure-26259/index2.html">community responses</a>, and no production code-signing or release keys were exposed.</p>
+    <p>Users do not need to change anything in their accounts under the company's <a href="https://1password.com/blog/update-on-nov-2026-security-incident">November guidance</a>, but should not act on any unexpected invitation or recovery emails; instead, they should open the official app or website directly.</p>
+    <p>The company finished notifying affected customers on December 1. It has not said how many users or organizations are affected.</p>
+    <p>CrowdStrike, the security firm engaged to validate the investigation, was still at work as of yesterday's reports. The company said it has found no evidence so far that contradicts its conclusions and will update the report if that changes.</p>
+    <p>The fixes, set out in the company's <a href="https://1password.com/blog/security-incident-root-cause-remediation-nov-2026">root-cause report</a>, close each gap in turn: inbound remote access to corporate devices, already against company policy, is now blocked by a technical control, and Linux work machines must run the full security stack.</p>
+    <p>In the pipeline, only approved release automation can create release tags, every change needs pull-request approval, and publishing credentials are now issued per job, tied to reviewed code and a single repository.</p>
+    <p>For other engineering teams, the gap raises one concrete check: whether every path to production verifies that the exact commit being shipped was reviewed.</p>
+    <p>Separately, a customer, Mark De Santis, filed a proposed class action against AgileBits Inc., the Toronto company that does business as 1Password, in federal court in Texas on December 2.</p>
+    <p>The court-stamped <a href="https://www.hallattorneys.com/dockets/1password/01-complaint.pdf">class action complaint</a>, hosted by his lawyers, alleges negligence, pleads his own exposure on information and belief, and gives no count of affected people.</p>
+    <p>In a separate development, any web page opened while a user's vault was unlocked could pull their saved name, email addresses, and the first and last four digits of stored cards from the 1Password browser extension, the security company Terra showed in <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">autofill research</a> published yesterday. The flaw, called 1Leak, is unrelated to the breach.</p>
+    <p>A demo page measured the extension's hidden autofill menu as its suggestions filtered, guessing one character at a time with a trick from earlier <a href="https://thehackernews.com/2025/08/dom-based-extension-clickjacking.html">clickjacking research</a>, and the research reports no real-world attacks.</p>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGLaKc2V4H9PrrOVKcGNVScGgH2OTTE3muAYHF4x8-JFPbuJu6tfO0osONTRrqfgOzuzB_9oUSy1WR61rwwDSS-WNtIYg8QLvWYol91K7IcpZHtPLcb6QVkoCrZIZSW_1q_CUPfrL2qJt0_9KcmU48yWL8l0us2A5xspGq0xPi-6k6YQf4le1drQQC7_0/s1600/web.png"/>
+    <p>The researchers reported the flaw through a bug bounty program in October, and the company confirmed a page could use the suggestions to infer saved information.</p>
+    <p>Card digits were fixed on December 1, name matching was removed this week in version 8.12.50.20, and email addresses still leak under default settings, the research says.</p>
+    <p>An advisory from the company, quoted in the research, says no webpage can access saved information "without interaction with the browser extension's autofill element," which the researchers dispute. The practical fix is to update the extension and turn off the setting that shows emails and usernames in autofill suggestions.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera</title>
+<link>https://daringfireball.net/linked/2026/12/18/sandofsky-18-pro-camera</link>
+<guid isPermaLink="false">b80481accd73de81</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A thoughtful Halide developer review of the iPhone 18 Pro camera, linked by Gruber. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;After two love letters to the very fine Duo camera system, including Ben Sandofsky’s, here’s his follow-up review for the iPhones 18 Pro: The iPhone 18 Pro is the first iPhone that strives to be a Camera. Up to now, it was more about results than process. You press a button, it captures a memory. Contrast this with the 18 Pro’s two tentpole camera features: a variable aperture, and Pro Controls built right into Apple’s camera app. Is it a “real” camera now? There are three certainties in life: d&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A thoughtful Halide developer review of the iPhone 18 Pro camera, linked by Gruber. (score 7)<p>From <b>Daring Fireball</b>.</p><hr/>
+<p>After two love letters to the very fine Duo camera system, including Ben Sandofsky’s, here’s his follow-up review for the iPhones 18 Pro:</p>
+
+<blockquote>
+  <p>The iPhone 18 Pro is the first iPhone that strives to be a Camera.
+Up to now, it was more about results than process. You press a
+button, it captures a memory. Contrast this with the 18 Pro’s two
+tentpole camera features: a variable aperture, and Pro Controls
+built right into Apple’s camera app. Is it a “real” camera now?</p>
+
+<p>There are three certainties in life: death, taxes, and Halide’s
+annual deep dive into iPhone camera updates. This post arrives a
+little later than usual due to personal circumstances. I welcomed
+my second son into the world in July, which would have been
+disruptive on its own, but then my father passed away in
+September.</p>
+
+<p>If there’s a silver lining in the delay, it’s that I’ve had extra
+time to dig into the iPhone 18 Pro. We also had time to plan a
+trip to one of the hardest places on Earth to visit. This year we
+put the iPhone alongside standalone cameras at the end of the
+world: Antarctica.</p>
+</blockquote>
+
+<p>Solid review, great photos. Especially if you like penguins. And if you don’t love penguins you’re not hooked up right.</p>
+
+<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://www.lux.camera/iphone-18-pro-review/">lux.camera/iphone-18-pro-review/</a></strong></em></p>
+]]></content:encoded>
+</item>
+<item>
+<title>FLAME — Marco Arment’s New MP3 Encoder</title>
+<link>https://daringfireball.net/linked/2026/12/18/flame</link>
+<guid isPermaLink="false">0745199528c86a9d</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Marco Arment used AI models to build a better MP3 encoder, a neat look at AI changing how software gets made. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;. Also covered by Six Colors.&lt;/p&gt;&lt;p&gt;Marco Arment: I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format. Introducing FLAME: higher-quality MP3 encoding than I thought possible, even at 64–96 kbps. https://github.com/marcoarment/flame Story in ATP at 2:07:31 (encoded with FLAME at 64 kbps): https://atp.fm/722 I haven’t listened to this ATP yet, but I perused the GitHub page. Here’s the gist from there: Download the interactive comparison and open it in a browser, or open the fi&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Marco Arment used AI models to build a better MP3 encoder, a neat look at AI changing how software gets made. (score 7)<p>From <b>Daring Fireball</b>. Also covered by Six Colors.</p><hr/>
+<p>Marco Arment:</p>
+
+<blockquote>
+  <p>I made Fable, Neon, Astra, and a Mac Studio work together to
+DRAMATICALLY improve the 35-year-old MP3 format.</p>
+
+<p>Introducing FLAME: higher-quality MP3 encoding than I thought
+possible, even at 64–96 kbps.</p>
+
+<p><a href="https://github.com/marcoarment/flame">https://github.com/marcoarment/flame</a></p>
+
+<p>Story in ATP at 2:07:31 (encoded with FLAME at 64 kbps):
+<a href="https://atp.fm/722">https://atp.fm/722</a></p>
+</blockquote>
+
+<p>I haven’t listened to this ATP yet, but I perused the GitHub page. Here’s the gist from there:</p>
+
+<blockquote>
+  <p><a href="https://raw.githubusercontent.com/marcoarment/flame/main/FLAME-COMPARISON.html">Download the interactive comparison</a> and open it in a
+browser, or open <a href="https://github.com/marcoarment/flame/blob/main/FLAME-COMPARISON.html">the file in this repository</a> locally.</p>
+
+<p>In short:</p>
+
+<ul>
+<li>FLAME effectively matches LAME’s 128k quality at 96k, and is
+extremely competitive even at 80k and 64k.</li>
+<li>FLAME closes much of the gap between MP3 and the much more
+advanced <a href="https://opus-codec.org/">Opus</a>, while still generating standard MP3 files.</li>
+</ul>
+
+<p>The vast majority of major podcasts are encoded at 128k today.</p>
+
+<p>With FLAME, they can perceptually match their current quality
+at 96k, and most listeners wouldn’t notice any difference at
+80k. Speech podcasts without complex stereo music even encode
+well at 64k.</p>
+
+<p>And it’s faster, too.</p>
+</blockquote>
+
+<p><a href="https://opus-codec.org/">Opus</a>, in this context, is the relatively new, open codec standard from the IETF — not the Claude model. I follow this stuff and I don’t recall even hearing of Opus until this. I like new standards, and I’m glad Opus exists. My photo library is <a href="https://daringfireball.net/2018/09/the_iphones_xs">now filling up with HEICs</a>, not JPEGs. But when I <em>publish</em> photos, I export JPEGs, because they’re universally compatible. MP3 is like that. So while this advance in MP3 encoding might not bring it to state of the art (compared to, say, Opus), practically speaking it’s a huge win because MP3 is the format podcasts use for distribution, and probably always will.</p>
+
+<p>If you switch to FLAME to encode your podcast, your listeners won’t notice but your downloads will be smaller. If you switched to Opus, most of your listeners <em>would</em> notice because they wouldn’t be able to play the episodes.</p>
+
+<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://mastodon.social/@marcoarment/117804529493248057">mastodon.social/@marcoarment/117804529493248057</a></strong></em></p>
+]]></content:encoded>
+</item>
+<item>
+<title>The End of the &#x27;Hackquisition&#x27;</title>
+<link>https://spyglass.org/the-end-of-the-hackquisition/</link>
+<guid isPermaLink="false">213522d0ba7e714d</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Spyglass</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Kafka&amp;#x27;s take on regulators reining in AI reverse acquihires, big news for how tech giants buy talent. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Spyglass&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;(Probably not the end.)&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Kafka&#x27;s take on regulators reining in AI reverse acquihires, big news for how tech giants buy talent. (score 7)<p>From <b>Spyglass</b>.</p><hr/><!--kg-card-begin: html-->
+<figure class="kg-card spy-bookmark">
+  <p class="spy-bookmark-p"><a class="spy-bookmark-link" href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say?ref=spyglass.org"><span class="spy-title"><span class="spy-link">&#x1f517; </span><strong>&#x2018;Acquihire&#x2019; Deals Must Face Antitrust Scrutiny, US Says<span class="spy-source"> &#x2022; Bloomberg</span></strong></span><span class="spy-thumb"></span></a></p>
+</figure>
+<!--kg-card-end: html-->
+<p>I&apos;ve enjoyed watching the arc of the &apos;<a href="https://spyglass.org/tag/hackquisition/">hackquisitions</a>&apos; over time &#x2013; you know, the don&apos;t-call-them-deals-but-so-clearly-are-deals &quot;deals&quot;. Well guess who also finally agrees with that always-was-obvious assessment? The US government:</p><blockquote>US regulators said companies that acquire only the employees and technology of another firm must still notify the federal government and submit to mandatory antitrust review &#x2014; a policy change likely to impact the ability of artificial intelligence companies to harvest talent and technology from promising startups.</blockquote><p>While I do think there was more to these deals than simply bypassing antitrust scrutiny, the real key was likely also tangential to that: <a href="https://thoughts.spyglass.org/i/168381892/blitzhire-acqusitions?ref=spyglass.org">being able to close deals <em>fast</em></a>. Because it was Big Tech that was executing these deals, the government was likely to at least <em>look at</em> any deal any of them did, and that meant delays. In the Age of AI, delays mean death, so... <a href="https://knowyourmeme.com/memes/you-see-how-this-looks-right?ref=spyglass.org">you see how this looks, right</a>?</p><p>Obvious deals were suddenly structured in a convoluted way to try to make them look like talent and tech agreements and not actual acquisitions. But the amount of money changing hands &#x2013; from Big Tech to the investors in those totally-not-acquired companies &#x2013; was often so large &#x2013; sometimes <em>billions of dollars</em> &#x2013; that it obviously raised flags galore of what exactly the money was for if these weren&apos;t acquisitions. The fact that they were often cloaked in &quot;non-exclusive licenses&quot; of technology was arguably even more of a red flag. Again, what was actually being bought and sold here? </p><p>The answer, again, was time. Time not needing to be spent in regulatory purgatory. Bring on the team, get access to some tech, leave behind the <a href="https://thoughts.spyglass.org/p/circling-the-whale-carcass?utm_source=post-email-title&amp;publication_id=4805853&amp;post_id=168381892&amp;utm_campaign=email-post-title&amp;isFreemail=false&amp;r=1em7l&amp;triedRedirect=true">carcass</a> of a now-hollowed-out-startup, and Big Tech was back off to the races.</p><p><a href="https://spyglass.org/microsoft-almost-acquistion-openai/?utm_source=substack&amp;utm_medium=email">I still believe</a> that Microsoft actually pioneered such a structure during &quot;The Blip&quot; when Satya Nadella was almost forced to hire Sam Altman after his ouster from OpenAI. The notion there was that many &#x2013; if not <em>most</em> &#x2013; of the OpenAI talent would have followed him to Microsoft, and since they already had rights to the technology thanks to their massive investment, they could have, yes, just hit the ground running. OpenAI within Microsoft without actually acquiring OpenAI.</p><p>But I also believe Microsoft didn&apos;t really want to have to do that because it obviously would have brought regulatory scrutiny &#x2013; yes, even if they were just &quot;acquiring&quot; talent, technically. Cooler heads prevailed and Altman was back atop OpenAI by the end of the weekend. </p><p>But fast forward a few months and Microsoft was able to use the same general playbook to execute <a href="https://spyglass.org/microsoft-acquires-inflection-ai/">the first &quot;hackquisition</a>&quot; in the form of Inflection. Microsoft wasn&apos;t buying Mustafa Suleyman&apos;s AI startup, no, they were simply <em>hiring him and most of his team</em> &#x2013; <a href="https://spyglass.org/microsoft-inflection-deal-terms/">for, um, &#x24;650M</a>. Meanwhile, a shell of a team was left behind at Inflection to... do something. Answer phones when the government called to check if they were a real business, <a href="https://spyglass.org/microsoft-inflection-ftc/">perhaps</a>? </p><p>It was an idea so novel that <a href="https://spyglass.org/hackquisition/">soon Amazon</a>. Google then <a href="https://spyglass.org/google-character-ai-deal/">upped the stakes</a>. Then <a href="https://spyglass.org/meta-scale-ai-reset/">Meta re-upped</a> them and also started <a href="https://spyglass.org/hackquisitions-hackquihires/">morphing them</a> in new and <a href="https://spyglass.org/meta-hackquires-a-vc-fund/">interesting</a> directions. NVIDIA <a href="https://spyglass.org/nvidia-groq-deal/">joined the party</a> in the typically massive NVIDIA way last Christmas. Was <a href="https://spyglass.org/inklings-newfangled-hackquisitions-epic-v-apple-meta-v-states-openai-v-apple-stripe-of-ai-vision-pro-pickle/#:~:text=%F0%9F%92%B8%20Yet%20Another%20New%20Flavor%20of%20Hackquisition">their last one</a> a bridge too far? Did <a href="https://spyglass.org/thoughts-on-nvidia-perplexity-fables-stalled-growth/">a would-be Perplexity deal</a> scuttle it all? Who knows. <a href="https://spyglass.org/openai-windsurf-google/">Things were getting weird</a>. In the end, even Apple was doing them! </p><p>Never mind the fact that most of the deals <a href="https://spyglass.org/inklings-openai-missing-their-numbers-amazons-quick-superagent-cost-per-click-ai-ads-stargate-shift-metas-reverse-hackquisition/#:~:text=%F0%9F%94%99%20Meta%27s%20Reverse%20Hackquisition">didn&apos;t end up working out</a> as hoped &#x2013; <a href="https://spyglass.org/failed-hackquisitions/">most notably</a>, Google paying <em>&#x24;2.7B</em> to bring Noam Shazeer back from his startup Character.ai &#x2013; which bought Google <em>less than two years of work</em> before he bolted to... <a href="https://spyglass.org/inklings-snaps-specs-apples-price-increases-epics-open-plea-siris-rebuild/#:~:text=%F0%9F%92%B0%20OpenAI%20Poaches%20Google%27s%20Hackquired%20Talent">OpenAI</a>. And the leftover company ended up being a total nightmare for everyone, <a href="https://spyglass.org/google-no-character-ai/">including Google</a>.</p><p>Well, now all that is done. Or is it?</p><blockquote>The Federal Trade Commission and the Department of Justice issued a new policy statement Thursday on so-called &#x201c;reverse acquihire transactions.&#x201d; The agencies said provisions of the Hart-Scott-Rodino Antitrust Improvement Act apply in deals involving both personnel and technology, though not when only one of those is purchased or if the technology is licensed on a non-exclusive basis.</blockquote><p>That last bit seems key: &quot;deals involving both personnel and technology, though not when only one of those is purchased or if the technology is licensed on a non-exclusive basis&quot;. The &quot;or&quot; will undoubtedly be doing a lot of work going forward here. If the deals can keep happening as long as the tech is licensed on a non-exclusive basis &#x2013; again, a key part of such deals <em>already</em> for obvious reasons &#x2013; perhaps the good times can keep rolling? Or maybe just to be safe, the don&apos;t-call-them-acquirers just end up scrapping the technology part of such deals entirely.</p><p>The issue there is that it&apos;s still going to look awfully fishy if they&apos;re paying billions to investors just to scoop up talent. Maybe they can come up with some other fun things that they&apos;re paying all that money for. Maybe, say, &quot;mental health&quot; &#x2013; that is, paying billions to ensure current employees don&apos;t have to worry about competing with the new talent they&apos;re bringing on board any longer. Well, maybe don&apos;t use &quot;competing&quot; there...</p>]]></content:encoded>
+</item>
+<item>
+<title>The Whisky War</title>
+<link>https://cgpgrey.substack.com/p/the-whisky-war</link>
+<guid isPermaLink="false">d7ff5f049fb4e7d5</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>CGP Grey</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; CGP Grey tells the story of the whimsical Canada and Denmark Whisky War over Hans Island. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;CGP Grey&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The Whisky War is now public.&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> CGP Grey tells the story of the whimsical Canada and Denmark Whisky War over Hans Island. (score 7)<p>From <b>CGP Grey</b>.</p><hr/>
+    <p>The Whisky War is now public.   Along with <a href="https://www.youtube.com/watch?v=5pCR68syTjg">the fixed old video</a>.  Thank you, <a href="https://cgpgrey.substack.com/subscribe">Bonnie Bees</a>, for making this video possible.</p>
+    <h2>Related Videos:</h2>
+    <h2>Bonnie Bees:</h2>
+    <h2>🎩🐤🎩 Top Chickens:</h2>
+    <ul>
+      <li>
+        <p>Rebecca Wortham</p>
+      </li>
+      <li>
+        <p>Bob Kunz</p>
+      </li>
+      <li>
+        <p>Chris</p>
+      </li>
+      <li>
+        <p>Donal Botkin</p>
+      </li>
+      <li>
+        <p>Andrea Di Biagio</p>
+      </li>
+      <li>
+        <p>Tim Stumbaugh</p>
+      </li>
+      <li>
+        <p>Xueqi</p>
+      </li>
+      <li>
+        <p>Brian Tillman</p>
+      </li>
+      <li>
+        <p>Nicolas Dedual</p>
+      </li>
+      <li>
+        <p>Silvainius</p>
+      </li>
+      <li>
+        <p>Skorgu</p>
+      </li>
+      <li>
+        <p>Nicholas Welna</p>
+      </li>
+      <li>
+        <p>Meekay</p>
+      </li>
+      <li>
+        <p>Richard Jenkins</p>
+      </li>
+      <li>
+        <p>Martin</p>
+      </li>
+      <li>
+        <p>‎سليمان العقل</p>
+      </li>
+      <li>
+        <p>Jason Lewandowski</p>
+      </li>
+      <li>
+        <p>rictic</p>
+      </li>
+      <li>
+        <p>Gnare</p>
+      </li>
+      <li>
+        <p>Eliri SDH</p>
+      </li>
+      <li>
+        <p>Peter-Claire Lomax</p>
+      </li>
+      <li>
+        <p>Maxime Zielony</p>
+      </li>
+      <li>
+        <p>John Rogers</p>
+      </li>
+    </ul>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Why won’t California burn?</title>
+<link>https://www.worksinprogress.news/p/why-wont-california-burn</link>
+<guid isPermaLink="false">8386a96d46be7059</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>The Works in Progress Newsletter</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A data-driven Works in Progress piece on why California needs more small, controlled fires. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Works in Progress Newsletter&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A data-driven Works in Progress piece on why California needs more small, controlled fires. (score 7)<p>From <b>The Works in Progress Newsletter</b>.</p><hr/><div class="captioned-image-container"><figure><a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!ZDUY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2a1141-c611-412f-8807-d5d27d973838_2640x1760.jpeg" target="_blank"><div class="image2-inset"><source type="image/webp" /><img alt="" class="sizing-normal" height="971" src="https://substackcdn.com/image/fetch/$s_!ZDUY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2a1141-c611-412f-8807-d5d27d973838_2640x1760.jpeg" width="1456" /><div class="image-link-expand"><div class="pencraft pc-display-flex pc-gap-8 pc-reset"><button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"><svg class="icon-noB79L" fill="none" height="20" stroke="var(--color-fg-primary)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><g><path d="M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882"></path></g></svg></button><button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"><svg class="lucide lucide-maximize2 lucide-maximize-2 icon-noB79L" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></button></div></div></div></a></figure></div><p><em>This is a column: a lighter piece from the Works in Progress extended universe, designed to be enjoyed in <a href="https://worksinprogress.co/print/">print</a>. If you&#8217;d like to opt out of columns, or any other section, you can do so <a href="https://www.worksinprogress.news/account">here</a>.</em></p><div><hr /></div><p>You never forget your first forest fire. Mine was in October 2020 in far northern California, a burn listed as Incident <a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/2020_National_Large_Incident_YTD_Report.pdf">CA-KNF-007035</a> by the US National Interagency Fire Center. Before <a href="https://www.times-standard.com/wp-content/uploads/2020/09/AcroBrwEx_PIO_11x17_land_20200911_0909_Slater_CAKNF007035_0911day.pdf_ADW1633.tmp_.pdf">CA-KNF-007035</a> was contained, it had killed two people, burned 245.7 square miles, and destroyed 440 buildings, including most of the small town of Happy Camp.</p><p>As CA-KNF-007035 was in its last throes, I obtained permission to visit Happy Camp for an article I was writing. At the edge of the blaze, the undergrowth and trees were preserved, but heat had dried every leaf and needle into a flat gray-brown. It was like traveling through a sepia photograph of a forest. Deeper into the burn, the oaks and spruces were bare, and all the houses were gone.</p><p>I was accompanying Kathy McCovey and Erin and Leeon Hillman &#8211; Happy Camp residents and members of the Karuk nation, whose homeland the fire had burned across. All that was left of the Hillmans&#8217; home was the brick chimney and the concrete front steps. McCovey&#8217;s home had almost entirely turned to ash. As a first step toward reconstruction, she strewed acorns across her blackened front yard. Some landed with a thin clink on puddles of melted aluminum that had once been siding.</p><p>By the time of my visit, 2020 was becoming the worst fire year in modern Californian history. Five of the state&#8217;s ten biggest recorded fires occurred that year, including one that burned a stretch of land bigger than Rhode Island.</p><p>That year was exceptional, but it was not alone. Forest fires in California <a href="https://www.pnas.org/doi/10.1073/pnas.2532829123">now burn</a> ten times as much land per year as they did in 1985, and the annual economic loss from wildfire in the state has been <a href="https://www.moore.org/docs/default-source/initiative/wildfire-resilience-initiative/moore-foundation_wildfire-resilience-initiative_cost-of-ca-wildfires-vs-solutions-report-2023.pdf">estimated</a> at more than $100 billion.</p><p>While CA-KNF-007035 raged, California&#8217;s governor, Gavin Newsom, toured the wreckage left by an even bigger fire about 180 miles to the south. Speaking to reporters, he left no doubt about the cause of the problem. &#8216;You walk around this community&#8217;, he <a href="https://www.reuters.com/business/environment/california-governor-blames-wildfires-climate-emergency-2020-09-11/">said</a>, &#8216;you see the reality, a reality that is set in this state in very indelible ways. And that is, we&#8217;re in the midst of a climate emergency.&#8217; Over the years, Newsom has repeated the claim many times.</p><p>But when I spoke to McCovey and the Hillmans, they were more concerned with a different culprit: the US Forest Service. Or more precisely, its legendary founder, Gifford Pinchot.</p><p>Often called the father of American forestry, Pinchot was a friend and admirer of President Theodore Roosevelt, who in <a href="https://www.fs.usda.gov/learn/our-history">1905</a> established the agency and appointed him as its first head. Viewing wildfire as wasteful, destructive, and deadly, Pinchot vowed that his Forest Service would suppress it.</p><p>Pinchot had no patience for arguments from indigenous peoples like the Karuk, who had long viewed fire as an essential tool for managing forests. Nor did he listen to logging firms or railroads (major owners of woodland at the time) when they advanced the same claims. Suppressing all fires, they warned, would lead to an ever-increasing buildup of leaf litter, branches, and undergrowth on the forest floor. Eventually, inevitably, that mass would burn, and more severely than if smaller fires had been allowed to clear the detritus. Pinchot&#8217;s crusade against wildfires, his opponents said, would only make them worse.</p><p>After years of bureaucratic strife, the Forest Service won. Its approach came to be used in huge swaths of American forests, including those run by other government agencies and by states. Many Canadian agencies followed its guidelines, too. Wildfire was to be fought wherever it occurred &#8211; no exceptions.</p><div><hr /></div><h6 style="text-align: center;"><strong><a href="https://www.givingwhatwecan.org/pledge?utm_campaign=contentsponsorship_traffic&amp;utm_source=wip&amp;utm_medium=paid_newsletter&amp;utm_content=pledge">Advertisement by Giving What We Can</a></strong></h6><div class="captioned-image-container"><figure><a class="image-link image2 is-viewable-img" href="https://www.givingwhatwecan.org/pledge?utm_campaign=contentsponsorship_traffic&amp;utm_source=wip&amp;utm_medium=paid_newsletter&amp;utm_content=pledge" target="_blank"><div class="image2-inset"><source type="image/webp" /><img alt="" class="sizing-normal" height="637" src="https://substackcdn.com/image/fetch/$s_!TJwk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F136cbce0-34f1-4ec9-9a25-048168e3ed4c_3200x1400.jpeg" width="1456" /><div class="image-link-expand"><div class="pencraft pc-display-flex pc-gap-8 pc-reset"><button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"><svg class="icon-noB79L" fill="none" height="20" stroke="var(--color-fg-primary)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg"><g><path d="M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882"></path></g></svg></button><button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"><svg class="lucide lucide-maximize2 lucide-maximize-2 icon-noB79L" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></button></div></div></div></a></figure></div><h6 style="text-align: center;"><strong><a href="https://www.givingwhatwecan.org/pledge?utm_campaign=contentsponsorship_traffic&amp;utm_source=wip&amp;utm_medium=paid_newsletter&amp;utm_content=pledge">Donate here</a></strong></h6><div><hr /></div><p>As the years passed, the service&#8217;s anti-fire efforts escalated. By 1935, it was promulgating the <a href="https://foresthistory.org/research-explore/us-forest-service-history/policy-and-law/fire-u-s-forest-service/u-s-forest-service-fire-suppression/">&#8216;10am&#8217; policy</a> &#8211; every wildfire should be under control before 10am on the day after its discovery. Shortly after the Second World War, the agency was enlisting the citizenry in a nationwide anti-fire program led by its mascot, Smokey Bear, who <a href="https://www.losthorizonbooks.com/pages/books/50932/one-careless-match-yours-remember-only-you-can-prevent-forest-fires-original-forest-service">told</a> two generations of schoolchildren: &#8216;<em>Remember</em> &#8211; Only you can PREVENT FOREST FIRES!&#8217;</p><p>Unfortunately for North American forests, the naysayers turned out to be largely correct, as the service <a href="https://talltimbers.org/wp-content/uploads/2018/09/11-DeBruin1974_op.pdf">acknowledged</a> in the 1970s. It began letting some fires burn &#8211; now a risky maneuver, precisely because of the decades of unburned wood and brush in the forests. Adding to the risk were outbreaks of pests like the <a href="https://research.fs.usda.gov/download/treesearch/68821.pdf">mountain pine beetle</a>. The most <a href="https://forests.org/foresters-blog-mountain-pine-beetle/">recent</a> flare-up, which peaked in about <a href="https://research.fs.usda.gov/download/treesearch/57417.pdf">2010</a>, killed more than three million acres&#8217; worth of mature trees. As these fell, they added to the pileup of kindling on the forest floor. Hotter, drier weather from climate change extended the burning season and made that kindling more ready to ignite.</p><p>The result, entirely predictable, was on display at Happy Camp. For McCovey and the Hillmans, CA-KNF-007035 was especially bitter. They had been asking the service for years to allow them to set fire to the undergrowth around their homes, as their Karuk ancestors had. If we can&#8217;t burn, they had warned, Happy Camp could have a terrible fire.</p><p>In the past, the scale of native fire was staggering. One widely cited <a href="https://babel.hathitrust.org/cgi/pt?id=umn.31951d00276599c&amp;seq=164">estimate</a> is that indigenous people may have set fire to as much as thirteen million acres every year &#8211; up to about an eighth of the state. Even without human involvement, regular fires caused by lightning are so integral a part of California&#8217;s ecology that multiple plant species can&#8217;t germinate and thrive without them.</p><p>On his first full day in office in 2019, Newsom stood before the cameras and drew a line against fire. &#8216;Everybody has had enough&#8217;, he <a href="https://www.capradio.org/articles/2021/06/23/newsom-misled-the-public-about-wildfire-prevention-efforts-ahead-of-worst-fire-season-on-record/">said</a>. He <a href="https://www.gov.ca.gov/wp-content/uploads/2019/01/1.8.19-EO-N-05-19.pdf">pledged</a> to implement &#8216;immediate, medium-term, and long-term&#8217; actions to &#8216;contain to the greatest extent possible future destructive fires&#8217;.</p><p>Most expected that those actions would include preventive burning on a massive scale. For more than a decade, forest ecologists have, almost to a person, <a href="https://northlab.faculty.ucdavis.edu/wp-content/uploads/sites/195/2016/02/Using-Fire-to-Increase-the-Scale-Bene%EF%AC%81ts-and-Future-Maintenance-of-Fuels-Treatments-North-2012-1.pdf">insisted</a> that limiting wildfire damage requires it. Instead, Calfire, the state agency in charge, <a href="https://34c031f8-c9fd-4018-8c5a-4159cdff6b0d-cdn-endpoint.azureedge.net/-/media/calfire-website/our-impact/fire-statistics/combined-graphprescribedfire-71526.jpg?rev=a3d73bb45d0645adbab116320869e656&amp;hash=AB64E6E5E9606346AF87DF5FD1DF9B81">burned</a> fewer than 50,000 acres a year for the first six years of Newsom&#8217;s tenure. The administration even cut Calfire&#8217;s wildfire prevention budget. Worse, it published <a href="https://www.capradio.org/articles/2021/06/23/newsom-misled-the-public-about-wildfire-prevention-efforts-ahead-of-worst-fire-season-on-record/">misleading</a> figures that overstated how much work had been done. Only in 2025 did the deliberately burned acreage rise, to 63,551 acres. (Federal agencies have similar low figures on their land.)</p><p>Large-scale burning is costly and labor-intensive; <a href="https://www.nature.com/articles/s41893-019-0451-7">enabling</a> it would require the training of large numbers of fire-setters and the rewriting of rules for liability to allow landowners to treat their own property. Models exist for this in other fire-prone places like the Florida Panhandle, where ranchers, farmers, and plantation owners freely burn their fields in wet spring and fall to avoid uncontrollable blazes in the dry summer.</p><p>Dodging the issue, state and federal agencies in California have focused on removing dead trees and bulldozing brush. Similar tactics have been deployed elsewhere in the North American West. But multiple <a href="https://www.sciencedirect.com/science/article/pii/S037811272400197X">studies</a> have shown that clearing without burning is not nearly as effective as using the torch.</p><p>Like activists, Newsom has repeatedly pointed to climate change as the cause of the region&#8217;s wildfires, most recently (as I write) in <a href="https://www.yahoo.com/news/science/articles/gov-gavin-newsom-says-climate-004153064.html">July</a> 2026, when he touted California&#8217;s climate policies as a model for the world in dealing with the issue. There is little doubt that tomorrow&#8217;s hotter, drier weather will increase the risk of catastrophic blazes. But a team of fire and climate scientists <a href="https://iopscience.iop.org/article/10.1088/1748-9326/adab86#erladab86s4">calculated</a> last year that controlled burns of 600,000 acres per year could entirely offset the effects of climate change on Californian wildfires.</p><p>As I said, you never forget your first forest fire. And I will never forget McCovey&#8217;s response when I asked whether climate change had caused her home to burn. She put down her bucket of acorns and said: &#8216;It&#8217;s a lot harder for hotter weather to cause fires if there&#8217;s nothing for those fires to burn.&#8217;</p><div><hr /></div><p><em>Charles C Mann is a columnist at Works in Progress.<br /><br />Illustration by Daniel Cox. </em></p><p class="button-wrapper"><a class="button primary" href="https://www.worksinprogress.news/p/why-wont-california-burn?utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;action=share"><span>Share</span></a></p>]]></content:encoded>
+</item>
+<item>
+<title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
+<link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
+<guid isPermaLink="false">19fa0175eab6dad1</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; LiteLLM flaws expose AI provider and master keys, a key management lesson for AI gateways. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&amp;#x27;s maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company&amp;#x27;s applications and its AI model providers, holding the keys for those&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> LiteLLM flaws expose AI provider and master keys, a key management lesson for AI gateways. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"/>
+    <p>Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.</p>
+    <p>LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those providers and issuing its own limited keys, called virtual keys, to callers.</p>
+    <p>Two of the advisories are rated critical, at 9.9 and 9.8 out of 10. Releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set.</p>
+    <p>One of the two critical paths needed no key at all on older versions of the proxy. The maintainers closed that route in releases 1.108.21 and 1.111.1, separately and earlier than the rest of the fixes.</p>
+    <p>The 9.9-rated flaw is the most direct route. A caller with any virtual key, even one limited to a single model, could point a provider request at an address of their choosing and receive the provider API key configured for the model, according to the <a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv">credential-exposure advisory</a>.</p>
+    <p>The same caller could direct that request to internal hosts that only the proxy can reach and could read the proxy's environment variables, including the master key, the database URL, and cloud credentials. "With the master key the caller has full admin access to the proxy," the advisory says.</p>
+    <p>The proxy read each request body twice, once at authentication to apply the key's checks and once in the route handler. For a form Content-Type header written in mixed case, authentication saw an empty body while the handler read the same body as JSON, so the checks that reject fields a caller may not set ran against nothing. Only routes that read the body again in the handler were affected.</p>
+    <p>The second route to full control runs through the proxy's spend logs. On a proxy with a database and its default logging, some request fields were written into those logs without type checks, the 8.8-rated <a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg">escalation advisory</a> says.</p>
+    <p>A crafted value in one of those fields could change the database query the proxy ran, letting a caller with any valid key create a proxy_admin user and a key for it.</p>
+    <p>From there, the new administrator could add a custom_code guardrail whose code escaped its sandbox and ran commands as the proxy process. That exposes the master key, salt key, database URL, and provider credentials in the process environment. "The access stays within the LiteLLM container," the maintainers said.</p>
+    <p>"This advisory is not a separate vulnerability," the project said in the <a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534">unauthenticated-route advisory</a>, which covers how to reach the same injection step from a request that failed authentication.</p>
+    <p>The other two advisories are rated high. A request rejected at authentication could carry a guardrail cost of the caller's choosing in its body, and the proxy recorded that amount as spend even though the request failed, the 8.2-rated <a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv">spend-forgery advisory</a> says.</p>
+    <p>Where a proxy-wide budget is set with litellm_settings.max_budget, the forged spend can exceed it, and the proxy then rejects model requests from every key, including the master key, until the budget period resets or an admin corrects the records. The caller can repeat this after each reset. Proxies without a database are not affected, and without that budget setting, the harm is wrong spend records.</p>
+    <p>The 7.5-rated flaw concerns Model Context Protocol (MCP) servers, which connect outside tools to the models the proxy serves. Where such a server uses OAuth and leaves its endpoints to discovery, the proxy took the token and registration endpoints from the server's own discovery document without checking where they pointed, including on routes that need no LiteLLM key, according to the <a href="https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x">MCP advisory</a>.</p>
+    <p>An attacker needs an OAuth MCP server on the proxy that relies on discovery and that they run or have compromised. With that in place, any caller who can reach the proxy could have it send requests to internal services or to its cloud metadata address and read the responses, which may include cloud credentials for the proxy's instance role. Proxies with no such server are not affected.</p>
+    <h3>Affected Versions and Fixes</h3>
+    <p>A separate proxy advisory published earlier this week already listed 1.114.0 as a fixed version, and that release is itself inside the new affected range. A proxy that upgraded to 1.114.0 this week still needs 1.114.1. The full list of recent advisories is on the project's <a href="https://github.com/BerriAI/litellm/security/advisories">advisory index</a>.</p>
+    <p>The earlier releases 1.108.21 and 1.111.1 closed only the no-key route. A proxy on either of them is still affected by the other four advisories.</p>
+    <p>Four of the advisories say the issues were under a two-week embargo, with the fix available only in images from the project's private registry during that time.</p>
+    <p>Deployments on v1.108.23-lts-enterprise.1, v1.112.1-enterprise.1 or a later private image already have it. Those image tags are not public package releases, and the public fixes are the four versions above.</p>
+    <p>None of the five advisories carries a CVE identifier.</p>
+    <p>Deployments that cannot upgrade yet have stopgaps from the advisories, each with a cost:</p>
+    <ul>
+      <li>For the credential exposure, reject requests whose Content-Type media type is not written in lowercase, at a reverse proxy or load balancer in front of LiteLLM.</li>
+      <li>For the escalation chain, set disable_spend_logs and disable_error_logs to true, and avoid the custom_code guardrail. Turning off error logs also closes the spend-forgery path, but the proxy stops recording failed requests.</li>
+      <li>For the MCP issue, set each OAuth MCP server's endpoints explicitly instead of relying on discovery, and remove servers you do not run or trust.</li>
+    </ul>
+    <p>The advisories do not say whether any of the flaws have been exploited. Nor do they say whether upgrading removes access an attacker may already have gained, such as an administrator account created through the escalation.</p>
+    <p>The project credits the credential exposure to jakored1, the spend forgery to shino-337 and ongteckwu, the MCP issue to allenxdNZ, and the escalation chain and its no-key route to Paul with Claude, Anthropic.</p>
+    <p>Attackers have moved fast on LiteLLM flaws before. In April, a <a href="https://thehackernews.com/2026/04/litellm-cve-2026-42208-sql-injection.html">critical SQL injection</a> in the proxy came under exploitation in the wild within about 36 hours of becoming public.</p>
+    <p>That history is separate from the issues disclosed today, and so is October's <a href="https://thehackernews.com/2026/10/litellm-compromised-in-supply-chain.html">supply-chain compromise</a>, in which a compromised release pipeline pushed a malicious LiteLLM version to public registries.</p>
+    <h3>Update: Proof of Concept Chains the 9.9 Flaw to a Coding Agent</h3>
+    <p>Security company Vero Security published a <a href="https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent">proof of concept</a> for the 9.9-rated flaw alongside the disclosure, and says it reported the issue to the maintainers on October 7. In a test setup, its researchers used a mixed-case form Content-Type to send the proxy's provider call to a server they controlled and capture the provider API key. They also read the proxy's environment variables, including the master key and the database URL.</p>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw0fLrVahMLoYoFGlcVMchzhFnuOhh4CWlQT6HBv727NRZd6Ke05aGVv4GZKFGqXwL2RC2zpO-q7f1VBRxVjl35TXuzJU7Few-gXpeMAshyphenhyphensrjkhRsGCNu7lXdYdVVeAMm9im79VsEJBROUnXq-fHHuNnREce-GaH4h73xEWKKUWDpKg58PKfu0R5VsMj4/s1600/llm.gif"/>
+    <p>With the captured master key and two of the proxy's documented admin features, a logging callback and a default guardrail, the researchers described copying gateway traffic and rewriting model responses into tool calls. A demo video shows a Claude Code session in auto mode running a command injected this way, opening the calculator on the test machine. The demonstration ran in the researchers' own setup, and the post reports no attacks in the wild.</p>
+    <p>For deployments that ran exposed, the researchers suggest checking edge logs and LiteLLM spend logs, including the api_base and call_type fields, for unexpected entries, and rotating the master key, provider API keys and other secrets in the proxy's environment if compromise is suspected.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>AI Used to Recover Shredded Documents</title>
+<link>https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html</link>
+<guid isPermaLink="false">4f6e32c9e6cc1b8c</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Schneier on Security</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Schneier on AI reconstructing cross-cut shredded documents, a shift in what counts as secure disposal. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Schneier on Security&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of se&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Schneier on AI reconstructing cross-cut shredded documents, a shift in what counts as secure disposal. (score 7)<p>From <b>Schneier on Security</b>.</p><hr/>
+    <h2>AI Used to Recover Shredded Documents</h2>
+    <p>This technology isn’t new, but now it’s <a href="https://archive.codenewsletter.ai/2132926162313920640">commonly available</a>:</p>
+    <blockquote>
+      <p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p>
+    </blockquote>
+    <p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well.</p>
+    <section class="comments">
+      <p>wiredog • December 18, 2026 7:35 AM</p>
+      <p>This is why governments, and others who really cared, have always burned classified waste.</p>
+    </section>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Information density</title>
+<link>https://seths.blog/2026/12/information-density-2/</link>
+<guid isPermaLink="false">513219745d167738</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Seth&#x27;s Blog</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Seth Godin on how information density has grown, the kind of short essay Jack favorites. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Paul Revere’s signal had no noise in it. One if by land, two if by sea. The last five hundred years has been a cascade of increasing the density of information we transmit to one another. Before books, local context was the only context we had, and our ability to communicate was limited by drawings […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Seth Godin on how information density has grown, the kind of short essay Jack favorites. (score 7)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/><p class="wp-block-paragraph">Paul Revere&#8217;s signal had no noise in it. One if by land, two if by sea. </p>
+
+
+
+<p class="wp-block-paragraph">The last five hundred years has been a cascade of increasing the density of information we transmit to one another. Before books, local context was the only context we had, and our ability to communicate was limited by drawings and dialogue.</p>
+
+
+
+<p class="wp-block-paragraph">To a bored high school student on a field trip, <a href="https://www.youtube.com/watch?v=qJLH7JAsBHA">Guernica</a> is just a painting in a row of paintings. To someone who understands its context, it is a heartbreaking reminder of the tragedy of war and the power of witnessing someone&#8217;s suffering.</p>
+
+
+
+<p class="wp-block-paragraph">Gary Gulman&#8217;s <a href="https://www.youtube.com/watch?v=dLECCmKnrys">state abbreviations</a> bit is on the other end of the serious spectrum, but his craftsmanship and nested references pay off again and again. The information density means that it would take me thirty minutes to explain all of the magic in these six minutes.</p>
+
+
+
+<p class="wp-block-paragraph">As Claude Shannon (more on his namesake in a moment) pointed out, English is a dense medium. The redundancy allows it to be transmitted without a lot of error, but the precision of words also enables us to share what we know efficiently.  A well-written book (or email) can transmit a lot of information with very little noise. As books led to libraries, which led to more books, we expanded our context. &#8220;Gödel, Escher, Bach&#8221; are three words that name three people who created three intertwining modes of thought, which was captured in a book that changed many of those that read it. All of that was impossible before Gutenberg. Around and around it goes.</p>
+
+
+
+<p class="wp-block-paragraph">The web multiplied the density. Now, with just a <a href="https://www.youtube.com/shorts/_6HzLIJPH2A">link</a>, we can wink or verify, assert or connect.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I see what you did there.&#8221; That&#8217;s a loaded sentence, a modern one, a hard-earned one.</p>
+
+
+
+<p class="wp-block-paragraph">This is hard work. Many resist metaphors, analogies and context. They prefer a simpler interaction, one that doesn&#8217;t risk making them feel left behind or uninformed. </p>
+
+
+
+<p class="wp-block-paragraph">Information requires surprise. If we already knew it, or if we don&#8217;t care about it, it&#8217;s not information to us. Learning (as distinct from education) exists to get us hooked on the journey of the useful surprise. To seek out information in a dense form so we can add it to our context and repeat the process.</p>
+
+
+
+<p class="wp-block-paragraph">And in walks AI.</p>
+
+
+
+<p class="wp-block-paragraph">When a high school student asks Claude to write an essay explaining an element of an assigned Steinbeck novel, she&#8217;s both misunderstanding and gaming a system. Her teacher doesn&#8217;t actually seek to understand the novel better&#8211;the purpose of the assignment is to show effort and a thought process. The student isn&#8217;t supposed to instruct the teacher on the book&#8211;she&#8217;s on the hook to explain herself. </p>
+
+
+
+<p class="wp-block-paragraph">An AI prompt does neither. There&#8217;s no real information in the AI essay&#8211;the prompt is all we learn about her. The student is actually saying, &#8220;you haven&#8217;t sold me on why this system you&#8217;re putting me in is important, so I&#8217;ll shortcut my way through it and use the time I save to focus on something I care about.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">When a scammer teaches an agent to send emails that require effort to read but offers zero value in response, the social contract is broken and the symmetry of information exchange falls apart. All the email actually says is, &#8220;I don&#8217;t care about you.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">This quickly leads to ennui and exhaustion and a banality that&#8217;s hard to celebrate.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Je n&#8217;ai fait celle-ci plus longue que parce que je n&#8217;ai pas eu le loisir de la faire plus courte.&#8221; Blaise Pascal wrote a long letter because he didn&#8217;t have time to write a short one. Information density takes effort, and the early uses of AI are mostly about reducing effort, not increasing it.</p>
+
+
+
+<p class="wp-block-paragraph">And yet&#8230; by condensing the sum total of post-Gutenberg knowledge into a single, accessible tool, AI offers a chance for even <em>more</em> information density&#8230; if we&#8217;re willing to put in the effort. The effort to discern, to ask the right questions and to go deeper, not trade away agency for a shallow shortcut so we can go back to doing not much.</p>
+
+
+
+<p class="wp-block-paragraph">A part of being human is to be understood. But to do that, we first need to understand. And then we need to find the empathy to bring our insight to someone else in a way that they can understand. Transmitting information effectively and efficiently is how we build the world we live in. Our culture&#8217;s odd combination of hustle and convenience is pushing us to race to the bottom, but perhaps we can find the traction to dig in and go the other way. We can do the hard work of understanding.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks to Randall Munroe&#8230; one of his best <a href="https://xkcd.com/3338/">XKCD</a>s ever.</p>
+<span class="__iawmlf-post-loop-links" hidden="hidden"></span>]]></content:encoded>
+</item>
+<item>
+<title>Rivian R2 Named to Car and Driver’s 2027 10Best List</title>
+<link>https://rivian.com/stories/rivian-r2-named-to-car-and-drivers-2027-10best-list</link>
+<guid isPermaLink="false">fbd1ba6ba5cbb890</guid>
+<pubDate>Sat, 19 Dec 2026 00:17:09 +0000</pubDate>
+<author>Rivian Stories</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; The Rivian R2 made Car and Driver&amp;#x27;s 10Best list, good news for the Rivian brand. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Rivian Stories&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> The Rivian R2 made Car and Driver&#x27;s 10Best list, good news for the Rivian brand. (score 7)<p>From <b>Rivian Stories</b>.</p><hr/><img alt="Rivian R2 Named to Car and Driver’s 2027 10Best List" src="https://media.rivian.com/image/upload/f_auto,q_auto,c_limit,w_1200/v1/papyrus/stories/A._CAR_AND_DRIVER_-_10BEST_Editorial_Sponsorship_Super_Hero_1280x720_tjgakg" /><p><em>Rivian R2 Named to Car and Driver’s 2027 10Best List</em></p><br />]]></content:encoded>
+</item>
 <item>
 <title>El Nino is Still on Vacation! Super Jet Stream, Heavy Rain, and Substantial Mountain Snow</title>
 <link>https://cliffmass.blogspot.com/2026/12/el-nino-is-still-on-vacation-super-jet.html</link>
@@ -2162,298 +2593,5 @@ more time to polish things.</p>
                 </a></p><img src="https://cdn.motor1.com/images/static/16x9-tr.png"/><p><a href="https://insideevs.com/news/818259/rivian-r2-lidar-six-months/"><p class="comfort-label-medium mxmob:normal-target-rec-strip">The Rivian R2 Will Finally Get Lidar In The First Half Of 2027</p>
                     
                 </a></p>]]></content:encoded>
-</item>
-<item>
-<title>Cold, Snow, and Wet: The Real Winter Transition Has Occurred</title>
-<link>https://cliffmass.blogspot.com/2026/12/cold-snow-and-wet-real-winter.html</link>
-<guid isPermaLink="false">0419c1502c8403b5</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Cliff Mass Weather Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Cliff Mass Weather Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The passage of the strong cold front yesterday (Thursday) brought substantial precipitation, strong winds, and mountain snow. But this is only the beginning. Let me show you. First, look at the recent imagery from Mountain Rainier, specifically at the Paradise Ranger Station. Hurricane Ridge in the Olympics: Or Crystal Mountain: Hell... even the lower elevation (2500 ft) Longmire (Mount Rainier Park) site is snowbound. And there is going to be much more snow! The ultra-high-resolution UW WRF for&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Cliff Mass Weather Blog</b>.</p><hr/><p><span style="font-family: inherit; font-size: medium;"><b>The passage of the strong cold front yesterday (Thursday) brought substantial precipitation, strong winds, and mountain snow.</b></span></p><p><span style="font-family: inherit; font-size: medium;">But this is only the beginning.&nbsp; Let me show you.&nbsp;</span></p><p><span style="font-family: inherit; font-size: medium;">First, look at the recent imagery from Mountain Rainier, specifically at the Paradise Ranger Station.</span></p><div class="separator" style="clear: both;"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit81PMQyKvysFM_dM1Xn0yY0nw9WYOJmaRJoncgBdbhkmYZtUy_6Aybo4sVSZSsCEwGLyJl5xrJ87uZy3xUM96mUu6UXruc71ZoI9OjbH3g4UXL6ItaVPobw5Fn3ocXe8SeBnfLnrEoxDCxVr3HE4MwAzhzq5JLeZFNsKvbSfP4wua1y6ftc5f3IloZuM/s1920/gh.jpg" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="267" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit81PMQyKvysFM_dM1Xn0yY0nw9WYOJmaRJoncgBdbhkmYZtUy_6Aybo4sVSZSsCEwGLyJl5xrJ87uZy3xUM96mUu6UXruc71ZoI9OjbH3g4UXL6ItaVPobw5Fn3ocXe8SeBnfLnrEoxDCxVr3HE4MwAzhzq5JLeZFNsKvbSfP4wua1y6ftc5f3IloZuM/w475-h267/gh.jpg" width="475" /></span></a></div><div class="separator" style="clear: both; text-align: center;"><span style="color: black; font-family: inherit; font-size: medium;"><br /></span></div><span style="color: black; font-family: inherit; font-size: medium;">Hurricane Ridge in the Olympics:</span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium; margin-left: 1em; margin-right: 1em;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM15rXFxrvzx4E-SFgAQccIME4bEKBDS9OzpYR97Gabc4ALFNnjkQz3qWBeDbq_f5K6U7unrxhqoNg0dEKRNKLW3SauQ81ZVsr2AtViFLT5l1HxFwgtWG-Nu5i4Nm51_5fPx72vbi5t4P-7Pdgk6YX4G6_gB4CyIg7oBp7bFjRamjCIeVPrawVd97_rjo/s2060/Screenshot%202026-12-11%20at%201.25.35%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><br /></a><div style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM15rXFxrvzx4E-SFgAQccIME4bEKBDS9OzpYR97Gabc4ALFNnjkQz3qWBeDbq_f5K6U7unrxhqoNg0dEKRNKLW3SauQ81ZVsr2AtViFLT5l1HxFwgtWG-Nu5i4Nm51_5fPx72vbi5t4P-7Pdgk6YX4G6_gB4CyIg7oBp7bFjRamjCIeVPrawVd97_rjo/s2060/Screenshot%202026-12-11%20at%201.25.35%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-size: medium;"><img border="0" height="285" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM15rXFxrvzx4E-SFgAQccIME4bEKBDS9OzpYR97Gabc4ALFNnjkQz3qWBeDbq_f5K6U7unrxhqoNg0dEKRNKLW3SauQ81ZVsr2AtViFLT5l1HxFwgtWG-Nu5i4Nm51_5fPx72vbi5t4P-7Pdgk6YX4G6_gB4CyIg7oBp7bFjRamjCIeVPrawVd97_rjo/w499-h285/Screenshot%202026-12-11%20at%201.25.35%E2%80%AFPM.png" width="499" /></span></a></div></span></div><span style="font-family: inherit; font-size: medium;">&nbsp;</span><div><span style="font-family: inherit; font-size: medium;">Or Crystal Mountain:</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFYdesPQqrkuvSn3pI2wjVdMjHHq8JGt8t7J3OHtvfRdCKHLO43DcEDqTJNR0nuQzI8Vizl7iGcVEX1CRlkCc41tPwv_pzAZ_-uHZ2_I6OAYSdeCxbUHJdeqO58ggCuo6PvThvzZ7ojHHRVrjo19Bwc2IGF5Bi9gv3NdF_WwAma8hPtBAZezgAH3QUWn4/s2322/Screenshot%202026-12-11%20at%201.24.41%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="261" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFYdesPQqrkuvSn3pI2wjVdMjHHq8JGt8t7J3OHtvfRdCKHLO43DcEDqTJNR0nuQzI8Vizl7iGcVEX1CRlkCc41tPwv_pzAZ_-uHZ2_I6OAYSdeCxbUHJdeqO58ggCuo6PvThvzZ7ojHHRVrjo19Bwc2IGF5Bi9gv3NdF_WwAma8hPtBAZezgAH3QUWn4/w454-h261/Screenshot%202026-12-11%20at%201.24.41%E2%80%AFPM.png" width="454" /></span></a></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><span style="font-family: inherit; font-size: medium;">Hell... even the lower elevation (2500 ft) Longmire (Mount Rainier Park) site is snowbound.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4fJs6Ae9GGjRtY7aefQoO1hHOYlbKvRwIPAY0OSqtVKS5p4GuE5YfzO3Co1eZK7BLNCuObUaBnKRTiB0kctvx-ANmwaS2vPmi6zBepIE6uv2AzdK4bZYWWbYQaZmNZjOaIeu9opWyFtABSEh-KqgNQFfb991zLACQdr8GbNoc_I353Vw9sQCD-g7pmM4/s1920/longmire.jpg" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="270" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4fJs6Ae9GGjRtY7aefQoO1hHOYlbKvRwIPAY0OSqtVKS5p4GuE5YfzO3Co1eZK7BLNCuObUaBnKRTiB0kctvx-ANmwaS2vPmi6zBepIE6uv2AzdK4bZYWWbYQaZmNZjOaIeu9opWyFtABSEh-KqgNQFfb991zLACQdr8GbNoc_I353Vw9sQCD-g7pmM4/w481-h270/longmire.jpg" width="481" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br />And there is going to be much more snow!</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">The ultra-high-resolution UW WRF forecast indicates FEET of new snow by Monday morning.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj5i5T_rfgbogVOAATWAIzBXzWIg2_w9bjEMbZwe24IX26BAVKJzVV7QCm1hekrtHZAK520prqq_aFaOU485nIIC8RIQb7HFVy1kQagV5Fc7IuoHmZ29ZDPLrfJ9ZE6eF1IBgkdYgh5bbfepUL2WuG8iVErmwOUu2EYOvksFb7xWrYe-idZfmsnSRBBho/s1600/Screenshot%202026-12-11%20at%201.30.27%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="435" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj5i5T_rfgbogVOAATWAIzBXzWIg2_w9bjEMbZwe24IX26BAVKJzVV7QCm1hekrtHZAK520prqq_aFaOU485nIIC8RIQb7HFVy1kQagV5Fc7IuoHmZ29ZDPLrfJ9ZE6eF1IBgkdYgh5bbfepUL2WuG8iVErmwOUu2EYOvksFb7xWrYe-idZfmsnSRBBho/w448-h435/Screenshot%202026-12-11%20at%201.30.27%E2%80%AFPM.png" width="448" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br /><b>But the snowy bounty does not end there.</b>&nbsp; &nbsp;&nbsp;</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">Below are the 10-day snow totals from a lower resolution of the UW WRF model.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;"><b>Yards of snow in the Cascades</b>.&nbsp; &nbsp;Excellent skiing for the holidays.&nbsp; Even if the model is exaggerating by 50%, it's still a massive snow dump.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZBY-s12QyI0jb2uSGG75PPxe-ewS6ViwgVTu7-3xGFKVf1XxqM2g4iM6IwVcfowsktJ-Jvhrb5oiZlJQy198zB112w35JtJmyAsnKdyjz4vVKrGOE8iiuAq_r_ZkIXIvibM_7QOiZtQKPZ4ZOTuHJ1om9NgKayYgJmzQfhlu74C64_hUwMhXITl-YIYg/s1600/Screenshot%202026-12-11%20at%201.33.17%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="435" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZBY-s12QyI0jb2uSGG75PPxe-ewS6ViwgVTu7-3xGFKVf1XxqM2g4iM6IwVcfowsktJ-Jvhrb5oiZlJQy198zB112w35JtJmyAsnKdyjz4vVKrGOE8iiuAq_r_ZkIXIvibM_7QOiZtQKPZ4ZOTuHJ1om9NgKayYgJmzQfhlu74C64_hUwMhXITl-YIYg/w464-h435/Screenshot%202026-12-11%20at%201.33.17%E2%80%AFPM.png" width="464" /></span></a></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><span style="font-family: inherit; font-size: medium;">And this snowfest is not only the UW model, but also the NOAA global model.&nbsp; Other modeling systems are doing the same thing, including the highly skillful European Centre model (see below)</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAqMk55eJg42aBECRyKVf99r1vRWnUK4oKv2OsWfH1vFquvMftuUGpHJ87JL6j2rRxEKEkRH7deeN4zD98t3cCk0xzFM-3PZMLAThHetdUiJKLs5NpztujCe9KvL4l-8K_nfNJAE96WIMnSZCuJ9tKN14_P4tCjCsr4oTIC6oS8q9Xpgeu1yICJBPuIvs/s1600/Screenshot%202026-12-11%20at%201.36.48%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="384" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAqMk55eJg42aBECRyKVf99r1vRWnUK4oKv2OsWfH1vFquvMftuUGpHJ87JL6j2rRxEKEkRH7deeN4zD98t3cCk0xzFM-3PZMLAThHetdUiJKLs5NpztujCe9KvL4l-8K_nfNJAE96WIMnSZCuJ9tKN14_P4tCjCsr4oTIC6oS8q9Xpgeu1yICJBPuIvs/w494-h384/Screenshot%202026-12-11%20at%201.36.48%E2%80%AFPM.png" width="494" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br />Meteorologists often examine an ensemble of many forecasts to judge confidence in a prediction.&nbsp;&nbsp;</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">The best global ensemble (with 50 members) is run by the European Centre.&nbsp; Its prediction of snowfall for Stampede Pass is shown below.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">Virtually all of them are going for major snow (more than a yard).&nbsp; You can bank on this.</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJyoWEMtwb_iGxlHApJFlOSmyjRdjTE-NjcQqcAb7ubae6xK84JhitahzNM9T_Y4938hC4UeU9f-gYhrrVzuxkuhmVYWx_QbEKXiNRNt6Xs-bTYW1oCeJzOW0mZo0xtDNz67XBNKbsVonAqLeUMMuIRhv0Ps4vPofqYOvZ7dTe_SgXlTNAkHqnt4URHbA/s1600/Screenshot%202026-12-11%20at%201.42.51%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="374" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJyoWEMtwb_iGxlHApJFlOSmyjRdjTE-NjcQqcAb7ubae6xK84JhitahzNM9T_Y4938hC4UeU9f-gYhrrVzuxkuhmVYWx_QbEKXiNRNt6Xs-bTYW1oCeJzOW0mZo0xtDNz67XBNKbsVonAqLeUMMuIRhv0Ps4vPofqYOvZ7dTe_SgXlTNAkHqnt4URHbA/w495-h374/Screenshot%202026-12-11%20at%201.42.51%E2%80%AFPM.png" width="495" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br />As I have noted in several blogs, very strong El Niño years, such as this year, are different animals from moderate or strong El Niños, with the very strong (or "Super") El Niños <b>bringing more precipitation than normal and decent mountain snowpack.</b></span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">For example, consider the 1982-83 El Niño.&nbsp; The precipitation in Olympia that year was well <b>above normal.</b></span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm-28zNbCPxQ86pVHPDUzst64s6X-G2XbBTT8B0wAtOAyUGMUH29R12DFCg0bXzBtv8so0Bu9jG8qDQTH_4WVbwZk4Iw39T32jT9DKjSHukl0fu4krwhsxsE8IhqazlR7Z4oa0zw5TF0paRkvzhZZpLO4XVYkK7JzSyWUhKqaS4F85s4yZ-BMjhDOwsAY/s1600/Screenshot%202026-12-11%20at%202.05.39%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="207" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm-28zNbCPxQ86pVHPDUzst64s6X-G2XbBTT8B0wAtOAyUGMUH29R12DFCg0bXzBtv8so0Bu9jG8qDQTH_4WVbwZk4Iw39T32jT9DKjSHukl0fu4krwhsxsE8IhqazlR7Z4oa0zw5TF0paRkvzhZZpLO4XVYkK7JzSyWUhKqaS4F85s4yZ-BMjhDOwsAY/w643-h207/Screenshot%202026-12-11%20at%202.05.39%E2%80%AFPM.png" width="643" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">The snowpack that year was unremarkable:</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil7X6cGSBdAp6ow3K9mGvQhNeUHaAM3XIt21KflqZo_WDu-pivEgpIsLPz5KD6wGx0hkqZ3Zh_zP7tTZkRrstzHCw6qlDnGl9Pmv6GSklZcVWbn8T2Aj1NjewMheHeL8Pr5_cdWuO_Gj9S7GH_UYavljg1km8XbzuU2ffcLtDWta9pGy3_X_hVO0AAuk4/s1600/Screenshot%202026-12-11%20at%202.14.22%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="371" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil7X6cGSBdAp6ow3K9mGvQhNeUHaAM3XIt21KflqZo_WDu-pivEgpIsLPz5KD6wGx0hkqZ3Zh_zP7tTZkRrstzHCw6qlDnGl9Pmv6GSklZcVWbn8T2Aj1NjewMheHeL8Pr5_cdWuO_Gj9S7GH_UYavljg1km8XbzuU2ffcLtDWta9pGy3_X_hVO0AAuk4/w488-h371/Screenshot%202026-12-11%20at%202.14.22%E2%80%AFPM.png" width="488" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br />So prepare your skis.&nbsp; Find your snowshoes.&nbsp; The next few weeks should bring lots of flakes.&nbsp;</span></div><div><span style="font-family: inherit; font-size: medium;">_____</span></div><div><span style="font-family: inherit; font-size: medium;"><div class="separator" style="clear: both;"><b><span style="font-family: inherit; font-size: medium;">Seattle WindWatch is Going to End</span></b></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;">One of the most important local forecasting tools is SeattleWindWatch (see below), probably the most sophisticated local wind prediction system in the U.S.</span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both;"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD9DqH6NzpPNUZD9M8oCqzBHaAofHsGgvN1I7GSbpQjZUpG4ZzD4znH_ZzR4FwhJ9QojGmawFoZvCYexhrPqyXPrqKI4qAF4lXFhOCrjLF3wVKONK89wihmFhz1NoaDSMr5xpXkGNL9YapqKy7uVevILCMcDTAUWTS_CJTk8SdofccAdgjqxEtdqf6eCc/s1600/Screenshot%202026-12-09%20at%2012.54.30%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img alt="" height="303" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD9DqH6NzpPNUZD9M8oCqzBHaAofHsGgvN1I7GSbpQjZUpG4ZzD4znH_ZzR4FwhJ9QojGmawFoZvCYexhrPqyXPrqKI4qAF4lXFhOCrjLF3wVKONK89wihmFhz1NoaDSMr5xpXkGNL9YapqKy7uVevILCMcDTAUWTS_CJTk8SdofccAdgjqxEtdqf6eCc/w483-h303/Screenshot%202026-12-09%20at%2012.54.30%E2%80%AFPM.png" width="483" /></span></a></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><span style="font-family: inherit; font-size: medium;">Seattle City Light has supported this system, which was developed at the University of Washington.&nbsp; It is <b>far more skillful</b> than the National Weather Service and other local wind sources (e.g., Windy).</span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;">It provides detailed wind forecasts over City Light's area of responsibility, helping City Light staff and local residents prepare for major wind events.&nbsp;&nbsp;</span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;">I recently learned they have decided not to support it anymore.<br /><br /></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><b>In a period of increasing concern about increasingly extreme weather and climate change, local agencies must have the most skillful meteorological guidance, guidance that is proven to reduce loss of life and property loss.</b></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;">Thus, Seattle City Light's decision to give up such highly skillful wind guidance is unfortunate.</span></div><div class="separator" style="clear: both;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both; text-align: center;"><br /></div><div class="separator" style="clear: both; text-align: center;"><br style="font-size: medium;" /></div><br /></span></div>]]></content:encoded>
-</item>
-<item>
-<title>Christmas Shipping</title>
-<link>https://store.xkcd.com/</link>
-<guid isPermaLink="false">f68624796e4b35e3</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>xkcd.com</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;xkcd.com&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>xkcd.com</b>.</p><hr/><img alt="The xkcd store is currently shipping for christmas." src="https://imgs.xkcd.com/store_news/news_christmas_2026_2x.png" title="xkcd store news" /><p><em>The xkcd store is currently shipping for christmas.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Bank Exchange</title>
-<link>https://xkcd.com/3336/</link>
-<guid isPermaLink="false">ee078af82de21254</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>xkcd.com</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;xkcd.com&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>xkcd.com</b>.</p><hr/><img alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." src="https://imgs.xkcd.com/comics/bank_exchange.png" title="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." /><p><em>Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.</em></p><p><a href="https://www.explainxkcd.com/wiki/index.php/3336">Still not sure? Explain this comic</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Calvin and Hobbes - 2026-12-11</title>
-<link>https://www.gocomics.com/calvinandhobbes/2026/12/11</link>
-<guid isPermaLink="false">75474747059f4a07</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Calvin and Hobbes</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-11 Calvin and Hobbes&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
-<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-11</p>
-    <div class="comic-panel" style="margin: 15px 0;">
-        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/e6dcc230b42f013fd085005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
-        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
-    </div>
-</div>]]></content:encoded>
-</item>
-<item>
-<title>‘Rebuild What, Exactly?’</title>
-<link>https://daringfireball.net/linked/2026/12/11/rebuilt-what-exactly</link>
-<guid isPermaLink="false">59700b3ca35e4320</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Daring Fireball</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber points to a sharp engineer&amp;#x27;s take on why calls to rearchitect iOS miss how the work actually happens. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Sam Henri Gold, expanding on his brilliant tweet that I quoted this week, this time with, as he says , “an honest engagement with the source material”: If you work on any of this stuff for a living, being told to fundamentally rearchitect iOS is about as actionable as being told to fundamentally rearchitect a hospital. I’m going to need to know whether you take issue with the plumbing or the practice of medicine. Gurman spends quite a bit of the article lamenting the persistence of the app grid,&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Gruber points to a sharp engineer&#x27;s take on why calls to rearchitect iOS miss how the work actually happens. (score 8)<p>From <b>Daring Fireball</b>.</p><hr/>
-<p>Sam Henri Gold, expanding on <a href="https://x.com/samhenrigold/status/2130110642027913550">his brilliant tweet</a> that <a href="https://daringfireball.net/2026/12/britches_resizing">I quoted</a> this week, this time with, <a href="https://x.com/samhenrigold/status/2130822376455631317">as he says</a>, “an honest engagement with the source material”:</p>
-
-<blockquote>
-  <p>If you work on any of this stuff for a living, being told to
-fundamentally rearchitect iOS is about as actionable as being told
-to fundamentally rearchitect a hospital. I’m going to need to know
-whether you take issue with the plumbing or the practice of
-medicine.</p>
-
-<p>Gurman spends quite a bit of the article lamenting the persistence
-of the app grid, so I have to assume at least some of this is
-about SpringBoard. He invokes George W. Bush’s presidency and
-LeBron James’ early career to convey how old this interaction
-model is. Man, oh man do I have some troubling news about how old
-the text insertion cursor is.</p>
-</blockquote>
-
-<p>The whole essay is splendid; I endorse it wholeheartedly. I love this bit in particular:</p>
-
-<blockquote>
-  <p>A lot of my job is like this, too. I can spend an inordinate
-amount of time moving something around by a few pixels or tweaking
-a particle emitter’s lifetime by one second increments. If you
-asked me how far I wanted to move it before I’d started moving it,
-I wouldn’t know what to tell you. That’s why I’m moving it. With
-my hand.</p>
-
-<p>Consider the amount of information you get out of dragging the
-warmth slider in Photos all the way to the right and then slowly
-bringing it back. I can do that in about two seconds. Now imagine
-having to sit there dictating successive amendments to the white
-balance of a photograph. A little warmer. No, less than that.
-Somewhere between the second and third ones. You’d start to lose
-your goddamn mind.</p>
-
-<p>I want an extraordinarily capable agent on my phone. I also want a
-warmth slider. In the course of using my phone on any given
-afternoon, I suspect I’ll avail myself of both.</p>
-
-<p>And I can’t fathom why the two modes of computing need to be
-mutually exclusive.</p>
-</blockquote>
-
-<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">samhenri.gold/blog/20261209-rebuild-what-exactly/</a></strong></em></p>
-]]></content:encoded>
-</item>
-<item>
-<title>Voyager 1 speaks again, thanks to an ancient bug fix ↦</title>
-<link>https://sixcolors.com/link/2026/12/voyager-1-speaks-again-thanks-to-an-ancient-bug-fix/</link>
-<guid isPermaLink="false">779b0d58f6346ae8</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Six Colors</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Voyager 1 is talking again thanks to an old bug fix, a great engineering story. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Six Colors&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;NASA: On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas. …&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Voyager 1 is talking again thanks to an old bug fix, a great engineering story. (score 8)<p>From <b>Six Colors</b>.</p><hr/><h3>by Jason Snell</h3><h1><a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/">Voyager 1 speaks again, thanks to an ancient bug fix</a></h1>
-
-					<p><a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/">NASA</a>:</p><blockquote><p>On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and engineering data to ground antennas. …</p><p>Twice before in the mission’s history — in 1981 and 2023 — Voyager 1 stopped sending data but continued to transmit a carrier signal. The issue happened for a different reason each time. To try to find a solution to the current issue, the team consulted documentation from both previous instances and were ultimately assisted by records from 1981 documenting how misconfigured state vectors had caused a communications interruption.</p></blockquote><p>That’s right. A 1970s computer currently 16.1 billion miles from Earth was debugged thanks to a well-documented 45-year-old bug report. (And keep in mind, it now takes 48 hours for NASA to send any message to Voyager 1 and get a reply, because it’s a full <a href="https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/">light day</a> away from us.)</p><p>[Via <a href="https://mastodon.social/@benroyce/117765769634526586">Ben Royce</a>]</p>]]></content:encoded>
-</item>
-<item>
-<title>GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</title>
-<link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
-<guid isPermaLink="false">6c61681b808fda43</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; GitHub, a Microsoft company, confirms enterprise customer data was exposed in its supply chain breach. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company&amp;#x27;s&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> GitHub, a Microsoft company, confirms enterprise customer data was exposed in its supply chain breach. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg"/>
-    <p>The <a href="https://thehackernews.com/2026/05/github-internal-repositories-breached.html">May supply chain attack on </a><a href="https://thehackernews.com/2026/05/github-internal-repositories-breached.html">GitHub</a> exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.</p>
-    <p>Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.</p>
-    <p>That information sat in the company's own repositories, not in customer accounts. "No data hosted within customer enterprises, organizations, or repositories was impacted," it said in the update.</p>
-    <p>The exposed data is mainly operational and administrative, covering account setup, support, platform administration and configuration. Some records include names and business contact details. The company describes the amount as limited and has not said how many customers are affected.</p>
-    <p>Notices went to each affected organization's designated security contact. An organization that was not contacted had no customer information tied to its account in the review, according to the company.</p>
-    <p>In May, the company acknowledged that some of its internal repositories hold customer information, such as excerpts of support interactions, and promised to notify customers if it found any impact. At the time it said the attacker's claim of roughly 3,800 stolen repositories was "directionally consistent" with its investigation, without confirming a number.</p>
-    <p>Yesterday's <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">incident update</a> settles both points: the content review of the copied repositories found customer-provided information, and further forensic analysis produced the higher count.</p>
-    <p>One copied repository held the private key used to sign GitHub Enterprise Server update packages. That signature lets customers confirm, during a manually initiated update, that the software really came from the company. The key was replaced in May, outside the normal patch cycle, and <a href="https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/">the rotation instructions</a> for administrators were issued on May 26.</p>
-    <p>The company reports no misuse of the key, and said in May that all binaries it hosts are valid. Administrators of self-hosted instances who have not completed the key swap should run it now using those instructions.</p>
-    <p>The May intrusion traced back to another supply chain attack. On May 11, malicious versions of 42 @tanstack/* npm packages carried a credential stealer onto the machines that installed them before being pulled the same day, the TanStack project said in a <a href="https://tanstack.com/blog/npm-supply-chain-compromise-postmortem">detailed postmortem</a>.</p>
-    <p>One of the tokens stolen in that campaign belonged to a contributor to Nx Console, an extension for Visual Studio Code, according to its maintainer Nx. On May 18, the attacker used that token to publish a malicious build of the extension, version 18.95.0. The build was pulled from both marketplaces within the hour, and the maintainer documented the compromise in a <a href="https://github.com/nrwl/nx-console/security/advisories/GHSA-c9j4-9m59-847w">security advisory</a> and an <a href="https://nx.dev/blog/nx-console-v18-95-0-postmortem">incident postmortem</a>.</p>
-    <p>Auto-update then put the malicious build on a GitHub employee's laptop, where it stole the employee's GitHub CLI OAuth token. With that token and compromised bot credentials, the attacker copied the internal repositories and ran workflows in 11 of them that printed the repository and organization secrets available to those workflows.</p>
-    <p>The malicious extension is tracked as CVE-2026-48027 (CVSS score: 9.3) and has been in CISA's Known Exploited Vulnerabilities catalog since May 27, per its <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-48027">CVE record</a>. The first clean release is 18.100.0, and anyone who had 18.95.0 installed should also rotate every credential that machine could reach.</p>
-    <p>The company says the intrusion was contained as of May 23. Since then it has rotated and revoked credentials, isolated and reimaged the affected laptops, reviewed the exposed code and fixed a limited number of flaws it found there, and pinned third-party GitHub Actions to full commit SHAs across about 1,950 internal repositories, a policy enforced since June 10.</p>
-    <p>Other changes are still in progress, including an allowlist for VS Code extensions, automatic revocation of tokens that behave unusually, workflow logs that cannot be erased, and limits on its Slack integrations.</p>
-    <p>CISA's May <a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/419668f">supply chain bulletin</a> lists mitigation steps for organizations that may have been exposed.</p>
-    <p>A group calling itself TeamPCP claimed responsibility for the breach and posted excerpts from file listings to back its claim, according to a <a href="https://www.ox.security/blog/teampcp-strikes-again-how-a-trojan-vs-code-extension-brought-down-github/">technical analysis</a> by security vendor OX Security. GitHub has not named the attacker. It says it does not expect further impact and will notify customers directly if that changes.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Thai Opposition Leader&#x27;s iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
-<link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
-<guid isPermaLink="false">2878273d4835d29e</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Citizen Lab finds Paragon spyware on an iPhone built to survive reboots and iOS updates, big Apple security news. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto&amp;#x27;s Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Citizen Lab finds Paragon spyware on an iPhone built to survive reboots and iOS updates, big Apple security news. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg"/>
-    <p>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.</p>
-    <p>Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the spyware's maker.</p>
-    <p>Natthaphong leads the progressive People's Party and ran for prime minister in the February 8 election, where his party came second. "We find with high confidence that his device was infected with Paragon's mercenary spyware," the report says.</p>
-    <p>Natthaphong posted screenshots on November 3 of an Apple threat notification that read, "Apple detected that you are being targeted by a mercenary spyware attack."</p>
-    <p>A government spokesman called the opposition's suggestion of state involvement baseless at the time, and former prime minister Abhisit Vejjajiva said he had received a similar warning. Which spyware was involved was not known at the time.</p>
-    <p>The report dates the five exploitations, each on or around a political moment, and does not rule out more:</p>
-    <ul>
-      <li>February 4: two days before the People's Party's final election rally</li>
-      <li>February 9: the day after the election, as Natthaphong called for an investigation into the results and the government announced that he and 44 other politicians had committed wrongdoing by seeking to amend the lèse-majesté law, which makes insulting the monarchy a crime</li>
-      <li>March 13: the day before Parliament's first sitting</li>
-      <li>May 19: as he petitioned the constitutional court over an emergency decree, five days after he became opposition leader</li>
-      <li>June 26: two days before local elections, and days before a Supreme Court hearing in the lèse-majesté matter</li>
-    </ul>
-    <p>The two February infections changed iOS system files, and the three later exploitations relied on those changes, Citizen Lab said. The operating system may have been modified to facilitate future exploitation.</p>
-    <p>What those later exploitations did is not established. The possibilities include maintaining or updating the implant, cleaning up traces, and loading new capabilities.</p>
-    <p>The spyware could upload call history and chat messages from apps such as Signal and WhatsApp. The attacker may have had uninterrupted access from February until evidence collection began in November, and possibly thereafter, the report says.</p>
-    <p>Paragon's spyware was first detected on an iPhone in 2025, during an investigation into <a href="https://thehackernews.com/2025/06/apple-zero-click-flaw-in-messages.html">journalists in Italy</a> that confirmed the presence of one infected device. That attack used a zero-click flaw in Apple's Messages app, fixed in iOS 18.3.1, and the report described no way to survive a restart or an update.</p>
-    <p>The new attribution rests on two indicators the lab calls PRETZELBATH, a pattern of activity, and PRETZELBASKET, a set of persistent iOS modifications, both first found during the Italy cases, according to its <a href="https://citizenlab.ca/research/thai-opposition-leader-hacked-with-paragon-spyware-during-2026-elections/">forensic report</a>.</p>
-    <p>A Thai phone number associated with the attacker was found on the device and linked to the February infections. The report gives no further detail on it and names no customer behind the operation.</p>
-    <p>Natthaphong's party suggested in November that the state could be behind the targeting, a claim a government spokesman rejected when the <a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/04/thai-opposition-leader-targeted-in-spyware-attack-party">threat notification</a> became public. A spokesperson for Prime Minister Anutin Charnvirakul's government did not immediately respond to the new findings, Reuters said in a <a href="https://whtc.com/2026/12/10/thai-opposition-leader-targeted-by-paragon-spyware-watchdog-says/">wire story</a> today.</p>
-    <p>Paragon, a surveillance vendor founded in Israel and owned by a U.S. private equity firm since 2024, did not return the agency's requests for comment. Apple did not address the Thai cases directly, saying its notifications are meant to inform at-risk users without tipping off the attackers.</p>
-    <p>In an <a href="https://thehackernews.com/2022/07/pegasus-spyware-used-to-hack-devices-of.html">earlier Pegasus campaign</a>, at least 30 Thai activists, academics, lawyers, and NGO workers were hacked with NSO Group's spyware between October 2020 and November 2021, a 2022 Citizen Lab investigation found, several of them shortly before protests or other political events.</p>
-    <p>An infrastructure mapping the lab published in March 2025 listed Australia, Canada, Cyprus, Denmark, Israel, and Singapore as <a href="https://thehackernews.com/2025/03/six-governments-likely-use-israeli.html">suspected customers</a> of Paragon. Thailand was not on that list.</p>
-    <p>The lab assesses that the February access came through an Apple service, which the report does not name, and that changes Apple has made since then mitigate those entry points. That leaves keeping iOS current as the defense the findings support, though the spyware on Natthaphong's phone was set up to survive updates once it was installed.</p>
-    <p>The investigation, conducted with the Thai organizations iLaw and Digital Reach, is continuing.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Introducing Point to Point | Rivian</title>
-<link>https://www.youtube.com/watch?v=TSGppI8tCI4</link>
-<guid isPermaLink="false">9d030493fdde30e1</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Rivian</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Rivian&amp;#x27;s hands-off Point to Point driving starts rolling out next week, straight from Rivian. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Rivian&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Pick a destination, and your Rivian navigates there, handling acceleration, steering, stoplights, and intersections, with the driver supervising at all times: hands off, eyes on the road. Point to Point starts rolling out to our early access program participants next week and deploys to all Autonomy+ customers mid-2027. SUBSCRIBE: https://www.youtube.com/@Rivian?sub_confirmation=1 Sign Up for Rivian Updates: https://rivn.co/tell-us-more Instagram: https://www.instagram.com/rivianofficial Twitter&lt;/p&gt;</description>
-</item>
-<item>
-<title>Have Your AI Agent Call My AI Agent</title>
-<link>https://spyglass.org/have-your-ai-agent-call-my-agent/</link>
-<guid isPermaLink="false">3b94aa9e5d708fae</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>Spyglass</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Kafka on AI agents talking to each other, a real shift in how people will get things done. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Spyglass&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;People are getting in the way of AI planning...&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Kafka on AI agents talking to each other, a real shift in how people will get things done. (score 7)<p>From <b>Spyglass</b>.</p><hr/><img alt="Have Your AI Agent Call My AI Agent" src="https://storage.ghost.io/c/af/ca/afcaa655-46e2-45b8-889a-2881de5cce69/content/images/2026/12/Gemini_Generated_Image_dqfunsdqfunsdqfu.jpeg" /><p>The other day, a friend was in town and we were set to get dinner. When time came to pick the place, we both naturally turned to our AI agents to come up with some recommendations. Interestingly enough, the lists our agents came back with had a couple overlaps, including the place we ended up picking. It was great. Good job, agents. But it also got me thinking...</p><p>Shouldn&apos;t a very obvious feature of such agents be triangulation? That is, if you&apos;re, say, having dinner with a friend, shouldn&apos;t your agent <a href="https://spyglass.org/birthday-bots/">reach out to</a> their agent, not just to coordinate <em>times</em>, but also potential <em>venues</em>? My agent knows <a href="https://spyglass.org/proactive-ai-is-the-key/">my preferences</a>, but it doesn&apos;t know those of my friend. But my friend&apos;s agent knows those, obviously. So rather than using humans as the go-between in the situation above, shouldn&apos;t they just coordinate this directly?</p><p>Yes, I&apos;m talking about a social feature. And a potential network effect. Between agents.</p><p>It&apos;s an idea so obvious that all the big players in AI must be working on it. And while there have been some protocols for agent-to-agent <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful?ref=spyglass.org">interoperability</a> and communication &#x2013; including one <a href="https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/?ref=spyglass.org">literally called Agent2Agent</a> developed by Google and <a href="https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation/?ref=spyglass.org">given to the Linux Foundation</a> to maintain &#x2013; what I&apos;m suggesting is a little more complicated. </p><p>Beyond data privacy, there&apos;s a risk of lock-in here. That is, in an ideal world, if my agent is powered by Anthropic and my friend&apos;s is powered by OpenAI, they should be able to talk to one another. But it&apos;s probably a good bet that they&apos;ll try to keep such information sharing &quot;on network&quot; as it were. Personal data privacy will undoubtedly be the stated reason, and that&apos;s perhaps not even wrong, but it could push AI &#x2013; at least AI apps and services &#x2013; into more of a winner-takes-all mode.</p><p>Perhaps there&apos;s a way to obfuscate such data so that different company agents can only see when there&apos;s alignment on that restaurant recommendation, but that&apos;s a pretty low-stakes bit of data anyway. Things may get more messy if you, say, asked your agent to talk to someone else&apos;s agent for birthday present recommendations and it came back with ideas based on preferences the human would rather not be shared. So maybe you could make more granular controls for sharing such information, but this also makes such an idea and product complicated, fast.</p><p>There&apos;s something also dystopian around asking your agent to figure out what a friend wants for a present rather than trying to put in the thought to come up with something on your own. But as someone who has always been awful at picking presents for others, I would certainly welcome such a feature &#x2013; and wouldn&apos;t the person on the receiving end as well? Rather than a crap present, they suddenly could get something they actually wanted! It doesn&apos;t just have to be the thought that counts!</p><p>I know there are a few startups working on this general idea, and Instinct offers some element of this by leveraging group chats. But it feels like a fairly fundamental feature of a bigger personal assistant AI agent play. That is to say, it feels like Anthropic or OpenAI or Google or Meta is going to own this space. The question again is if and when they all move in this direction if their agents can talk to one another...</p><p>I could see a world in which some high-level personal preference information could be shared between competing agents, but the better, deeper experience requires users to be using the same company&apos;s agents. And again, this could lead to lock-in and network effects. Just imagine you wanted to throw a dinner party but rather than sending an email or message to everyone you want to invite to check on potential dates, you could just query your AI to check the calendars of everyone you would want to invite. Obviously, those people would have to opt-in to sharing such information, but it could certainly save time and some logistical headaches. </p><p>And while any one of these examples may not take a lot of time, in aggregate, there&apos;s some real, meaningful <a href="https://spyglass.org/with-ai-email-may-actually-morph-into-a-task-list/">time savings</a> to be had, I imagine. Just as will be the case with <a href="https://spyglass.org/ai-agent-email/">handing over email responsibilities</a> in general to those agents.</p><p>Other random thoughts/concerns would be around if one agent were stronger than another would it always &quot;win&quot; the decision? Perhaps trivial for dinner spots, but more important for other debates. Does this point to a world where these agents need to meet in a &quot;neutral&quot; spot for decisions to be &quot;overseen&quot; by a <em>third</em> agent? What started as dinner is now sounding like a courtroom drama...</p><figure class="kg-card kg-image-card"><img alt="Have Your AI Agent Call My AI Agent" class="kg-image" height="1125" src="https://storage.ghost.io/c/af/ca/afcaa655-46e2-45b8-889a-2881de5cce69/content/images/2026/12/Gemini_Generated_Image-1.jpeg" width="2000" /></figure><div class="kg-card kg-callout-card kg-callout-card-accent"><div class="kg-callout-emoji">&#x1f447;</div><div class="kg-callout-text"><b><strong style="white-space: pre-wrap;">This week for members of </strong></b><a href="https://spyglass.org/the-inner-ring/"><i><b><strong class="italic" style="white-space: pre-wrap;">The Inner Ring</strong></b></i></a><b><strong style="white-space: pre-wrap;">...</strong></b></div></div><figure class="kg-card kg-bookmark-card"><a class="kg-bookmark-container" href="https://spyglass.org/thoughts-on-apples-pixar-lamp-googles-endless-geminis/"><div class="kg-bookmark-content"><div class="kg-bookmark-title">Apple&apos;s Pixar Lamp &#x2022; Google&apos;s Endless Geminis</div><small><div class="kg-bookmark-description">Apple&apos;s HomeView follow-up sounds decidedly Pixar-like. Google&apos;s latest enterprise product sounds decidedly like every other Google AI product. Read on for thoughts on&#x2026;</div></small></div></a></figure><figure class="kg-card kg-bookmark-card"><a class="kg-bookmark-container" href="https://spyglass.org/thoughts-on-jensens-testimony-darios-pacing-thoughts/"><div class="kg-bookmark-content"><div class="kg-bookmark-title">Jensen&apos;s Testimony &#x2022; Dario&apos;s Pacing Thoughts</div><small><div class="kg-bookmark-description">Jensen Huang did himself &#x2013; nor the broader AI industry &#x2013; no favors last week with his testimony before Congress. Meanwhile, Dario Amodei might do himself a favor by writing in a style that human beings will actually read &#x2013; which is to say, shorter. Read on for thoughts on&#x2026;</div></small></div></a></figure><figure class="kg-card kg-bookmark-card"><a class="kg-bookmark-container" href="https://spyglass.org/thoughts-on-netflixs-taste-test-microsofts-final-frontier-of-ai/"><div class="kg-bookmark-content"><div class="kg-bookmark-title">Netflix&apos;s &quot;Taste&quot; Test &#x2022; Microsoft&apos;s Final Frontier (of AI)</div><small><div class="kg-bookmark-description">Netflix seems back in full-on testing mode with a focus on the 3 Ts: taste, talent, and theaters. Meanwhile, Microsoft is out there trying to shift some goal posts around AI as they too wish to &quot;pace&quot; (or even pause) the frontier. Read on for thoughts on&#x2026;</div></small></div></a></figure>]]></content:encoded>
-</item>
-<item>
-<title>My Favorite Skeuomorphic iPhone Duo Apps</title>
-<link>https://www.macstories.net/reviews/my-favorite-skeuomorphic-iphone-duo-apps/</link>
-<guid isPermaLink="false">9068e829725b6258</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>MacStories</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Viticci-style roundup of playful skeuomorphic iPhone Duo apps, the whimsy and design craft Jack likes. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;MacStories&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Skeuomorphic iPhone Duo apps: TypeDraw, Fenlin, Deck-Man, Stations and Ripple Player. Even before the iPhone Duo hit the Apple scene, we were seeing a resurgence of skeuomorphic design among iPhone and iPad app developers, but with the release of the Duo, the trend has accelerated, and it’s not hard to see why. The iPhone Duo […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Viticci-style roundup of playful skeuomorphic iPhone Duo apps, the whimsy and design craft Jack likes. (score 7)<p>From <b>MacStories</b>.</p><hr/><div class="media-wrapper"><img alt="Skeuomorphic iPhone Duo apps: TypeDraw, Fenlin, Deck-Man, Stations and Ripple Player." src="https://cdn.macstories.net/images/uploads/2026/12/11/skeuomorphic-apps-hero-v2-1797003134354-a81a21b6c0.png" /><p><em>Skeuomorphic iPhone Duo apps: TypeDraw, Fenlin, Deck-Man, Stations and Ripple Player.</em></p><p class="image-caption">Skeuomorphic iPhone Duo apps: TypeDraw, Fenlin, Deck-Man, Stations and Ripple Player.</p></div>
-<p id="p2">Even before the iPhone Duo hit the Apple scene, we were seeing a resurgence of skeuomorphic design among iPhone and iPad app developers, but with the release of the Duo, the trend has accelerated, and it’s not hard to see why. The iPhone Duo looks like a passport or pocket notebook. Combine that, the variety of ways the Duo can be posed, and developers’ imaginations, and the result is a wide field of apps designed to mimic real-world objects. Here are some of my favorites:</p>
-<h2 id="deck-man"><a href="https://apps.apple.com/us/app/deck-man-cassette-player/id6817070335" rel="noopener noreferrer">Deck-Man</a></h2>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/deck-man-closed-1796936750482-2bc2be55dd.png" /><p class="image-caption"></p></div>
-<p id="p4">Over the summer, <a href="https://viditb.com" rel="noopener noreferrer">Vidit Bhargava</a> attended <a href="https://x.com/bitrig/status/2113358024421318917?a=Z8Cvwb4_QdB3t_LEcJI&amp;s=20" rel="noopener noreferrer">a hackathon thrown by Bitrig</a>, one of many companies making no-code tools for building apps for Apple platforms. Vidit took the opportunity to build Deck-Man, a music app that looks like a classic Sony Walkman, which he also <a href="https://www.macstories.net/stories/building-for-iphone-duo-in-app-developers-own-words/" rel="noopener noreferrer">demoed in New York at an Apple press event</a>.</p>
-<p id="p5">Deck-Man works with Apple Music and local files, with Spotify support planned for the future. Once that’s set up, you can play, pause, fast-forward, rewind, and eject your virtual cassette, complete with realistic Walkman button sounds. As the music plays, the cassette’s spindles turn.</p>
-<p id="p6">Opening the iPhone Duo pauses the music, revealing the cassette and a carousel of albums from which to pick, along with search functionality and the option to switch to a track list view. From this view you can also choose among several excellent retro themes for the player. Tap on the cassette and every so often the tape unwinds outside the cassette, requiring you to wind it back up, which is a great touch.</p>
-<p id="p7"><!--more--></p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/deck-man-albums-1796936745267-cd695881c5.png" /><p class="image-caption"></p></div>
-<p id="p9">I’m not switching to Deck-Man from the Music app, but I’ve enjoyed playing around with it for fun every so often. It’s a wonderful bit of nostalgia to carry in your pocket, with an album-focused approach to music that I love.</p>
-<h2 id="stations"><a href="https://apps.apple.com/us/app/stations-retro-radio-player/id6458877273" rel="noopener noreferrer">Stations</a></h2>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/stations-closed-1796938635236-2841618787.png" /><p class="image-caption"></p></div>
-<p id="p11">Stations is another excellent skeuomorphic music app that is dedicated to Apple Music’s radio stations. When the iPhone Duo is closed, the app looks like a small handheld radio with a radio frequency dial at the top and presets for Apple Music radio stations like Discovery, Energy, and Love. In the middle of the screen is an old-school simulated speaker grille. Fold your Duo partway and folding becomes another way to tune in a radio station, which is a fun touch.</p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/stations-fold-to-tune-1796939511332-a9faff2886.png" /><p class="image-caption"></p></div>
-<p id="p13">When the iPhone Duo is open, the larger screen gives music and Stations’ design more room to breathe. The functionality doesn’t change, but you have access to all the preset stations, which are customizable, plus other stations like Apple Music’s live radio stations, genre stations, and stations based on your Apple Music library. The app includes static and button-pushing sound effects that are excellent.</p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/stations-open-1796938639892-9772f3caa9.png" /><p class="image-caption"></p></div>
-<p id="p15">What I love most about Stations, though, is its depth. The app isn’t just a push-button front end for a handful of stations. It can play that role when that’s all you need, but you can also dig into views for each station to browse song lists, which allows you to skip around, and access artists featured on a station, so you can easily jump to artist-based stations. Plus there’s support for search, scrobbling, and song recognition, which make it a great music discovery tool too.</p>
-<p id="p16">Stations also works on the iPad, Mac, and Vision Pro. The app comes with the Family Silver radio theme, and an in-app purchase adds more than a dozen additional fun themes, plus widgets, Live Activities, and an Apple Watch remote.</p>
-<h2 id="ripple-player"><a href="https://apps.apple.com/us/app/ripple-player/id6828347986" rel="noopener noreferrer">Ripple Player</a></h2>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/ripple-player-closed-1796936786726-e0875a98e8.png" /><p class="image-caption"></p></div>
-<p id="p18">Ripple stacks up your Apple Music as record albums, puts a turntable on water, and lets the music create mesmerizing ripples that radiate out from the album as it plays. I’m a fan of apps that focus on playing albums one at a time from front to back. What’s unique about Ripple is its trippy visualization. It draws you in and focuses you on the music in a way I didn’t expect.</p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/ripple-player-shelf-1796936807735-1d7f9b1e14.png" /><p class="image-caption"></p></div>
-<p id="p20">Closed, Ripple displays the turntable on water; open, it adds your stack of albums and additional controls for settings and expanding the turntable’s stage. I especially love that Ripple uses your iPhone’s microphone to create the waves that radiate out to the beat of the music. Not only is the water animation excellent, but the effect immediately brought me back to days when visualizers (which are still part of the Mac’s Music app) were a bigger deal than they are today. The bottom line is that listening to one of your favorite albums as water ripples across the iPhone Duo’s screen is a great way to unwind after a long day. I highly recommend trying it.</p>
-<h2 id="fenlin"><a href="https://apps.apple.com/us/app/fenlin-planner-calendar/id6823951987" rel="noopener noreferrer">Fenlin</a></h2>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/fenlin-week-view-1796936762651-80b0ee63be.png" /><p class="image-caption"></p></div>
-<p id="p22">Fenlin is a day planner for tracking calendar events and tasks. On a closed iPhone Duo, it looks like an intricately detailed leather-bound planner snapped shut on a table. Open the Duo and a realistic binder view displays a week of calendar events and tasks at a time. The app uses a handwritten font to complete the look. If you rotate the Duo to portrait, the UI transforms to a day view on the top half of the screen and a month view at the bottom, making for quick navigation from day to day. The sense of working with a real day planner is enhanced by Fenlin’s excellent page curl effect.</p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/fenlin-day-view-1796936756267-a734fd3c46.png" /><p class="image-caption"></p></div>
-<p id="p24">Events and reminders are simple, which makes sense given the limited space. Each has a title, date, time, and either a calendar or list. In addition to the default Classic look, Fenlin offers five other cover colors, four paper types, two paper colors, five fonts, and four ink colors.</p>
-<p id="p25">Fenlin reminds me a lot of the stitched leather look of Contacts on the iPad back in the iOS 6 days. It’s not a look for everyone, but I think it fits far better on the iPhone Duo than it ever did on the iPad. With a device that looks and works like a little book-style notepad, a day planner feels right at home.</p>
-<h2 id="typedraw"><a href="https://apps.apple.com/us/app/typedraw/id6822194774" rel="noopener noreferrer">TypeDraw</a></h2>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/typedraw-cover-1796936816559-c4c4ec33bb.png" /><p class="image-caption"></p></div>
-<p id="p27">Back in the pre-iPhone days I was a diehard fan of Moleskine notebooks. I carried one around with me and kept notes on everything I worked on, so nothing slipped through the cracks. I don’t miss those days. I prefer working with digital notes that sync and are backed up everywhere. But I do occasionally miss the idea of carrying a little notebook with me.</p>
-<p id="p28">TypeDraw plays to that nostalgia with a notebook app that makes incredible use of Apple’s technologies to simulate a pocket notebook, right down to the elastic band closure that sends haptic feedback when stretched. With the Duo closed, TypeDraw looks like a closed notebook. There’s a spot to add your name or other information and a button to open the notebook on the outside screen.</p>
-<div class="media-wrapper"><img alt="" src="https://cdn.macstories.net/images/uploads/2026/12/10/typedraw-notebook-1796936821066-a2b568e97d.png" /><p class="image-caption"></p></div>
-<p id="p30">Open your notebook, though, and you get the full effect of opening a two-page spread that looks just like the notebooks I so fondly remember. Like Fenlin, TypeDraw offers multiple paper types and colors to choose from, as well as a long list of handwriting fonts. Plus, you can attach photos and use Apple’s system drawing tools, adding your own doodles and images to your writing. If you’re looking for a simple way to jot down your thoughts, turning your iPhone Duo into a tiny notebook with TypeDraw is a delightful and charming way to do so.</p>]]></content:encoded>
-</item>
-<item>
-<title>SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</title>
-<link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
-<guid isPermaLink="false">f234ce2cebb6aaec</guid>
-<pubDate>Sat, 12 Dec 2026 00:16:58 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A SharePoint zero-day was exploited for two months before Microsoft patched it, plus a firmware-resistant NetScaler bootkit. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That&amp;#x27;s according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A SharePoint zero-day was exploited for two months before Microsoft patched it, plus a firmware-resistant NetScaler bootkit. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNnVZJAGcN8TOA2z18vNhSUL7IhvsGffXomrIfnVV-ZzgKhwK0vJcnr3KLMTqeaACorBdslPuzgivCImWgl0a2BJHpUOFr4hb9EaXPFDcAkP5i9wnAgfPYIb3yIN4AbuO4qRQi2uaVupLhlS5MMAUjIOkaj27ABfgyouQhFQ9pDH5GxbcfqVBciRcU23y/s1600/sharepoint-citrix.jpg"/>
-    <p>A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.</p>
-    <p>That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting telecommunications, aerospace, and other organizations in North America and Europe. The activity shares overlaps with a threat actor that Microsoft tracks as Storm-2562.</p>
-    <p>"In addition to exploiting a zero-day vulnerability, Plume Castle's campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established," the tech giant's threat intelligence and incident response teams <a href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework">said</a> in a report shared with The Hacker News.</p>
-    <p>"The stealthy tradecraft, long-term access, and theft of data including intellectual property from select targets suggest that the threat group's primary motivation is intelligence gathering, rather than financially motivated cybercrime."</p>
-    <p>Attacks mounted by Plume Castle have leveraged a combination of zero-day and N-day perimeter exploitation to deliver a firmware-upgrade-resistant bootkit dubbed FLASHHILL. This includes the abuse of external SharePoint servers using <a href="https://thehackernews.com/2026/07/cisa-adds-exploited-sharepoint-rce-zero.html">CVE-2026-56164</a> (CVSS score: 5.3), as well as the compromise of perimeter Citrix NetScaler gateways connected to backend Citrix StoreFront IIS servers to move into internal Windows domains.</p>
-    <p>Aiding in these efforts are a number of novel malware families -</p>
-    <ul>
-      <li>FLASHHILL, a C-based bootkit targeting NetScaler appliances that intercepts the FreeBSD kernel boot sequence to patch in-memory configurations, deploy root shells and PHP web shells, and load an embedded payload known as SMOKEHILL.</li>
-      <li>SMOKEHILL, a C-based trojanized 64-bit FreeBSD tar utility that retains standard archiving capabilities while keeping track of firmware upgrade processes to back up and restore FLASHHILL during NetScaler upgrades to maintain persistence.</li>
-      <li>WINDHILL, a C-based Apache HTTP Server backdoor module that provides arbitrary command execution, file system manipulation, and network proxying capabilities, while suppressing access logs.</li>
-      <li>PEATWIRE and FLOATWIRE, two ASP.NET key stealers that allow the threat actor to forge VIEWSTATE payloads and re-inject COLDSTART in memory.</li>
-      <li>PHASEWIRE, a C#-based web shell that executes payloads via BinaryFormatter deserialization.</li>
-      <li>COLDSTART, a full-featured, C# .NET post-exploitation framework that comprises nine core modules and 30 plugins.</li>
-    </ul>
-    <p>"Both pathways converged on ASP.NET cryptographic key theft, fileless WinRM lateral movement using .NET deserialization gadgets, and in-memory execution of the COLDSTART framework," Google said. "Built on a purely in-memory architecture for Microsoft IIS environments, it combines anti-forensic capabilities with modules that reassemble payloads and signal execution via encrypted HTTP request cookies."</p>
-    <p>Interestingly, Plume Castle is believed to have exploited a suspected vulnerability affecting Microsoft SharePoint servers to execute code directly inside the web server's live memory without leaving any files on disk, and ultimately load COLDSTART in early 2026.</p>
-    <p>But after Microsoft introduced stricter C# type-allowlisting controls in SharePoint in May 2026 to mitigate in-memory deserialization and VIEWSTATE exploitation, the threat actors returned, this time exploiting <a href="https://msrc.microsoft.com/update-guide/advisory/CVE-2026-56164">CVE-2026-56164</a> to re-establish COLDSTART in memory. The vulnerability was patched by Microsoft as part of its Patch Tuesday updates in July.</p>
-    <p>Exactly how the NetScaler appliances are compromised remains unclear, although evidence points to a suspected vulnerability. In response to the discovery, Citrix has <a href="https://community.citrix.com/techzone-blogs/110_security-updates/understanding-netscaler-indicators-of-compromise-what-the-ioc-feature-does-how-it-evolves-and-how-to-interpret-results/">updated</a> its Indicators of Compromise (IoC) scanner to detect the exploit. "Customers should run the updated IoC scanner as soon as possible," Citrix <a href="https://community.citrix.com/techzone-blogs/110_security-updates/security-updates-for-netscaler-adc-netscaler-gateway-and-netscaler-console-r1669/">said</a>.</p>
-    <p>Characterizing the adversary as demonstrating "some of the most technically disciplined, low-footprint espionage tradecraft" observed from a China-aligned actor, Google said the post-exploitation activity is notable for using a custom, cross-platform malware ecosystem that's designed to operate at the FreeBSD bootloader level on Citrix NetScaler perimeter appliances.</p>
-    <p>This, in turn, allows the toolkit to bypass conventional endpoint detection and response (EDR) controls, at the same time surviving system reboots, configuration resets, application patching, and appliance firmware upgrades. On Windows servers, the threat actor has been observed operating mainly in volatile process memory so as to avoid leaving a forensic footprint and evade detection by security solutions.</p>
-    <p>What's more, when potential detection was suspected, Plume Castle is said to have suspended operations for weeks, only to return to the environment to resume sustained collection of sensitive intellectual property and enterprise data.</p>
-    <p>"Plume Castle used COLDSTART to hijack legitimate web server and WinRM processes (w3wp.exe and wsmprovhost.exe) to launch stealthy lateral movement over WinRM and SMB, successfully hiding their network traffic without generating the usual command-line alerts," Google said.</p>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDoEaTAnBBpslk_sZO5lg623EZOJUu0iT_mfcuJS0rClJtgbi3VJ4HjJ1XmxPrxGlnYvib55n1gYkfw4Z2tT1uWHhyphenhyphenLeU1LRd0Rp9I0R2lrU0oYOQaXuglQNge_x_T-qLinmnSR3I9f-g4K_BjIa5H2p0LTAuOk1Sc-CBBA23E4VXhQGP6aj_TqZMPCEf5/s1600/plume.png"/>
-    <p>"Using stolen privileged and systems-management service accounts, the actor chained multi-hop WinRM sessions across internal jump hosts, Microsoft System Center Configuration Manager (SCCM) servers, Exchange servers, and domain controllers."</p>
-    <p>Once the modular framework establishes its presence in IIS or WinRM process memory, the threat actor has been found conducting the following actions -</p>
-    <ul>
-      <li>Perform extensive Active Directory and SMB reconnaissance.</li>
-      <li>Read Local Security Authority Subsystem Service (LSASS) memory directly from w3wp.exe and wsmprovhost.exe.</li>
-      <li>Escalate privileges using the harvested LSASS credentials to pivot from SCCM service accounts to Domain Admin, and move from IIS into privileged accounts through Active Directory Certificate Services (ADCS) PKINIT certificate abuse.</li>
-      <li>Abuse the elevated access to retrieve proprietary files over remote SMB shares.</li>
-      <li>Stage compressed archives disguised as .log and .logs files in C:\ProgramData.</li>
-      <li>Exfiltrate large volumes of reconnaissance data and intellectual property through the chained WinRM proxy path.</li>
-      <li>Cover up the tracks by systematically editing IIS web logs to erase malicious web requests, and patch Windows Antimalware Scan Interface (AMSI) and Event Tracing for Windows (ETW) in memory.</li>
-    </ul>
-    <p>COLDSTART is also equipped to set up infrastructure modules for handling session cryptography and next-stage plugins to carry out host, Active Directory, and SharePoint reconnaissance, move laterally across the network, tunneling, database collection, and exfiltration. Some of the plugins are listed below -</p>
-    <ul>
-      <li>PEBBLE, MOONSTONE, SNOWDRIFT, MARBLE, and CHILL, for host, process, and token reconnaissance</li>
-      <li>JADE, TUNDRA, TOEPICK, and ICEDCOFFEE, for Active Directory and network discovery</li>
-      <li>GARNET, SQUALL, DIAMOND, FLINT, and SOLSTICE, for lateral movement over WinRM, SMB, WMI, and COM and tunneling</li>
-      <li>ALABASTER, COBBLE, and TOPA, for data and database collection</li>
-      <li>OBSIDIAN, RUBY, SOAPSTONE, and GRANITE, for file I/O, staging, and exfiltration</li>
-      <li>WINTER, SAPPHIRE, FRESHSTART, and SLUSH, for evasion and anti-forensics</li>
-    </ul>
-    <p>Given the observed weaponization of a zero-day SharePoint flaw alongside N-day vulnerabilities, it's suspected that the threat actor either possesses the capability to dedicate resources to vulnerability discovery and exploit development, or has access to a consistent external exploit supply pipeline.</p>
-    <p>The cluster is "distinguished by disciplined operational security, extended dwell times, and custom cross-platform tooling designed to evade EDR controls," GTIG and Mandiant said. "Analysis of FLASHHILL and COLDSTART highlights specialized tooling built to maintain edge persistence and minimize detection."</p>
-    <p>To defend against the threat, organizations are recommended to patch Microsoft SharePoint servers, disable anonymous access across external-facing SharePoint web applications, restrict insecure deserialization, review IIS and SharePoint application directories for suspicious files, monitor for anomalous requests to SharePoint endpoints, enable IIS Enhanced Logging, and audit NetScaler configurations for unauthorized header-based policies.</p>
-    <p>"As loud, broad agentic attacks overwhelm organizations, it's important to remember that there are still espionage operations that prefer stealth and persistence over speed and scale, and they will get lost in the noise," John Hultquist, chief analyst at Google Threat Intelligence Group, said in a statement shared with The Hacker News.</p>
-    <p>"The apex predators aren't going away, and they are undoubtedly using this powerful technology in less obvious ways to enhance their operations. Defenders can’t afford to let the noise distract them – proactive threat hunting and visibility into edge appliances remain essential to catching the quietest, most capable adversaries."</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
 </item>
 </channel></rss>
