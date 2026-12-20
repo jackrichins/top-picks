@@ -73,6 +73,8 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- A Screen Still Matters (macsparky.com, favorites)
+- iPhone 18 Pro Review: The Everywhere Camera (lux.camera, favorites)
 - The Whisky War (cgpgrey.substack.com, favorites)
 - The Internet Needs New Locks. Don't Let NSA Pick Them. (soghoian.net, favorites)
 - Warren Buffett Dies at 96 (daringfireball.net, favorites)
@@ -101,6 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - How to Invite People to Do Things Without Being Awkward About It (artofmanliness.com, bookmarks)
 - Apple Music honors the iPod with… an iPod ↦ (sixcolors.com, favorites)
 - Measuring Human Cryptanalysis Effort (schneier.com, bookmarks)
-- The Second Amendment has a hidden origin story (bigthink.com, bookmarks)
-- 26 New Rules of Digital Etiquette (artofmanliness.com, bookmarks)
 <!-- recent-favorites:end -->
