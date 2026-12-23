@@ -73,6 +73,7 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- Operations Update: Dec. 21, 2026 (blog.stevenspass.com, favorites)
 - A Screen Still Matters (macsparky.com, favorites)
 - iPhone 18 Pro Review: The Everywhere Camera (lux.camera, favorites)
 - The Whisky War (cgpgrey.substack.com, favorites)
@@ -102,5 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - When Bigger PQC Keys and Signatures Break Software Assumptions (techcommunity.microsoft.com, favorites)
 - How to Invite People to Do Things Without Being Awkward About It (artofmanliness.com, bookmarks)
 - Apple Music honors the iPod with… an iPod ↦ (sixcolors.com, favorites)
-- Measuring Human Cryptanalysis Effort (schneier.com, bookmarks)
 <!-- recent-favorites:end -->
