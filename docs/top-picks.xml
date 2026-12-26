@@ -2,7 +2,294 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
 <title>Top Picks</title><link>https://jackrichins.github.io/top-picks</link>
 <description>The best of my feeds, picked by Claude.</description>
-<lastBuildDate>Fri, 25 Dec 2026 00:17:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:17:01 +0000</lastBuildDate>
+<item>
+<title>Triple Slit Experiment</title>
+<link>https://xkcd.com/3342/</link>
+<guid isPermaLink="false">d566502b55b0191e</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>xkcd.com</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;xkcd.com&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>xkcd.com</b>.</p><hr/><img alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" title="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." /><p><em>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</em></p><p><a href="https://www.explainxkcd.com/wiki/index.php/3342">Still not sure? Explain this comic</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Calvin and Hobbes - 2026-12-25</title>
+<link>https://www.gocomics.com/calvinandhobbes/2026/12/25</link>
+<guid isPermaLink="false">0e24d61f900621b0</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>Calvin and Hobbes</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-25 Calvin and Hobbes&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
+<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-25</p>
+    <div class="comic-panel" style="margin: 15px 0;">
+        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/c6596950b432013fd086005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
+        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
+    </div>
+</div>]]></content:encoded>
+</item>
+<item>
+<title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+<link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+<guid isPermaLink="false">d64412778dec64fd</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Real-world TLS client certificate bypasses in wolfSSL, a sharp lesson in how certificate validation state goes wrong. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;An nginx server that rejected a client&amp;#x27;s certificate accepted the same client&amp;#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Real-world TLS client certificate bypasses in wolfSSL, a sharp lesson in how certificate validation state goes wrong. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg"/>
+    <p>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.</p>
+    <p>The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL.</p>
+    <p>Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through.</p>
+    <p>Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.</p>
+    <p>Agarwal described the three bypasses in a <a href="https://seclists.org/oss-sec/2026/q4/1329">disclosure post</a> to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate.</p>
+    <p>That verification is off by default, per the <a href="https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_verify_client">nginx documentation</a>, and the project publishes <a href="https://github.com/wolfSSL/wolfssl-nginx">integration patches</a> to build nginx using the library instead of OpenSSL.</p>
+    <p>In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says. On wolfSSL 5.9.4, the server answered that client's next request with HTTP 200 and recorded the verification as a success. On 5.9.6, both requests returned 400.</p>
+    <p>In the second, certificates from the server's own chain counted as trusted issuers for clients. In the test, a client certificate issued under that unintended trust was accepted on 5.9.2 and rejected on 5.9.4.</p>
+    <p>In the third, a session resumed under TLS 1.3 accepted a client's identity without proof that the client held the matching key. A request on 5.9.2 went through as another user, and on 5.9.4 the resumed handshake failed.</p>
+    <p>The results come from one tested integration.</p>
+    <p>No independent confirmation or reports of attacks had surfaced by publication, and the post says nothing about nginx built with OpenSSL.</p>
+    <h3>What Affected Teams Should Do</h3>
+    <p>The report gives these ranges, and the code changes behind the two 5.9.4 fixes appear in the <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.4-stable">5.9.4 release notes</a> as certificate parsing and handshake fixes.</p>
+    <table>
+      <tr>
+        <th>Reported flaw</th>
+        <th>wolfSSL releases affected</th>
+        <th>First fixed release</th>
+      </tr>
+      <tr>
+        <td>A certificate authority sent by the client stayed trusted</td>
+        <td>4.2.0 to 5.9.4</td>
+        <td>5.9.6</td>
+      </tr>
+      <tr>
+        <td>The server's own chain certificates counted as trusted client issuers</td>
+        <td>3.11.0 to 5.9.2</td>
+        <td>5.9.4</td>
+      </tr>
+      <tr>
+        <td>A resumed TLS 1.3 session accepted an unproven client identity</td>
+        <td>5.2.0 to 5.9.2</td>
+        <td>5.9.4</td>
+      </tr>
+    </table>
+    <ol>
+      <li>Find the services where wolfSSL checks client certificates. Confirm the library, version, and build from deployment records or the supplier, because an nginx version on its own does not show exposure.</li>
+      <li>Move those services to <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.6-stable">wolfSSL 5.9.6</a> or a build that contains all three changes. A stock 5.9.4 build still carries the trust flaw the report describes.</li>
+      <li>Rebuild applications and container images that link wolfSSL statically, then restart the services so that old worker processes exit.</li>
+    </ol>
+    <p>Security fixes go to the current and the immediately prior stable release under the project's support policy. Older branches get fixes only under commercial support.</p>
+    <p>The project's code history explains the chain fix: a <a href="https://github.com/wolfSSL/wolfssl/pull/11305">chain-handling change</a> in 5.9.4 keeps the certificates a server presents as its own chain out of the trust store. The report ties the resumption bypass to a set of <a href="https://github.com/wolfSSL/wolfssl/pull/11458">handshake fixes</a> in the same release, which among other changes stopped connections that use a pre-shared key from accepting certificate messages.</p>
+    <p>The post points to a separate <a href="https://github.com/wolfSSL/wolfssl/pull/11110">trust-store change</a> for the trust flaw. It limits a certificate authority waived by an application's verify callback to that one certificate exchange, instead of adding it to the shared certificate manager. That change is not named in the 5.9.6 release notes or changelog, and its presence in the release rests on the researcher's before-and-after test.</p>
+    <p>wolfSSL, the company behind the library, decides CVE assignment itself. Its <a href="https://github.com/wolfSSL/wolfssl/blob/master/SECURITY-POLICY.md">security policy</a> says it files CVEs for defects with meaningful security impact on realistic deployments, and it treats a reporter's proposed severity as input rather than a final answer.</p>
+    <p>The 5.9.4 and 5.9.6 notes list 11 and 19 CVEs, and none describes these three behaviors. The nearest matches are different flaws.</p>
+    <p>CVE-2026-154342 and CVE-2026-154343 cover client authentication on resumed sessions and were fixed in 5.9.6 by one later change, while the resumption bypass in the post was fixed in 5.9.4. The first of the pair is rated Low on the vendor's <a href="https://www.wolfssl.com/docs/security-vulnerabilities/">advisory index</a>, and its <a href="https://vulners.com/nvd/NVD:CVE-2026-154342">CVE record</a> points at a different pull request. CVE-2026-93304, fixed in the same set of handshake changes, covers a TLS 1.2 client flaw.</p>
+    <p>The post also quotes the vendor's replies to other reports Agarwal filed. In one, the vendor wrote, "We do not retroactively issue CVEs once fixes are public." Those replies concern other tickets, and none of the records reviewed says what the vendor decided about these three.</p>
+    <p>He proposes a severity score of 9.1 out of 10 for each of the three, and no vendor rating for them appears in the records reviewed. The company's machine-readable advisories are organized one document per CVE, so a feed or scanner built on them has no entry that points at these behaviors.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+<link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+<guid isPermaLink="false">b71e71588672a16b</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A certificate flaw let nearby attackers spoof AirDrop identity on iPhones, fixed in iOS 27.3.1; Apple security plus PKI. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A certificate flaw let nearby attackers spoof AirDrop identity on iPhones, fixed in iOS 27.3.1; Apple security plus PKI. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg"/>
+    <p>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.</p>
+    <p>Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.</p>
+    <p>Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file.</p>
+    <p>Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.</p>
+    <p>AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own <a href="https://support.apple.com/en-in/guide/iphone/-iphcd8b9f0af/ios">AirDrop documentation</a>. A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found.</p>
+    <p>The needed records are not hard to get. A saved contact can collect a phone's certificate and validation record during AirDrop's discovery step, with nothing shown on screen, and material from any other device on the same account works too.</p>
+    <p>The bug itself lies in Apple's build of BoringSSL, an open-source TLS library. A certificate that failed to parse was silently dropped, and the next certificate in line was treated as the real one, so a broken leaf certificate followed by the owner's genuine records passed the check, according to the firm's <a href="https://calif.io/research/airdrop">technical analysis</a>. The fix listed in Monday's <a href="https://support.apple.com/en-us/150281">security advisory</a> makes that parse failure fatal.</p>
+    <p>The upstream library is not affected. Its maintainers said in a <a href="https://boringssl.googlesource.com/boringssl/+/refs/heads/main/docs/advisories/2026-12-21.md">BoringSSL advisory</a> that the defect sits only in this build and that other software using the library needs no action.</p>
+    <p>In the <a href="https://github.com/advisories/GHSA-94qc-mq7w-44rx">GitHub advisory</a> database, the flaw carries a CVSS score of 8.1. That rating covers the certificate issue itself, not any AirDrop attack built on it.</p>
+    <p>Calif demonstrated the attack on an iPhone 18 Pro running iOS 27.3 with AirDrop set to Contacts Only: a laptop posing as the owner sent a PDF, and the phone accepted and opened it. An iPhone 15 Pro on iOS 27.2.1 also accepted and opened the same-account file automatically.</p>
+    <p>Published unified log entries back the consent bypass: on iOS 27.3 the error Failed to extract certificate #0 is followed by Found same account match, an accepted transfer and an app opening the file. On a patched phone, the same error results in a fatal TLS alert, and the forged identity is rejected.</p>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGCRb7gqXlFFuM3Dy0OIM8m46707G99OmgQzEoOXY2hRItBlRjPCb7_VHTI4du0i6oKfxqnUZvUZTr753yjI8FDBM22kiWc88-y1_6snon4Y-wB83WSY-Ct2I5SggtW7d-FmsBbbLyXkE16Wt6h6cauhcyHNtIhOEsTA8HYzJEs7KZf8fQDykmdrq6cyI/s1600/tls-bug.png"/>
+    <p>The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the test phone. It has withheld all three, the logs stop at the file opening, and the takeover has not been independently verified.</p>
+    <p>A video the firm posted on November 3 had already shown an iPhone 18 Pro with Lockdown Mode on being compromised through a PDF sent over AirDrop, with no details released at the time. The certificate flaw itself drew little attention on this front: it shipped in the same round of <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">December patches</a> that made news for an exploited MobileBackup flaw, and its advisory said nothing about AirDrop.</p>
+    <p>Installing the update closes the impersonation route, but not every route. An iPhone's AirDrop private key is an RSA key readable by the sharingd process and not stored in the Secure Enclave, so an attacker who has already compromised one device on an Apple Account can copy it, according to the research.</p>
+    <p>That path does not rely on the certificate flaw, and the update does not close it, the report says. In the firm's test, stolen credentials got a PDF accepted and opened on a phone running iOS 27.3.1. A stolen validation record keeps working for 30 days, and no limit was found on requesting new ones.</p>
+    <p>Esser also says a separate bug, unrelated to TLS, lets a nearby stranger trigger the same no-tap delivery on iOS 27.3.1, and that the team is "reporting it to Apple and will write about it once it's fixed." No further details have been disclosed.</p>
+    <p>Lockdown Mode blocked automatic acceptance during testing and displayed a prompt, though the forged sender still appeared to be trusted.</p>
+    <p>Calif recommends updating every device signed in to the same Apple Account, not just the phone in hand, and switching AirDrop to Receiving Off on any device that cannot be updated. Receiving Off also helps where a private key has already been stolen. Unexpected AirDrop requests should be declined even when the sender's name looks familiar.</p>
+    <p>For hardware that cannot run iOS 27.3.1, the same certificate fix shipped on Monday in:</p>
+    <ul>
+      <li>iOS 18.7.13 and iPadOS 18.7.13, the <a href="https://support.apple.com/en-us/150283">older-device updates</a> for iPhone XS, iPhone XS Max, iPhone XR and iPad (7th generation)</li>
+      <li>iPadOS 26.7.5 and iPadOS 17.7.12 for earlier iPad models</li>
+      <li>macOS, Safari, tvOS, watchOS, visionOS, HomePod and HomeView updates, collected in the company's <a href="https://support.apple.com/en-us/100100">release index</a></li>
+    </ul>
+    <p>The AirDrop tests covered iPhones. On the other platforms, the list shows where the certificate fix is available.</p>
+    <p>As of publication, no report of attacks using the technique had surfaced in public sources, no independent reproduction of the chain had been published, and no public response from the company to the AirDrop findings had appeared.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
+<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+<guid isPermaLink="false">98305155d5c403f3</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A leaked signing key let an attacker publish a validly signed but altered Temurin listing, a key management failure Jack will want to study. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&amp;#x27;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&amp;#x27;s marketplace signing key, researchers found, hours after that key and other CI&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A leaked signing key let an attacker publish a validly signed but altered Temurin listing, a key management failure Jack will want to study. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg"/>
+    <p>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.</p>
+    <p>The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs.</p>
+    <p>Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned.</p>
+    <p>Adoptium, the Eclipse Foundation project behind Temurin, confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline.</p>
+    <p>Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured.</p>
+    <p>One commit message described the day's activity as an authorized penetration test, and no public confirmation has appeared.</p>
+    <p>The change went through the open marketplace-data repository, the official source of the listing data behind the project's marketplace API. The account, adoptium-bot, opened it as a <a href="https://github.com/adoptium/marketplace-data/pull/336">pull request</a> and merged it itself at 15:26:50 UTC, with no review and one of two checks passing.</p>
+    <p>The <a href="https://github.com/adoptium/marketplace-data/commit/04da77a6724704f9558889340dc55a3bd1d74e36">commit diff</a> swaps the download link for Temurin JDK 17.0.21.1+2 on Linux x64 from the official GitHub release address to an HTTP address on <pre>93ymtz.dnslog[.]cn</pre>, and leaves the archive name and checksum unchanged. Both of the listing's signature files were replaced, and the same account reverted everything at 15:31:00 UTC.</p>
+    <p>"The forged marketplace signatures prove the signing key was obtained," StepSecurity, a CI security company, wrote in its <a href="https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin">technical analysis</a>, after checking them with OpenSSL against the public key in the project's own validator workflow.</p>
+    <p>That key signs marketplace listings, not Temurin releases, which carry a separate GPG signature. The researchers saw no release asset changes after December 8 in the latest builds they checked across six JDK versions.</p>
+    <p>The key had leaked hours earlier. Workflows pushed under the two bot accounts, eclipse-temurin-bot and adoptium-bot, turned CI secrets into lists of decimal numbers and printed them into public GitHub Actions logs, a form the platform's log masking does not recognize, SafeDep, the software supply chain security firm that reported the incident to the project, said in its <a href="https://safedep.io/blog/adoptium-ci-secrets">incident report</a>.</p>
+    <p>The targeted secrets included the marketplace signing key, Artifactory, Docker Hub and Jenkins credentials, Slack and Codecov tokens, and three bot account tokens. The firm says both accounts appear compromised and it does not know how they were taken over.</p>
+    <table>
+      <tr>
+        <td>
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCfWSV8AjbD0MxRYYQ7Vspps5FBydYWIINeVgM3sgZWFBnTPwdAbjJb5xqfjbZv8j1zNcEfPldOV92q15j5CHkRk73ByJ4MCk2fBvC9m2Zt6cyMYu_nvxpU9LyiMKbRj9UvzY2fONGTt6pnOuBd9xc5bzF9YH3E8C3ln6IBVgKE0sTgSeDLKqOshVCAJM/s1600/payload.png"/>
+        </td>
+      </tr>
+      <tr>
+        <td>Source: Step Security</td>
+      </tr>
+    </table>
+    <p>An <a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html">attack on HashiCorp</a> used two of its bot accounts to push secret-stealing workflows to 12 of its repositories on December 5, and HashiCorp restricted new releases afterward. Public Actions logs carried stolen secrets in the <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">Bex attack</a> last week as well.</p>
+    <p>And the project itself opened a <a href="https://adoptium.net/news/2026/12/require-signed-commits-community-discussion">community discussion</a> on December 10 on whether its repositories should require signed commits.</p>
+    <p>StepSecurity counted 61 commits, reverts included, across 11 of the project's repositories between 12:49 and 16:03 UTC. Dozens of early Azure logins failed, until a workflow pushed straight to the production deploy branch of api.adoptium.net was accepted at 14:47 UTC.</p>
+    <p>That identity held Contributor rights across the project's whole Azure subscription and printed live access tokens into public logs, the researchers said. Reading secrets from two key vaults, one named for code signing, was denied, and so were commands in the Kubernetes cluster.</p>
+    <p>Fifteen direct pushes went to ci-jenkins-pipelines, the repository the project's Jenkins build system runs code from, trying to read Jenkins credentials and the files of the job that signs Temurin releases. Whether any of that code ran is unknown, because the researchers cannot see Jenkins logs.</p>
+    <p>The <a href="https://github.com/adoptium/api.adoptium.net/commit/018ab4d1555a9d9d90bb39c0cd2af13fd9aeb57b">probe workflow</a> pushed to the production branch carried the commit message "ci: add oidc az probe workflow (authorized pentest 862)". No confirmation of an authorized test has surfaced, and "Treat every targeted secret as exposed until Adoptium says otherwise," the researchers wrote hours before the project's statement.</p>
+    <p>SafeDep raised the alarm in a <a href="https://github.com/adoptium/infrastructure/issues/4634">public issue</a> at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project. A maintainer, gdams, picked up the issue yesterday evening and wrote, "Looking into this now."</p>
+    <p>The confirmation came at 19:10 UTC, in a <a href="https://x.com/adoptium/status/2136177602809225510">public statement</a> posted to X: "We've rotated all affected secrets and taken the Adoptium API offline as a precaution while we investigate," the project said. Its news page and status page still carry no incident entry, and the bot accounts had reverted their own changes within the day.</p>
+    <p>The outage is already rippling outward: <a href="https://github.com/trinodb/trino/commit/f7a76563a23a3445b46b785b5c9fc26dc61379dc">commit records</a> show the Trino project disabling its Temurin 28-ea CI job because the API answers with HTTP 403.</p>
+    <h3>What to Check Now</h3>
+    <p>SafeDep's last check, at about 18:20 UTC yesterday, found the Temurin releases, the package repositories and the official Docker image unchanged. The project says all affected secrets are rotated; its integrity checks on builds and releases are still running, with no all-clear yet.</p>
+    <ul>
+      <li>Downloads: If you fetched <pre>OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz</pre> through the marketplace page or API yesterday, check its SHA-256 and GPG signature against the <a href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1%2B2">official release</a>, following the project's <a href="https://adoptium.net/installation/gpg-verification/">verification guide</a>.</li>
+      <li>Domain: <pre>93ymtz.dnslog[.]cn</pre> and Path: <pre>probe957-cc47de5a0092</pre>. Search DNS, proxy and CI logs for both, and block <pre>*.dnslog.cn</pre> on build runners and developer machines.</li>
+      <li>apt: StepSecurity advised pausing installs and upgrades from <pre>packages.adoptium.net</pre>, including the <pre>adoptium-ca-certificates</pre> package, until the project confirms credential rotation and a repository review. The rotation is now claimed; the repository review is not yet, so the precaution stands. Debian packages there are not individually signed, and the upload login was among the leaked secrets.</li>
+      <li>rpm and zypper: Keep <pre>gpgcheck=1</pre>, and on SUSE also set <pre>pkg_gpgcheck=1</pre> for the repository, so each package's signature is checked.</li>
+      <li>GitHub Actions: The setup-java action resolves Temurin through api.adoptium.net release files, not the marketplace feed, so expect failures while the API is offline. On v6, set <pre>verify-signature: true</pre>, since a failed check is otherwise only a warning. A JDK already in the runner tool cache is used without rechecking, per the action's <a href="https://github.com/actions/setup-java/blob/main/docs/advanced-usage.md">cache behavior</a> notes, and <pre>force-download: true</pre> forces a fresh, verified download once the API returns.</li>
+      <li>Containers: Pin legacy <pre>adoptopenjdk</pre> images to digests from before yesterday. A probe tag pushed to one legacy build image pointed at the same digest as <pre>latest</pre>, the firms report, and the official <pre>eclipse-temurin</pre> image is built by Docker, outside the leaked login's reach.</li>
+    </ul>
+    <p>An installed JDK does not change when a listing changes, and the archive's checksum never did. What remains open: whether the marketplace served the altered listing at all, whether the day's activity was an authorized test, and when the API comes back with a verified all-clear.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+<guid isPermaLink="false">5f7d716378be49c3</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A year-old backdoor hidden in Debian&amp;#x27;s anacron is a major supply chain story with lessons for software integrity. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&amp;#x27;s anacron that&amp;#x27;s capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A year-old backdoor hidden in Debian&#x27;s anacron is a major supply chain story with lessons for software integrity. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"/>
+    <p>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.</p>
+    <p>The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">reported</a> on the oss-security mailing list. <a href="https://www.cloudns.net/blog/cron-vs-anacron-a-comprehensive-guide/">Anacron</a> is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time.</p>
+    <p>"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53," Schaezlein said.</p>
+    <p>"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code."</p>
+    <p>The implant was <a href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb">added in a commit</a> on December 16, 2025, to <a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956">address</a> an issue reported by the author of the commit nearly a month before. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c."</p>
+    <p>"The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explained. "If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash."</p>
+    <p>The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A separate change in "main.c" hides this job when printing log messages.</p>
+    <p>"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking," Schaezlein noted. "If the tmp file matches the hash embedded in the error message, a 'mailer command' is created using the contents of this tmp file as the command."</p>
+    <p>In the next stage, the attacker's payload is executed as root. The payload, whose exact functionality remains unknown, has the following SHA-256 hash -</p>
+    <blockquote>d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d</blockquote>
+    <p>It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said.</p>
+    <p>The incident has been assigned the CVE identifier <a href="https://www.cve.org/CVERecord?id=CVE-2026-159651">CVE-2026-159651</a> (CVSS score: 7.0), and the code change has been <a href="https://salsa.debian.org/debian/anacron/-/commit/1a02eb9a1b1adfa23c789dfcfadab5324d498ad7">reverted</a> with version 2.3-53.1. "While still not known what the specific payload would be, we have reverted the introduced code," Debian maintainer Salvatore Bonaccorso <a href="https://seclists.org/oss-sec/2026/q4/1320">said</a>.</p>
+    <p>"anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash," reads the description of the flaw on CVE.org.</p>
+    <p>"This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author."</p>
+    <p>The discovery has its echoes in the <a href="https://thehackernews.com/2025/08/researchers-spot-xz-utils-backdoor-in.html">XZ Utils backdoor incident</a> in late March 2024, indicating how surreptitious changes introduced through trusted channels can become a vector for supply chain attacks.</p>
+    <p>"Nobody knows who's behind and whether/how was it used," security researcher Lukasz Olejnik <a href="https://x.com/lukOlejnik/status/2136222678411301040">said</a> in an X post. "To be fair, the backdoor is very well secured. Merry Christmas!"</p>
+    <h3>Update</h3>
+    <p>Ubuntu, in an advisory <a href="https://ubuntu.com/security/CVE-2026-159651">released</a> on December 25, 2026, said it has addressed CVE-2026-159651 in 2.3-50ubuntu1.1 in 26.10 (Stonking).</p>
+    <p>"Anacron contained a hidden backdoor in code that verified job script hashes," Canonical <a href="https://ubuntu.com/security/notices/USN-9926-1">said</a>. "A local attacker could possibly use this issue to execute arbitrary code as an administrator."</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Better is possible</title>
+<link>https://seths.blog/2026/12/better-is-possible/</link>
+<guid isPermaLink="false">9eae7f27326d2edd</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>Seth&#x27;s Blog</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Seth Godin on data-driven human progress, a hopeful Christmas read in the style Jack favors. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The world In 1960, more than 1 in 5 children died before turning five. Now it’s 1 in 28. (1) Five times better. In 1960, 42% of adults could read. Now it’s 88%. (1) Twice as good. In 1960, nearly half the world couldn’t afford basic food and shelter. By 2018, it was 1 in […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Seth Godin on data-driven human progress, a hopeful Christmas read in the style Jack favors. (score 8)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/><p class="wp-block-paragraph"><strong>The world</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>In 1960, more than 1 in 5 children died before turning five. Now it&#8217;s 1 in 28. (<a href="https://ourworldindata.org/grapher/child-mortality-around-the-world?tab=line&amp;country=OWID_WRL~USA">1</a>) <strong>Five times better.</strong></li>
+
+
+
+<li>In 1960, 42% of adults could read. Now it&#8217;s 88%. (<a href="https://ourworldindata.org/grapher/cross-country-literacy-rates?tab=line&amp;country=~OWID_WRL">1</a>) <strong>Twice as good.</strong></li>
+
+
+
+<li>In 1960, nearly half the world couldn&#8217;t afford basic food and shelter. By 2018, it was 1 in 10. (<a href="https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-cost-of-basic-needs?tab=line&amp;country=~OWID_WRL">1</a>) <strong>Five times better.</strong></li>
+
+
+
+<li>In the 1960s, major famines killed 991 of every 100,000 people. In the 2010s, 16. (<a href="https://ourworldindata.org/grapher/death-rate-from-famines-by-decade?country=~OWID_WRL">1</a>) <strong>Fifty times better.</strong></li>
+
+
+
+<li>In 1966, smallpox killed at least 1.5 million people. Now it kills no one. (<a href="https://www.cgdev.org/node/3258">1</a>, <a href="https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination">2</a>) <strong>Infinitely better.</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>The United States</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li>In 1960, 1 in 6 homes lacked complete plumbing: hot and cold running water, a flush toilet, and a tub or shower. By 2000, it was about 1 in 100. (<a href="https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html">1</a>, <a href="https://webarchive.library.unt.edu/web/20130308102927/http://www.census.gov/statab/hist/HS-27.pdf">2</a>) <strong>Fifteen times better.</strong></li>
+
+
+
+<li>In 1960, 1 in 33 children died before turning five. Now it&#8217;s 1 in 162. (<a href="https://ourworldindata.org/grapher/child-mortality-around-the-world?tab=line&amp;country=OWID_WRL~USA">1</a>) <strong>Five times better.</strong></li>
+
+
+
+<li>In 1960, 41% of adults 25 and over had finished high school. Now it&#8217;s about 90%. (<a href="https://census.gov/library/publications/1962/dec/population-pc-s1-37.html">1</a>, <a href="https://www.census.gov/about/history/stories/monthly/2026/may-2026.html">2</a>) <strong>Twice as good.</strong></li>
+
+
+
+<li>In 1959, 35% of people 65 and over lived below the official poverty line. Now it&#8217;s 10%. (<a href="https://fred.stlouisfed.org/data/HSTPOVAR65YOBPPP">1</a>, <a href="https://poverty.ucdavis.edu/faq/how-poverty-status-related-age">2</a>) <strong>Three times better.</strong></li>
+
+
+
+<li>In 1960, there were 5.06 traffic deaths for every 100 million miles driven. In 2025, 1.10. (<a href="https://www.fhwa.dot.gov/policyinformation/statistics/2024/fi200.cfm">1</a>, <a href="https://www.nhtsa.gov/press-releases/traffic-deaths-2025-early-estimates-2024-annual">2</a>) Nearly <strong>five times better.</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">There&#8217;s far more to do. But that doesn&#8217;t require us to forget how far we&#8217;ve come in one lifetime.</p>
+<span class="__iawmlf-post-loop-links" hidden="hidden"></span>]]></content:encoded>
+</item>
+<item>
+<title>Rechargeable batteries aren&#x27;t new, but these things sure are</title>
+<link>https://www.youtube.com/watch?v=XhxgnM3QQVk</link>
+<guid isPermaLink="false">761cb6962c5edb07</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>Technology Connections</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Technology Connections digs into smart rechargeable batteries with the clever engineering curiosity Jack enjoys. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Technology Connections&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;They&amp;#x27;re putting chips in the batteries! So... why not make use of &amp;#x27;em? Previous video: https://youtu.be/I1rlK3BKmyA links &amp;#x27;n stuff: Technology Connections on Bluesky: https://bsky.app/profile/techconnectify.bsky.social Technology Connections on Mastodon: https://mas.to/@TechConnectify Have you ever noticed that I&amp;#x27;ve never done that whole influencer thing? That&amp;#x27;s all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you&amp;#x27;d like to join the am&lt;/p&gt;</description>
+</item>
+<item>
+<title>Our verdict on the best moment of F1 2026</title>
+<link>https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/</link>
+<guid isPermaLink="false">afface015e91bd98</guid>
+<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
+<author>Formula 1 - The Race</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; The Race&amp;#x27;s staff pick the best moments of the 2026 F1 season, a good year-end story. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Formula 1 - The Race&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;We asked our team for their best moment of F1 2026. Here&amp;#x27;s what they said&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> The Race&#x27;s staff pick the best moments of the 2026 F1 season, a good year-end story. (score 7)<p>From <b>Formula 1 - The Race</b>.</p><hr/><img alt="Our verdict on the best moment of F1 2026" src="https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg" /><p><em>Our verdict on the best moment of F1 2026</em></p><p>Our team was asked a simple question: what was the best moment of the 2026 Formula 1 season? </p><p>Here&apos;s what they said:</p><h2 id="covering-f1-testing-from-a-bench">Covering F1 testing from a bench</h2><p><strong>Jon Noble</strong></p><figure class="kg-card kg-image-card"><img alt="Our verdict on the best moment of F1 2026" class="kg-image" height="1500" src="https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/IMG_3277.jpg" width="2000" /><p><em>Our verdict on the best moment of F1 2026</em></p></figure><p>There were plenty of good races in 2026 - and I include Las Vegas in that despite it being lambasted by some - but my best moment remains a personal one: covering an F1 test from a bench.</p><p>The closed-door policy of the official January shakedown at Barcelona always meant an unconventional approach, but there was something beautifully simple about sitting on a bench up a hill watching F1&apos;s first testing moments play out through binoculars.</p><h2 id="antonellis-title-victory">Antonelli&apos;s title victory </h2><p><strong>Gary Anderson </strong></p><p>Seeing Kimi Antonelli as the 2026 world champion at 20 years old being hoisted onto Lewis Hamilton and Max Verstappen&apos;s shoulders, 11 world championships between those two, and they were both truly ecstatic for what Antonelli has done this year.</p><h2 id="hamiltons-first-ferrari-win">Hamilton&apos;s first Ferrari win </h2><p><strong>Charley Williams </strong></p><p>Some moments in F1 just transcend the sport itself and, for me, Lewis Hamilton winning in Ferrari red was undoubtedly one of them.&#xa0;</p><p>The move to Ferrari represented something entirely different for Lewis, a childhood dream and perhaps one of the biggest challenges of his career. Seeing that dream become reality was quite special, and something I won&apos;t forget any time soon.&#xa0;</p><h2 id="gaslys-shock-monza-pole">Gasly&apos;s shock Monza pole</h2><p><strong>Edd Straw</strong></p><p>In a year when the big-four teams locked out everyone, Pierre Gasly&apos;s shock pole for Alpine was the exception. </p><p>And best of all, it wasn&apos;t the consequence of luck but a brilliantly executed session at a track that played to the car&apos;s strengths while others didn&apos;t make the most of quicker machinery.&#xa0;</p><h2 id="my-first-time-seeing-f1-2026-cars-trackside">My first time seeing F1 2026 cars trackside</h2><p><strong>Scott Mitchell-Malm</strong></p><p>I felt quite sobered by F1 this year. There wasn&apos;t a huge amount that moved me the way it might have done in the past, even though I feel like I&apos;ve given the new rules a genuine chance to make me enjoy the racing!&#xa0;</p><p>Still, in F1 narrative delivers like seldom other types of racing. I think there were some proper feel-good moments: Hamilton&apos;s first Ferrari win in Spain, Liam Lawson running as high as second in Brazil for Racing Bulls, Gasly&apos;s Monza pole all sprang to mind immediately considering this category.&#xa0;</p><p>But I&apos;m going to go for something selfish and a little nebulous. Testing is always fun, as it gives us a perspective and access that just dwarfs anything else all year - especially when there are brand new regulations to unpick.&#xa0;And despite all the complaining about the engines, the lack of a title fight, and any other disappointments the year subsequently brought, those moments back in Bahrain - standing trackside as the cars came into view for the first few hours of the first publicly watchable test - still hold up as my most satisfying and enjoyable of 2026.&#xa0;</p><p>There were signs of so many themes of the year: slightly smaller cars dancing around a little more than I have seen in the hybrid era, gearboxes being hammered down into first, Aston Martin and Williams looking miles off it with high-rake cars, Cadillac&apos;s first design scrabbling for grip like it was on wets...</p><p>Some of it was good; some of it was bad. All of it was interesting. All of it was a reminder that, for me, F1 seasons often peak before they have even started!</p><h2 id="the-las-vegas-thriller">The Las Vegas thriller</h2><p><strong>Ben Anderson </strong></p><p>The Las Vegas Grand Prix, and specifically realising, contrary to expectations, this was going to be a proper slipstreaming thriller from lap one to the end. </p><p>It was so captivating that Edd, Scott and I all couldn&apos;t bear to make the 10-minute trip from the media centre to the paddock for the post-race interview sweep - for fear of missing any of the action. </p><p>Pre-weekend I thought it would be dull, but it was hands down the best race of 2026 for me.</p><h2 id="verstappens-abu-dhabi-victory">Verstappen&apos;s Abu Dhabi victory</h2><p><strong>Samarth Kanal</strong></p><p>Verstappen and Antonelli were the stand-out drivers of the season, but Verstappen was also wrestling with a car that he genuinely seemed to hate at times.</p><p>The performance he put in at Yas Marina was stunning. Verstappen was imperious. That lap-57 pass on Oscar Piastri was spectacular. Right on the limit.</p><p>The emotion of that post-race celebration hit hard. A combination of grief and joy.</p><p>The four-time champion rarely shows it (apart from anger and exasperation; I won&apos;t forget that time he let out a guttural groan of boredom at one of my press conference questions).</p><p>It was a touching, satisfying conclusion to one of the best races of the season: a starkly sincere, heroic showing from the driver who so often relishes turning heel.</p><h2 id="seeing-f1-cars-back-at-sepang">Seeing F1 cars back at Sepang</h2><p><strong>Glenn Freeman</strong></p><p>Ok, the circumstances behind that surprise late addition to the schedule aren&apos;t good, but Sepang is a great track that has been a real loss to F1 during the near-decade it was gone.&#xa0;</p><p><strong>Jack Cozens</strong></p><p>I&apos;ve ended up with a slightly peculiar pick of best moment, considering it was a weekend that I didn&apos;t cover.<br /><br />As someone with an inclination for giant-killings, three moments from Pierre Gasly/Alpine crossed my mind but were all ruled out for differing reasons: The Monaco podium that never was - discounted for the final verdict; the Monza pole - discounted for the Sunday result (and, on the balance of probability, for likely being a popular choice); and the Las Vegas race performance - discounted for being that bit too obscure a pick (and probably not enough of a headline performance).<br /><br />And so as I reflected on the question I instead pondered the best race weekends of 2026 and ultimately struggled to look past F1&apos;s return to Sepang.<br /><br />There was the very nature of its appearance: the one-off deal, struck by the Bahrain Grand Prix and Malaysia.<br /><br />Then there was return of Sepang itself - to my mind mind the best F1 track built in the last three decades - and its various low-, medium-, and high-speed challenges (even if some of this was a neutered experience in 2026). I&apos;d always had an affinity for Sepang and this was enhanced by a visit in the years between grands prix for the 2019 World Touring Car Cup season finale, where the title was decided in a wet/dry race.<br /><br />And there came the finally selling point for me: the persistent threat of inclement weather. Nobody - not even the FIA, it turns out - could&apos;ve predicted the havoc pre-race rain would wreak on the F1 race and sure, that scene of multiple cars losing power on the formation lap verged on the farcical.<br /><br />But wasn&apos;t that sequence of events just a great reminder of how chaotic and unpredictable an event the Malaysian GP could be?<br /><br />Here&apos;s hoping the 2026 race was a springboard for (at least talk of) a permanent return; give me Sepang over the Madring every day.</p>]]></content:encoded>
+</item>
 <item>
 <title>Northwest Snowpack Has Been Resorted</title>
 <link>https://cliffmass.blogspot.com/2026/12/northwest-snowpack-has-been-resorted.html</link>

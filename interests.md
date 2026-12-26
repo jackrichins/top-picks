@@ -73,6 +73,7 @@ New products, OS releases, major features, big company news, and legal or regula
 ## Recently favorited (updated automatically)
 What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newest first. Treat these as the freshest signal of my tastes; weigh similar topics and writers higher.
 
+- Download & Enjoy the Chicago Pro Font for Mac (osxdaily.com, favorites)
 - Operations Update: Dec. 21, 2026 (blog.stevenspass.com, favorites)
 - A Screen Still Matters (macsparky.com, favorites)
 - iPhone 18 Pro Review: The Everywhere Camera (lux.camera, favorites)
@@ -102,5 +103,4 @@ What I've saved to Favorites or Bookmarks in Reeder over the last 90 days, newes
 - How To Stop Getting Taken Advantage Of: 6 Secrets From Game Theory (bakadesuyo.com, favorites)
 - When Bigger PQC Keys and Signatures Break Software Assumptions (techcommunity.microsoft.com, favorites)
 - How to Invite People to Do Things Without Being Awkward About It (artofmanliness.com, bookmarks)
-- Apple Music honors the iPod with… an iPod ↦ (sixcolors.com, favorites)
 <!-- recent-favorites:end -->
