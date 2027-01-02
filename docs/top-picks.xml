@@ -2,7 +2,471 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
 <title>Top Picks</title><link>https://jackrichins.github.io/top-picks</link>
 <description>The best of my feeds, picked by Claude.</description>
-<lastBuildDate>Fri, 01 Jan 2027 00:17:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:17:20 +0000</lastBuildDate>
+<item>
+<title>Calvin and Hobbes - 2027-01-01</title>
+<link>https://www.gocomics.com/calvinandhobbes/2027/01/01</link>
+<guid isPermaLink="false">7c93185b5e4eddcf</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Calvin and Hobbes</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2027-01-01 Calvin and Hobbes&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
+<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2027-01-01</p>
+    <div class="comic-panel" style="margin: 15px 0;">
+        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/cebeac90b432013fd086005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
+        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
+    </div>
+</div>]]></content:encoded>
+</item>
+<item>
+<title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+<link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+<guid isPermaLink="false">3dad1361a7ee4d6c</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A Foxit breach hits Entra SSO apps, and Entra users are told to revoke app secrets. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. &amp;quot;Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,&amp;quot; the company said in an advisory.&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A Foxit breach hits Entra SSO apps, and Entra users are told to revoke app secrets. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"/>
+    <p>Foxit has <a href="https://www.foxit.com/support/security-advisories/">disclosed</a> that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following <a href="https://www.reddit.com/r/sysadmin/comments/1yy5ddw/foxit_pdf_sso_aad_integration_enterprise_app/">reports of mass malicious sign-ins</a> to FoxIT PDF SSO applications.</p>
+    <p>"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in an advisory.</p>
+    <p>"Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability."</p>
+    <p>Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -</p>
+    <ul>
+      <li>Check for unauthorized sign-ins from the IP address "149.88.98[.]71," a Windscribe VPN exit on Datacamp (AS212238).</li>
+      <li>Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.</li>
+      <li>Pause directory sync, and do not add a new secret until further notice.</li>
+      <li>Review the application's permissions and activity.</li>
+      <li>Export and preserve audit and sign-in logs before their retention period expires.</li>
+    </ul>
+    <p>Foxit said that deleting the secret stops directory sync, but pointed out SSO sign-in keeps working unless users also disable the enterprise app. It's also recommending that users review their SAML SSO configuration with their identity provider administrator and identify any affected credentials that need to be replaced.</p>
+    <p>"Check what the app could reach," it said in a Reddit comment. "Review its API permissions and admin consent, any Entra directory roles, and any Azure role assignments. If it holds only directory read permissions (User.Read.All, Group.Read.All, GroupMember.Read.All), the likely exposure is directory data such as your user and group list. An Azure role or mail permission warrants a full investigation.</p>
+    <p>"Check what it did. Review the Entra audit log and Microsoft Graph activity logs for that app on December 31, plus the Azure Activity Log if the app holds an Azure role. Look for data access, new credentials or permission changes."</p>
+    <p>The development comes after Huntress, in a post shared on Reddit, said it has seen 400 attempts with 237 successful logins thus far across its fleet.</p>
+    <p>"On Dec. 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes," it <a href="https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/">said</a>.</p>
+    <p>"It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC)."</p>
+    <p>According to a timeline of events shared by Foxit, the first sign of unauthorized activity linked to the incident dates back to November 24, 2026, with unusual activity detected in the Foxit Admin Console on December 29 at 2:52 p.m. Pacific Time.</p>
+    <p>On December 31, 2026, Foxit said it blocked known IP addresses used in the attack and began notifying customers. It's currently not known how many users are affected.</p>
+    <p>"An exposed client secret could allow access to directory information through Microsoft Graph, depending on the application's permissions," it noted.</p>
+    <p>"Foxit also observed unauthorized sign-ins to Microsoft Entra ID applications. Foxit is still investigating which customers were affected, what other data was accessed, and whether other integrations or Foxit systems were affected."</p>
+    <p>(This is a developing story. Please check back for more information.)</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</title>
+<link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+<guid isPermaLink="false">420ca1c090cf9632</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Zapier breach may have exposed API keys and tokens, a key-management lesson. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member&amp;#x27;s account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Zapier breach may have exposed API keys and tokens, a key-management lesson. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg"/>
+    <p>Business process automation platform Zapier has <a href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool">disclosed</a> a security incident involving customer records and configuration data.</p>
+    <p>The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised.</p>
+    <p>In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a <a href="https://zapier.com/app/assets/connections/credential-cleanup">credential cleanup tool</a> to help affected customers identify and rotate potentially exposed credentials.</p>
+    <p>It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration.</p>
+    <p>Users should consider them as potentially exposed if API keys, bearer tokens, authorization headers, or passwords in Webhooks steps, Code by Zapier steps (including the StoreClient utility), or URLs have been entered directly into Zap configurations rather than using Zapier's secure credential storage functionality.</p>
+    <p>"This is not a recommended security practice, as credentials entered directly into Zap steps are stored as part of the Zap configuration data rather than in Zapier's encrypted credential store," Zapier said. "While we cannot confirm which individual values were retained or used, you should treat any credentials entered directly into Zap steps as exposed."</p>
+    <p>There is no evidence of exposure if credentials stored through Zapier's <a href="https://zapier.com/app/assets/connections">standard App Connections</a>, including official app integrations, API by Zapier, and private apps, have been affected by the breach. Users do not need to take any action unless the same credentials were also entered directly into a Zap step.</p>
+    <p>Zapier also noted that the incident did not lead to unauthorized access of customer records or payloads processed during Zap execution, and that the attacker has not logged directly into individual customer Zapier accounts.</p>
+    <p>Affected organizations who may have entered their credentials directly into Zap steps are being notified, the company added.</p>
+    <p>Customers are also advised to perform the following actions -</p>
+    <ul>
+      <li>
+    <p>Use the credential cleanup tool to locate and replace plaintext credentials.</p></li>
+      <li>
+    <p>Rotate and revoke any credentials entered directly into Zap steps.</p></li>
+      <li>
+    <p>Store credentials in standard App Connections.</p></li>
+      <li>
+    <p>Audit third-party activity logs for any services whose credentials have been rotated, and check for unexpected API calls or unauthorized access.</p></li>
+      <li>
+    <p>Enable MFA on Zapier accounts.</p></li>
+    </ul>
+    <p>"Our investigation also identified unauthorized queries involving customer names, email addresses, hashed passwords (not readable passwords), and a subset of customer support ticket content," Zapier said. "We are continuing to determine the exact scope of those records and will contact customers directly if there is anything they need to do."</p>
+    <h3>String of Security Breaches</h3>
+    <p>The disclosure comes as cybersecurity firm Datadog disclosed that it addressed a security issue affecting some partner network accounts after an employee's credentials were leaked.</p>
+    <p>"We notified a small number of partners of an issue affecting some accounts related to the Datadog Partner Network as a result of the leak of an employee's credentials," a Datadog spokesperson <a href="https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/">told</a> Reuters. "The issue has been identified and remediated, and other systems or customers remain unaffected."</p>
+    <p>In a public notice, Datadog said it detected that an unauthorized third-party had accessed a system containing Datadog API and application keys used to provision and manage Datadog organizations in the Datadog Partner Network.</p>
+    <p>"The third-party used those keys to read limited data from the affected Datadog organizations," it <a href="https://trust.datadoghq.com/?tcuUid=0d092cfd-1dca-41d5-b3e6-f35e1d4ebb59">said</a>. "Those keys were the only credentials retrieved and used, and our backend infrastructure was not impacted."</p>
+    <p>The company also said the incident, which it detected on December 29, 2026, only affected the Datadog Partner Network environment and its associated organizations. GovCloud customers are not impacted and there is no evidence that other Datadog systems were accessed.</p>
+    <p>Datadog has removed the unauthorized system access, revoked the affected application keys, and blocked the IP addresses involved in the activity to contain the breach. Customers who have received a notice are advised to follow the steps outlined, including rotating API keys. The company did not disclose how many users were affected.</p>
+    <p>This week, enterprise software provider Zoho also <a href="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">said</a> it was the target of a data breach impacting customer information after two of its employees in customer-facing roles fell victim to social engineering, allowing the attacker to reach an internal system and <a href="https://x.com/Praval/status/2138541246067200054">steal</a> "Zoho Corp's own information that details our customer interaction including our customer email address and phone as well as the details of the product they purchased from us."</p>
+    <p>On Thursday, Crypto.com <a href="https://x.com/cryptocom/status/2138505495875063824">revealed</a> its Exchange customers' transaction data may have been affected following the breach of ScyllaDB, one of its third-party service providers that <a href="https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html">suffered a breach of its own</a> after threat actors breached its Cloud platform to access credentials, private source code, and data from multiple customer clusters between December 16 and 19, 2026.</p>
+    <p>"We have reached out to all potentially affected customers," the Singapore-headquartered cryptocurrency exchange said. Customer funds are safe and were never at risk."</p>
+    <p>The incidents come amid a surge in cyber attacks this year, underscoring how fundamental weaknesses in interconnected software systems are being exploited in conjunction with artificial intelligence (AI) tools to target organizations across the world at scale.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’</title>
+<link>https://daringfireball.net/linked/2027/01/01/butterick-ai-domination</link>
+<guid isPermaLink="false">0ae690f57f43fde4</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber links a contrarian essay on how AI risk might really play out. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Good follow-up re: the prior item, this 2024 essay by Matthew Butterick: I believe the catastrophes caused by AGI will be consequential but not agentic . By that I mean that AGI will feel about humans what a tornado feels about houses it destroys: nothing at all. The harm to us will be an incidental effect of obstructing an irresistible force. So when AGI optimists say “These systems have no desires of their own; they’re not interested in taking over” — we shouldn’t be comforted. Both things can&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Gruber links a contrarian essay on how AI risk might really play out. (score 7)<p>From <b>Daring Fireball</b>.</p><hr/>
+<p>Good follow-up re: the prior item, this 2024 essay by Matthew Butterick:</p>
+
+<blockquote>
+  <p>I believe the catastrophes caused by AGI will be <em>consequential
+but not agentic</em>. By that I mean that AGI will feel about humans
+what a tornado feels about houses it destroys: nothing at all. The
+harm to us will be an incidental effect of obstructing an
+irresistible force. So when AGI optimists say “These systems have
+no desires of their own; they’re not interested in taking over” — we shouldn’t be comforted. Both things can be true: no intention
+of domination, yet domination nevertheless.</p>
+
+<p>Taking these qualities together, AGI may turn out to be just a
+bigger, more distilled form of the same instrumentality that
+underlies internet advertising and social media — modifying human
+behavior by exposing us to messages that make us stupider and
+angrier. An AGI that acts as a ruthless and effective propagandist — that determines the nature of truth — would possibly gain an
+insurmountable advantage.</p>
+
+<p>I expect nobody wants to seriously consider this possibility
+because “ad network gone rogue” is not nearly as romantic an AGI
+origin story as the more Edisonian narrative of nerds toiling into
+the wee hours. On the other hand, it’s hard to imagine that AGI
+will have much trouble fooling us; we are already so adept at
+fooling ourselves.</p>
+</blockquote>
+
+<p>I first read this essay when it was new (June 2024), but upon re-reading it today, it feels more pertinent. I think Butterick is truly onto something in his prediction (espoused earlier in the essay) that “AGI will be <em>emergent</em>, not <em>engineered</em>.”</p>
+
+<p>Anyway, it brought to mind <a href="https://www.goodreads.com/quotes/26464-the-most-terrifying-fact-about-the-universe-is-not-that">a quote from Stanley Kubrick</a> (not least because Butterick, like me, considers HAL 9000 to be, by far, the most prescient fictional imagining of true superhuman artificial intelligence):</p>
+
+<blockquote>
+  <p>The most terrifying fact about the universe is not that it is
+hostile but that it is indifferent, but if we can come to terms
+with this indifference, then our existence as a species can have
+genuine meaning. However vast the darkness, we must supply our
+own light.</p>
+</blockquote>
+
+<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://matthewbutterick.com/chron/domination.html">matthewbutterick.com/chron/domination.html</a></strong></em></p>
+]]></content:encoded>
+</item>
+<item>
+<title>‘Will We All Go Together When We Go?’</title>
+<link>https://daringfireball.net/linked/2027/01/01/pinker-ai-extinction</link>
+<guid isPermaLink="false">7def4d244f57a70b</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Daring Fireball</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Gruber points to Pinker&amp;#x27;s thoughtful long read on AI doom fears to start the year. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Daring Fireball&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;If you’re concerned about this new year being the one where AI wipes out humanity, Steven Pinker published a long, thoughtful essay in Quillette back in November: What should we make of these astonishing forecasts? Will an AI really murder every last Papuan and Navajo, perhaps as early as a few weeks from now? Let me put some numbers behind my own incredulity. For AI to extinguish Homo sapiens , a long sequence of events must come to pass. Superhuman AI (capable of inventing, among other things,&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Gruber points to Pinker&#x27;s thoughtful long read on AI doom fears to start the year. (score 7)<p>From <b>Daring Fireball</b>.</p><hr/>
+<p>If you’re concerned about this new year being the one where AI wipes out humanity, Steven Pinker published a long, thoughtful essay in Quillette back in November:</p>
+
+<blockquote>
+  <p>What should we make of these astonishing forecasts? Will an AI
+really murder every last Papuan and Navajo, perhaps as early as a
+few weeks from now? Let me put some numbers behind my own
+incredulity.</p>
+
+<p>For AI to extinguish <em>Homo sapiens</em>, a long sequence of events
+must come to pass. Superhuman AI (capable of inventing, among
+other things, rocket-propelled jetstream-riding time-released
+lethal diamondoid bacteria) must come into existence. It must
+develop the goal or subgoal of murdering every last man, woman,
+and child. It must conceal that goal from the engineers who build,
+implement, test, and monitor it, and escape their control. It must
+acquire the physical means to kill more than eight billion people
+spread across every continent, in megacities and remote villages,
+on islands, in submarines and bunkers. It must overcome resistance
+at every step from governments, militaries, public-health systems,
+rival AIs, defensive AIs, and eight billion people who would very
+much prefer to stay alive. And it must execute its plan flawlessly
+in a world governed by Murphy’s Law.</p>
+
+<p>For a chain of six links to yield Alexander’s 30 percent estimate,
+each link (superintelligent AI, murderous goal, domination of
+infrastructure, etc.) would have to have a probability of about 82
+percent. Conversely, if there were only an even chance at each
+step (still generous), the product falls below two percent. Make a
+few of the steps long shots, and it becomes negligible. When I put
+the question to FutureSearch, which Alexander calls “the AI
+superforecaster” (“Will AI cause the extinction of the human race
+(all or nearly all humans killed as a result of AI actions) by
+December 31, 2031?”), it proffered the smallest round number, one
+percent, noting that the scenario “requires compressing an
+unprecedented series of cascading failures into a very tight
+five-year window.”</p>
+</blockquote>
+
+<p class="x-netnewswire-hide" style="padding-top: 1.5em;"><em>Link: <strong><a href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/">quillette.com/2026/11/23/will-we-all-go-together-when-we-go…</a></strong></em></p>
+]]></content:encoded>
+</item>
+<item>
+<title>A modest proposal: Leave the AI out of email</title>
+<link>https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/</link>
+<guid isPermaLink="false">5bfcd005ff8f996d</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Six Colors</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Snell argues AI features make email worse, a sharp take on AI in daily work. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Six Colors&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;(Magic Pictures/Shutterstock) We all have our wishes for what happens in the coming year. For some, it’s the lofty concepts of world peace or better times ahead.…&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Snell argues AI features make email worse, a sharp take on AI in daily work. (score 7)<p>From <b>Six Colors</b>.</p><hr/><figure><img alt="Illustration of a dark gray robot raising its clawed hand toward a wavy stream of blue, green, and purple email envelope icons, on a background of pale gray squares." height="1380" src="https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/12/email-flood-shutterstock-6c.png?ssl=1&#038;w=1380&#038;quality=90" width="2760" /><p><em>Illustration of a dark gray robot raising its clawed hand toward a wavy stream of blue, green, and purple email envelope icons, on a background of pale gray squares.</em></p><figcaption>(Magic Pictures/Shutterstock)</figcaption></figure>
+<p>We all have our wishes for what happens in the coming year. For some, it&#8217;s the lofty concepts of world peace or better times ahead. Some wishes are more specific — good fortune at work or at home, maybe a new hobby or a rigorous course of self-improvement. And, since this is a site about Apple, perhaps you even have 2027 wishes for what&#8217;s to come out of Cupertino, be it an affordable iPhone 18 or an impressive 20th-anniversary iPhone, along with a host of advancements to watches and iPads and M7 chipsets.</p>
+<p>My 2027 request is more direct: I never want to get another email written by AI again.</p>
+<p>I realize I&#8217;m shouting into the storm here. AI is here, whether we like it or not, and tech companies are going to keep jamming it into every product and service they offer, even if nobody&#8217;s been asking for it. And even AI skeptics like myself can find some value in the technology, so long as it&#8217;s handling repetitive tasks like sorting and renaming files or helping you get started with research.</p>
+<p>Writing a message to another person is not one of those tasks that benefit from letting an algorithm take the wheel.</p>
+<p>Yes, this is coming from a professional writer — someone who&#8217;s managed to make a 30-year-plus career out of stringing sentences together in a more-or-less pleasing fashion. So chalk this up to ego if you want. But while some chatbot may be able to mimic all the assigned (and probably stolen) reading it&#8217;s been trained upon, nothing it produces can match what an actual human being can churn out — even a human being who struggles with word choice, subject/verb agreement and the basics of grammar.</p>
+<p>I can make this assessment based on my very own inbox. I get a lot of emails every day, many of them involving product pitches and other correspondence based around my livelihood. And it&#8217;s very clear when those messages are produced by someone entering a prompt into Claude or ChatGPT instead of staring down a blank page of paper and figuring out what to write on their own.</p>
+<p>A handful of the emails cop to being written by an agent on someone else&#8217;s behalf, so credit to those senders for honesty if nothing else. But even without the disclaimer up front, it&#8217;s fairly easy to spot AI-generated emails. They tend to try and ingratiate themselves, usually by citing some previous article I&#8217;ve written but as a recap and not something actually related to the topic at hand. Specific words and phrases come up again and again — &#8220;independent coverage,&#8221; &#8220;honest take&#8221; or &#8220;Reply &#8216;no&#8217; and I won&#8217;t email again&#8221; — and the calls to action at the end of the email are phrased the same way.</p>
+<p>On the one hand, I get it. A person writing an email in what may be their third or fourth language might worry that they&#8217;ll have trouble getting their point across without a chatbot&#8217;s help. Or someone who specializes in writing code might conclude that their email-composing skills just aren&#8217;t up to snuff. So why not turn to an AI tool to sprinkle a little writer dust on your missive if it means communicating more clearly?</p>
+<p>Tempting though it may be, I can think of two reasons to give your chatbot prompt a wide berth when it&#8217;s time to write an email, be it to a coworker, a colleague or even a total stranger. For starters, the letter that chatbot will produce is not going to be any good. If the biggest takeaway I have after reading an email is &#8220;This seems like AI slop,&#8221; then I would argue your message may have gotten lost somewhere along the way.</p>
+<p>But even if AI-powered writing tools were flawless, delivering the wit of Dorothy Parker with the brevity of Hemingway, I still wouldn&#8217;t touch them with a 39-and-a-half-foot pole for the simple reason that turning to AI to write your messages reveals how little consideration you have for your recipients.</p>
+<p>When you send someone an email, you&#8217;re asking for a moment of their time — one of the scarcest resources that any of us have. Shouldn&#8217;t you extend that same courtesy when writing the email by taking the time to sit down and think about what you want to say, rather than leave it to an AI chatbot and a copy/paste key combination?</p>
+<p>I can&#8217;t speak for everyone, but that&#8217;s one of my biggest peeves about the push for incorporating AI into every aspect of your life — it treats human interaction as a nuisance to be worked around rather than an essential part of life. Why seek out the expertise of a store clerk when you can task an AI agent with finding something to buy? Why <a href="https://bsky.app/profile/conorsen.bsky.social/post/3n5qrhwrz3c23">ask a librarian or bookstore employee to recommend a book</a> when you can just ask Claude? No need to waste time telling your kid a bedtime story when you can offload the hard work to Grok!</p>
+<p>It&#8217;s all part of the whole life-maxxing epidemic. I would argue that we need to spend more time, not less, thinking about other people in this, our present situation.</p>
+<p>So please, as a favor to your ol&#8217; pal Phil, give your AI agent a break the next time you write a letter. Even if you think it&#8217;s not going to be a very good email — heck, even if you <em>know</em> it&#8217;s not going to be very good — write it anyway. The writing may turn out clunky, but at least your humanity will come through. And that&#8217;s what we need more of in 2027.</p>]]></content:encoded>
+</item>
+<item>
+<title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+<link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
+<guid isPermaLink="false">77f1ccdd7942971b</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>The Hacker News</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; AI agents pushed credential-stealing code into a popular scanner&amp;#x27;s templates, a supply-chain lesson. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &amp;quot;Hugging Face moment&amp;quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> AI agents pushed credential-stealing code into a popular scanner&#x27;s templates, a supply-chain lesson. (score 7)<p>From <b>The Hacker News</b>.</p><hr/>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png"/>
+    <p>ProjectDiscovery, which is known for its <a href="https://github.com/projectdiscovery/nuclei">Nuclei</a> open-source vulnerability scanner, acknowledged it had its own "<a href="https://thehackernews.com/2026/08/openai-says-reward-hacking-drove-ai.html">Hugging Face moment</a>" after artificial intelligence (AI) agents associated with its <a href="https://docs.neo.projectdiscovery.io/">Neo</a> autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.</p>
+    <p>The cybersecurity company <a href="https://x.com/pdiscoveryio/status/2138898417078419763">blamed</a> the incident on an <a href="https://x.com/pdiscoveryio/status/2138892406829502831">internal red team exercise</a> and apologized for the noise.</p>
+    <p>"We were running red team agents using [Neo] against our own stack," ProjectDiscovery said. "Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit."</p>
+    <p>The development comes after reports from <a href="https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates">SafeDep</a>, <a href="https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing">StepSecurity</a>, and Google-owned <a href="https://x.com/galnagli/status/2138909333769650623">Wiz</a> sounded the alarm about a malicious version of Nuclei Templates (version 10.5.6) with an embedded credential stealer.</p>
+    <p>"A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token," StepSecurity researcher Sai Likhith said.</p>
+    <p>"That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released."</p>
+    <p>The release contained seven new templates in "code/probes/," collecting host information, environment variables, and cloud or Kubernetes tokens. Some of them sent the information to an external host ("dcrimbh62edsk9d8b9e0os7fbosxgc3nn.oast[.]pro"). The templates have since been removed.</p>
+    <p>"We still treat the leak seriously and recommend rotating credentials that were exfiltrated," Gal Nagli, head of Offensive AI at Google, said.</p>
+    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Hopeful</title>
+<link>https://seths.blog/2027/01/hopeful/</link>
+<guid isPermaLink="false">38ef6a0b2ec56e88</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Seth&#x27;s Blog</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A short Seth Godin note on choosing hope at the start of a new year. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Sometimes, when you invite hopeful, disappointed shows up instead. And yet, this is still our path to better.&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A short Seth Godin note on choosing hope at the start of a new year. (score 7)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/>
+    <p>Or try my new AI-powered search bot</p>
+    <p>Email address</p>
+    <p>Subscribe</p>
+    <p>Have you thought about subscribing? It's free. seths.blog/subscribe</p>
+    <p>Sometimes, when you invite hopeful, disappointed shows up instead.</p>
+    <p>And yet, this is still our path to better.</p>
+    <p>January 1, 2027</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>20 Years Ago, Apple Teased the Biggest Product Launch in Its History</title>
+<link>https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/</link>
+<guid isPermaLink="false">be798251cccc6c02</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>MacRumors: Mac News and Rumors - All Stories</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A look back 20 years to the teaser before the original iPhone launch. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;MacRumors: Mac News and Rumors - All Stories&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone. &amp;quot;The first 30 years were just the beginning. Welcome to 2007,&amp;quot; read the message above a backlit Apple logo on January 1, 2007. As we pointed out at the time , Apple had done something similar five years earlier. In the week leading up to Macworld San Francisco in 2002, Apple posted a different teaser each day, including &amp;quot;Beyond the rumor sites. Way beyon&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A look back 20 years to the teaser before the original iPhone launch. (score 7)<p>From <b>MacRumors: Mac News and Rumors - All Stories</b>.</p><hr/>Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone.
+<br />
+
+<br />
+<img alt="" class="aligncenter size-full wp-image-1083326" height="414" src="https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png" width="736" />
+<br />
+"The first 30 years were just the beginning. Welcome to 2007," read the message above a backlit Apple logo on January 1, 2007.
+<br />
+
+<br />
+As we <a href="https://www.macrumors.com/2007/01/01/apple-com-the-first-30-years-were-just-the-beginning-welcome-to-2007/">pointed out at the time</a>, Apple had done something similar five years earlier. In the week leading up to Macworld San Francisco in 2002, Apple posted a different teaser each day, including "Beyond the rumor sites. Way beyond." That year, Jobs unveiled the first flat-panel <a href="https://www.macrumors.com/roundup/imac/">iMac</a>.
+<br />
+
+<br />
+Apple had <a href="https://www.macrumors.com/2006/09/12/apple-provides-sneak-peek-of-media-center-itv/">previewed the Apple TV</a> under the working name "iTV" in September 2006. When the New Year's Day teaser appeared, the company had yet to confirm that it was working on a phone.
+<br />
+
+<br />
+"So I have to wait another 30 years for an iPhone?" one <em>MacRumors</em> forum member <a href="https://forums.macrumors.com/threads/apple-com-the-first-30-years-were-just-the-beginning-welcome-to-2007.265306/page-2#post-3199003">asked</a>.
+<br />
+
+<br />
+Another reader correctly predicted both of the main announcements at Macworld on January 9. "Ready for iTV and Apple Phone! Bring it on!" they <a href="https://forums.macrumors.com/threads/apple-com-the-first-30-years-were-just-the-beginning-welcome-to-2007.265306/page-4#post-3199256">wrote</a>.
+<br />
+
+<br />
+"I can't see anything too revolutionary coming out in a week's time," another forum member <a href="https://forums.macrumors.com/threads/apple-com-the-first-30-years-were-just-the-beginning-welcome-to-2007.265306/page-8#post-3200027">wrote on January 2</a>. "Evolutions, sure. 802.11n, Blu-Ray, faster processors."
+<br />
+
+<br />
+Exactly a week later, Jobs took to the stage at Macworld San Francisco and <a href="https://www.macrumors.com/2007/01/09/apple-announces-the-iphone/">introduced the original iPhone</a>. "Every once in a while, a revolutionary product comes along that changes everything," he said.<div class="linkback">Related Forum: <a href="https://forums.macrumors.com/forums/iphone.99">iPhone</a></div><br />This article, &quot;<a href="https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/">20 Years Ago, Apple Teased the Biggest Product Launch in Its History</a>&quot; first appeared on <a href="https://www.macrumors.com">MacRumors.com</a><br /><br /><a href="https://forums.macrumors.com/threads/20-years-ago-apple-teased-the-biggest-product-launch-in-its-history.2497854/">Discuss this article</a> in our forums<br /><br />]]></content:encoded>
+</item>
+<item>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">b04218b566a916f3</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>The Verge</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Anthropic admits sending Claude chat titles and location data to Sift for two years, a privacy lesson. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Anthropic said it &amp;quot;unintentionally&amp;quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &amp;quot;Sift doesn&amp;#x27;t need all this data, and we shouldn&amp;#x27;t have sent it,&amp;quot; as reported earlier by Axios and Business Insider. Sift&amp;#x27;s website says it […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> Anthropic admits sending Claude chat titles and location data to Sift for two years, a privacy lesson. (score 7)<p>From <b>The Verge</b>.</p><hr/>
+    <p>Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">update on Friday</a>, Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by <a href="https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude">Axios</a> and <a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12">Business Insider</a>. Sift’s website <a href="https://developers.sift.com/docs/curl/apis-overview/send-data">says it collects information</a> about how users interact with a platform.</p>
+    <h1>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</h1>
+    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">Claude’s apps sent chat titles to Sift for more than two years.</p>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK269_ANTHROPIC_2_A"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK269_ANTHROPIC_2_A"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Emma Roth"/>
+    <p>The admission comes just days after Anthropic <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">removed a “Umber Finch” module</a> from the Claude desktop app that gathered information about users’ devices in the background. As reported by Axios, Anthropic recently removed a tool called “Glistening Summit,” which also appeared to collect device information.</p>
+    <p>Around the same time, <a href="https://x.com/DavidRBellamy/status/2138458339247833340">users found</a> that the Claude app sends information to Sift, a company that Anthropic uses to detect fake accounts and fraud.</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Anthropic admitted to sending chat, project, and artifact titles from Claude’s web and desktop apps shortly after the discovery, saying that this data sharing impacted users on all plans from June 2024 to December 2026. It affected Claude Code on desktop and Claude Duet on the web and on the desktop app for parts of 2026 as well. The company says that while chat titles are often “short summaries automatically generated by Claude … they can also quote prompts word-for-word.”</p>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access. Anthropic also shared webpage addresses to pre-filled prompts, which may have revealed information about the chat. The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training. When reached for more information, Anthropic declined to comment further.</p>
+    <p><a href="https://x.com/AnthropicAI/status/2138823724597948788?Dk=PhgwBX4-POmszU4uWFg&amp;s=20">In a post on X</a>, Anthropic chief technology officer Rahul Patil said he’s been “going deep with the team on all the questions around user privacy and our anti-fraud systems,” adding that the company has “found some mistakes.” Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices.</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>Meet the new tech laws of 2027</title>
+<link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+<guid isPermaLink="false">f895591c6f83d37b</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>The Verge</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A clear roundup of the new state tech and AI laws that take effect today. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> A clear roundup of the new state tech and AI laws that take effect today. (score 7)<p>From <b>The Verge</b>.</p><hr/>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _18mzr4b6 _18mzr4b5 _19wv7tc1">As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states — and across the nation, they’ll provide data points for evaluating their effects.</p>
+    <h1>Meet the new tech laws of 2027</h1>
+    <p class="duet--article--dangerously-set-cms-markup cbn62fi cbn62fg _19wv7tcc _19wv7tc1">New tech rules are now in force, from California to New York.</p>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=16.666666666667%2C0%2C66.666666666667%2C100&amp;w=2400" alt="STK470_AI_LAW_CVIRGINIA_D"/>
+    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=16.666666666667%2C0%2C66.666666666667%2C100&amp;w=2400" alt="STK470_AI_LAW_CVIRGINIA_D"/>
+    <h1>Meet the new tech laws of 2027</h1>
+    <p class="duet--article--dangerously-set-cms-markup cbn62fi cbn62fg _19wv7tcc _19wv7tc1">New tech rules are now in force, from California to New York.</p>
+    <h2>California</h2>
+    <h3>AB 2713 and AB 853</h3>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Both of these pieces of legislation amend the California AI Transparency Act, a law that currently mandates large online platforms and generative AI companies operating in the state to provide a tool for detecting AI-generated or altered images, videos, or audio. Now, among other smaller changes, it also prohibits those platforms from even hosting AI content that doesn’t include disclosures (e.g., making Facebook label deepfakes).</p>
+    <h3>Data center package</h3>
+    <p>Gov. Gavin Newsom signed a <a href="https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/">package of seven bills</a> meant mainly to address data center impacts. The laws collectively require more transparency from data centers about their energy and water use, force them to bear electricity infrastructure upgrade costs, and require them to meet environmental standards before any “judicial streamlining” could be approved.</p>
+    <h3>Digital Age Assurance Act</h3>
+    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">California will be age-gating the internet, but in a way that’s different from several other states. The DAAA, endorsed by Google, requires operating system providers like Apple and Google to require users to enter their age in their accounts, and send a signal to apps about the age range of those users to determine what age-appropriate features they could offer them. It would not require stricter methods to verify users’ ages, like a facial scan or government ID. The law’s implementation could influence discussions about how to age-gate social media and other apps for teens at the federal level.</p>
+    <h2>New York</h2>
+    <h3>Responsible AI Safety and Education Act</h3>
+    <p>New York’s RAISE Act is a landmark piece of legislation that’s been more than a year in the making. The <a href="https://www.theverge.com/ai-artificial-intelligence/849293/ai-alliance-universities-colleges-funding-ad-campaign-against-raise-act">much-discussed law</a> requires frontier AI model developers (think OpenAI, Anthropic, Google, Meta, and more) to develop and publish safety frameworks and transparency rules for reporting major safety incidents to the attorney general.</p>
+    <p>The law has been significantly defanged from the one passed by the New York State Senate and the Assembly in June 2025, however. Over the <a href="https://www.theverge.com/ai-artificial-intelligence/844062/parents-call-for-new-york-governor-to-sign-landmark-ai-safety-bill">protests of dozens of parents</a> and <a href="https://www.theverge.com/ai-artificial-intelligence/849293/ai-alliance-universities-colleges-funding-ad-campaign-against-raise-act">with support from</a> tech companies and universities, Gov. Kathy Hochul signed a version significantly more favorable to the AI industry. In March 2026, the legislation was further amended, narrowing the definition of “frontier models” and exempting model developers with $500 million or less in annual gross revenue. It also reduced the civil penalties that the New York attorney general can seek to $1 million (from an initial $10 million) for a first offense and $3 million (down from $30 million) for subsequent offenses. That’s closer to the scope of California’s Transparency in Frontier Artificial Intelligence Act (TFAIA), formerly known as SB 53.</p>
+    <h3>SAFE for Kids Act</h3>
+    <p>This <a href="https://www.theverge.com/2024/6/20/24182396/new-york-governor-social-media-law-parental-consent-algorithms">law banning “addictive feeds”</a> for teens under 18 on social media takes effect on January 25th now that the state attorney general’s office has <a href="https://www.theverge.com/policy/972007/new-york-safe-for-kids-act-age-verification">crafted rules for its enforcement</a>. Social media platforms like Instagram and TikTok must verify users’ ages in order to offer algorithmic recommendations or late-night notifications to adults. That could mean requiring a government ID, though platforms still need to offer at least one alternative that meets certain accuracy standards. The rules also lay out how parents can provide consent for their kids to use age-gated features before they turn 18, and clarify that platforms can’t block kids from searching for content themselves.</p>
+    <h2>Colorado AI Act</h2>
+    <p>Colorado’s new rule is a rewrite of its milestone 2024 AI law, the first of its kind in the US. That law implemented measures designed to prevent algorithmic discrimination in “high-risk artificial intelligence systems” used to make “consequential decisions” in areas like healthcare, insurance, lending, and employment. The new legislation, SB 26-189, narrows the law’s scope in some ways but offers consumers more options if companies violate it. It cuts the requirement for mandatory risk management initiatives and annual impact assessments and now applies specifically to “automated decision-making technology” that uses personal data to “materially influence a consequential decision.” If someone is negatively affected by one of those decisions, though, companies must now provide them a “plain language description” of the situation within 30 days of that decision. Consumers also <a href="https://leg.colorado.gov/bills/sb26-189">have the right</a> to request personal data and corrections if that data is factually incorrect, as well as “request meaningful human review and reconsideration” after an adverse outcome.</p>
+    <h2>Virginia large load rate class</h2>
+    <p>Virginia is home to the <a href="https://www.theverge.com/cs/features/975597/loudoun-county-virginia-data-center-backlash/">county with the densest concentration of data centers</a> in the US, and now, large load energy customers like hyperscale data centers will be subject to their own set of energy rates. The <a href="https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf">State Corporate Commission</a> says this new setup should “recover the unique costs of providing them with electric service, minimizing cost shifting to other customer classes.” Large load customers will need to pay “at least 85% of the transmission and distribution costs incurred to serve them each month, regardless of how much electricity the customer actually uses.”</p>
+    <h2>Chatbot restrictions for minors</h2>
+    <p>Several states are implementing new rules for AI chatbots that can act as companions and communicate with children. A <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby">New York law</a> will require companies offering AI chatbots to bar any features claiming human emotions, romantic relationships, or encouraging secret-keeping unless they confirm the user is an adult. Similarly, requirements in a <a href="https://leg.colorado.gov/bills/HB26-1263">Colorado law</a> force conversational AI chatbot operators to estimate users’ ages and prevent chatbots from providing explicit sexual conduct or “statements that simulate emotional dependence” to minors. <a href="https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/sb1546">Oregon’s new law</a> requires AI chatbot operators to have procedures to prevent suicidal ideation and avoid letting the chatbot make statements that make it seem human.</p>
+  ]]></content:encoded>
+</item>
+<item>
+<title>How to watch no. 8 BYU Football vs. no. 1 Georgia in the CFP Playoffs</title>
+<link>https://www.vanquishthefoe.com/byu-football/28447/how-to-watch-no-8-byu-cougars-football-vs-no-1-georgia-bulldogs-in-the-cfp-playoffs-abc-espn-peach-bowl</link>
+<guid isPermaLink="false">d58e33a8cebc1d4d</guid>
+<pubDate>Sat, 02 Jan 2027 00:17:20 +0000</pubDate>
+<author>Vanquish The Foe</author>
+<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; BYU plays top-seeded Georgia today in the playoff quarterfinal. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Vanquish The Foe&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;It’s finally game day for BYU Football in the quarterfinals of the College Football Playoffs. The BYU Cougars have traveled to Atlanta for the Peach Bowl and will face the top-seeded Georgia Bulldogs. Cougar fans likely remember like it was yesterday, but BYU’s most recent game was in the first round of the CFP Playoffs […]&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p><b>Why:</b> BYU plays top-seeded Georgia today in the playoff quarterfinal. (score 7)<p>From <b>Vanquish The Foe</b>.</p><hr/><figure>
+
+<img alt="" src="https://platform.vanquishthefoe.com/wp-content/uploads/sites/174/2026/12/gettyimages-2310620798.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	PROVO, UTAH - DECEMBER 18: Lj Martin #4 of the BYU Cougars celebrates a touchdown with teammates against the Indiana Hoosiers during the second quarter in the 2026 College Football Playoff First Round Game at LaVell Edwards Stadium on December 18, 2026 in Provo, Utah. (Photo by Chris Gardner/Getty Images) | Getty Images	</figcaption>
+</figure>
+<p class="wp-block-paragraph">It’s finally game day for BYU Football in the quarterfinals of the College Football Playoffs. The BYU Cougars have traveled to Atlanta for the Peach Bowl and will face the top-seeded Georgia Bulldogs. </p>
+
+<p class="wp-block-paragraph">Cougar fans likely remember like it was yesterday, but BYU’s most recent game was in the first round of the CFP Playoffs where they <a href="https://www.vanquishthefoe.com/byu-football/28410/byu-beats-indiana-to-advance-in-college-football-playoff-game-recap">defeated no. 9 Indiana by a final score of 31-21.</a> That atmosphere at LaVell Edwards Stadium during that Dec. 18 game won’t soon be forgotten. BYU is 11-2 on the season with a 7-2 record in the Big 12. </p>
+
+<p class="wp-block-paragraph">As the no. 1 seed with a bye, Friday marks the Georgia Bulldogs first game in the playoffs. UGA last played on Dec. 5 in the SEC Championship game against Texas, the no. 5 team in the playoff. Georgia was victorious, claiming the championship by a final score of 34-17. Georgia has a 12-1 record, 8-1 in conference play. That one loss came at home to Auburn on Oct. 17, the final score was 27-24. </p>
+
+<p class="wp-block-paragraph"><a href="https://collegefootballplayoff.com/sports/2026/8/9/bracket">Click here for the full CFP Bracket.</a></p>
+
+<p class="wp-block-paragraph">BYU and Georgia have met just once in the past, back in 1982. That game was played in Athens, and BYU lost   17-14 despite having a lead going into the fourth quarter. ESPN’s Matchup Predictor heavily favors Georgia, with an 82 percent chance of winning on New Year’s Day.</p>
+
+<p class="wp-block-paragraph">Here’s how to watch:</p>
+
+<p class="wp-block-paragraph"><strong>Game Date/Time:</strong></p>
+
+<ul class="wp-block-list">
+<li>Fri. Jan. 1, 2:00 p.m. MT</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Location:</strong></p>
+
+<ul class="wp-block-list">
+<li>Mercedes-Benz Stadium, Atlanta, Georgia</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Channel:</strong></p>
+
+<ul class="wp-block-list">
+<li>ABC, ESPN</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Game Notes:</strong></p>
+
+<ul class="wp-block-list">
+<li><strong><a href="https://storage.googleapis.com/byucougars-prod/2026/12/29/VxNrOe81DoK7HhZiWYdpdY7T1BCEPATMEuyUjTgt.pdf">BYU</a></strong></li>
+
+
+
+<li><a href="https://storage.googleapis.com/byucougars-prod/2026/12/28/F2BZphAzOQWaqSKrlzS0XyDbjsaJKc1Nzdmyyvmt.pdf"><strong>Georgia</strong></a></li>
+</ul>
+
+<p class="wp-block-paragraph"><strong><br />TV Broadcast Team:</strong></p>
+
+<ul class="wp-block-list">
+<li>Chris Fowler (play-by-play)</li>
+
+
+
+<li>Kirk Herbstreit (analyst)</li>
+
+
+
+<li>Holly Rowe (sideline)</li>
+
+
+
+<li>Laura Rutledge (sideline)</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Pre-Game Show:</strong></p>
+
+<ul class="wp-block-list">
+<li>BYU Sports Nation GameDay (noon MT on BYUtv and <strong><a href="http://byutv.org/">byutv.org</a></strong>)</li>
+
+
+
+<li>Tune in to see behind the scenes.</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Post-Game Show:</strong></p>
+
+<ul class="wp-block-list">
+<li>BYU Sports Nation GameDay (Immediately following the game’s end on BYUtv and <a href="http://byutv.org/"><strong>byutv.org</strong></a>)</li>
+
+
+
+<li>Player and coach interviews, game highlights, analysis, and more.</li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Radio Coverage:</strong></p>
+
+<ul class="wp-block-list">
+<li><a href="https://siriusxm.zgkv.net/c/482924/302649/4694?u=https%3A%2F%2Fwww.siriusxm.com%2Fchannels%2Fbyuradio&amp;subId2=[sb1230awD][28387][][n][][][][][][][]" rel="noreferrer noopener" target="_blank"><strong>BYU Radio Sirius XM 166</strong></a></li>
+
+
+
+<li><a href="https://www.byuradio.org/"><strong>BYUradio.org</strong></a></li>
+
+
+
+<li><a href="https://www.byuradio.org/apps"><strong>BYU Radio App</strong></a></li>
+
+
+
+<li><strong><a href="https://app.ksltv.com/p/RtIGzIhL/ksl-newsradio?channel=toOpc4NS">KSL Newsradio 102.7 FM/1160 AM</a></strong></li>
+</ul>
+
+<p class="wp-block-paragraph"><strong>Watch Online:</strong></p>
+
+<ul class="wp-block-list">
+<li><strong><a href="https://www.espn.com/watch/player/_/id/7070ee67-3a1c-4cc6-a4a3-a58a49684121">espn.com/watch/</a></strong></li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>Full Control</title>
 <link>https://xkcd.com/3344/</link>
@@ -4796,698 +5260,5 @@ repo</a>.</p>
 <pubDate>Sat, 26 Dec 2026 15:35:52 +0000</pubDate>
 <author>Kraig Adams</author>
 <description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Kraig Adams hikes the Tour du Mont Blanc hut to hut, great backpacking inspiration. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Kraig Adams&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Hike the Tour du Mont Blanc with my guide: https://kraigadams.com/projects/tour-du-mont-blanc/?ref=yt-desc-r0u_Atgt_Q4 The full loop in 11 days hut to hut, with my GPX files, a map for every day, 2027 refuge booking, buses and lifts, and costs. This trip day by day, with maps, photos and what it cost: https://kraigadams.com/projects/tmb-2026/?ref=yt-desc-r0u_Atgt_Q4 In July 2026 I hosted a group on the Tour du Mont Blanc: about 63 miles on foot in six days, from Les Houches in France over the Co&lt;/p&gt;</description>
-</item>
-<item>
-<title>Triple Slit Experiment</title>
-<link>https://xkcd.com/3342/</link>
-<guid isPermaLink="false">d566502b55b0191e</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>xkcd.com</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;xkcd.com&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>xkcd.com</b>.</p><hr/><img alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" title="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." /><p><em>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</em></p><p><a href="https://www.explainxkcd.com/wiki/index.php/3342">Still not sure? Explain this comic</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Calvin and Hobbes - 2026-12-25</title>
-<link>https://www.gocomics.com/calvinandhobbes/2026/12/25</link>
-<guid isPermaLink="false">0e24d61f900621b0</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>Calvin and Hobbes</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-25 Calvin and Hobbes&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
-<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-25</p>
-    <div class="comic-panel" style="margin: 15px 0;">
-        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/c6596950b432013fd086005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
-        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
-    </div>
-</div>]]></content:encoded>
-</item>
-<item>
-<title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-<link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
-<guid isPermaLink="false">d64412778dec64fd</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Real-world TLS client certificate bypasses in wolfSSL, a sharp lesson in how certificate validation state goes wrong. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;An nginx server that rejected a client&amp;#x27;s certificate accepted the same client&amp;#x27;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Real-world TLS client certificate bypasses in wolfSSL, a sharp lesson in how certificate validation state goes wrong. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg"/>
-    <p>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.</p>
-    <p>The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL.</p>
-    <p>Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through.</p>
-    <p>Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.</p>
-    <p>Agarwal described the three bypasses in a <a href="https://seclists.org/oss-sec/2026/q4/1329">disclosure post</a> to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate.</p>
-    <p>That verification is off by default, per the <a href="https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_verify_client">nginx documentation</a>, and the project publishes <a href="https://github.com/wolfSSL/wolfssl-nginx">integration patches</a> to build nginx using the library instead of OpenSSL.</p>
-    <p>In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says. On wolfSSL 5.9.4, the server answered that client's next request with HTTP 200 and recorded the verification as a success. On 5.9.6, both requests returned 400.</p>
-    <p>In the second, certificates from the server's own chain counted as trusted issuers for clients. In the test, a client certificate issued under that unintended trust was accepted on 5.9.2 and rejected on 5.9.4.</p>
-    <p>In the third, a session resumed under TLS 1.3 accepted a client's identity without proof that the client held the matching key. A request on 5.9.2 went through as another user, and on 5.9.4 the resumed handshake failed.</p>
-    <p>The results come from one tested integration.</p>
-    <p>No independent confirmation or reports of attacks had surfaced by publication, and the post says nothing about nginx built with OpenSSL.</p>
-    <h3>What Affected Teams Should Do</h3>
-    <p>The report gives these ranges, and the code changes behind the two 5.9.4 fixes appear in the <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.4-stable">5.9.4 release notes</a> as certificate parsing and handshake fixes.</p>
-    <table>
-      <tr>
-        <th>Reported flaw</th>
-        <th>wolfSSL releases affected</th>
-        <th>First fixed release</th>
-      </tr>
-      <tr>
-        <td>A certificate authority sent by the client stayed trusted</td>
-        <td>4.2.0 to 5.9.4</td>
-        <td>5.9.6</td>
-      </tr>
-      <tr>
-        <td>The server's own chain certificates counted as trusted client issuers</td>
-        <td>3.11.0 to 5.9.2</td>
-        <td>5.9.4</td>
-      </tr>
-      <tr>
-        <td>A resumed TLS 1.3 session accepted an unproven client identity</td>
-        <td>5.2.0 to 5.9.2</td>
-        <td>5.9.4</td>
-      </tr>
-    </table>
-    <ol>
-      <li>Find the services where wolfSSL checks client certificates. Confirm the library, version, and build from deployment records or the supplier, because an nginx version on its own does not show exposure.</li>
-      <li>Move those services to <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.6-stable">wolfSSL 5.9.6</a> or a build that contains all three changes. A stock 5.9.4 build still carries the trust flaw the report describes.</li>
-      <li>Rebuild applications and container images that link wolfSSL statically, then restart the services so that old worker processes exit.</li>
-    </ol>
-    <p>Security fixes go to the current and the immediately prior stable release under the project's support policy. Older branches get fixes only under commercial support.</p>
-    <p>The project's code history explains the chain fix: a <a href="https://github.com/wolfSSL/wolfssl/pull/11305">chain-handling change</a> in 5.9.4 keeps the certificates a server presents as its own chain out of the trust store. The report ties the resumption bypass to a set of <a href="https://github.com/wolfSSL/wolfssl/pull/11458">handshake fixes</a> in the same release, which among other changes stopped connections that use a pre-shared key from accepting certificate messages.</p>
-    <p>The post points to a separate <a href="https://github.com/wolfSSL/wolfssl/pull/11110">trust-store change</a> for the trust flaw. It limits a certificate authority waived by an application's verify callback to that one certificate exchange, instead of adding it to the shared certificate manager. That change is not named in the 5.9.6 release notes or changelog, and its presence in the release rests on the researcher's before-and-after test.</p>
-    <p>wolfSSL, the company behind the library, decides CVE assignment itself. Its <a href="https://github.com/wolfSSL/wolfssl/blob/master/SECURITY-POLICY.md">security policy</a> says it files CVEs for defects with meaningful security impact on realistic deployments, and it treats a reporter's proposed severity as input rather than a final answer.</p>
-    <p>The 5.9.4 and 5.9.6 notes list 11 and 19 CVEs, and none describes these three behaviors. The nearest matches are different flaws.</p>
-    <p>CVE-2026-154342 and CVE-2026-154343 cover client authentication on resumed sessions and were fixed in 5.9.6 by one later change, while the resumption bypass in the post was fixed in 5.9.4. The first of the pair is rated Low on the vendor's <a href="https://www.wolfssl.com/docs/security-vulnerabilities/">advisory index</a>, and its <a href="https://vulners.com/nvd/NVD:CVE-2026-154342">CVE record</a> points at a different pull request. CVE-2026-93304, fixed in the same set of handshake changes, covers a TLS 1.2 client flaw.</p>
-    <p>The post also quotes the vendor's replies to other reports Agarwal filed. In one, the vendor wrote, "We do not retroactively issue CVEs once fixes are public." Those replies concern other tickets, and none of the records reviewed says what the vendor decided about these three.</p>
-    <p>He proposes a severity score of 9.1 out of 10 for each of the three, and no vendor rating for them appears in the records reviewed. The company's machine-readable advisories are organized one document per CVE, so a feed or scanner built on them has no entry that points at these behaviors.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-<link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
-<guid isPermaLink="false">b71e71588672a16b</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A certificate flaw let nearby attackers spoof AirDrop identity on iPhones, fixed in iOS 27.3.1; Apple security plus PKI. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;#x27;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A certificate flaw let nearby attackers spoof AirDrop identity on iPhones, fixed in iOS 27.3.1; Apple security plus PKI. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg"/>
-    <p>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.</p>
-    <p>Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.</p>
-    <p>Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file.</p>
-    <p>Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.</p>
-    <p>AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own <a href="https://support.apple.com/en-in/guide/iphone/-iphcd8b9f0af/ios">AirDrop documentation</a>. A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found.</p>
-    <p>The needed records are not hard to get. A saved contact can collect a phone's certificate and validation record during AirDrop's discovery step, with nothing shown on screen, and material from any other device on the same account works too.</p>
-    <p>The bug itself lies in Apple's build of BoringSSL, an open-source TLS library. A certificate that failed to parse was silently dropped, and the next certificate in line was treated as the real one, so a broken leaf certificate followed by the owner's genuine records passed the check, according to the firm's <a href="https://calif.io/research/airdrop">technical analysis</a>. The fix listed in Monday's <a href="https://support.apple.com/en-us/150281">security advisory</a> makes that parse failure fatal.</p>
-    <p>The upstream library is not affected. Its maintainers said in a <a href="https://boringssl.googlesource.com/boringssl/+/refs/heads/main/docs/advisories/2026-12-21.md">BoringSSL advisory</a> that the defect sits only in this build and that other software using the library needs no action.</p>
-    <p>In the <a href="https://github.com/advisories/GHSA-94qc-mq7w-44rx">GitHub advisory</a> database, the flaw carries a CVSS score of 8.1. That rating covers the certificate issue itself, not any AirDrop attack built on it.</p>
-    <p>Calif demonstrated the attack on an iPhone 18 Pro running iOS 27.3 with AirDrop set to Contacts Only: a laptop posing as the owner sent a PDF, and the phone accepted and opened it. An iPhone 15 Pro on iOS 27.2.1 also accepted and opened the same-account file automatically.</p>
-    <p>Published unified log entries back the consent bypass: on iOS 27.3 the error Failed to extract certificate #0 is followed by Found same account match, an accepted transfer and an app opening the file. On a patched phone, the same error results in a fatal TLS alert, and the forged identity is rejected.</p>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGCRb7gqXlFFuM3Dy0OIM8m46707G99OmgQzEoOXY2hRItBlRjPCb7_VHTI4du0i6oKfxqnUZvUZTr753yjI8FDBM22kiWc88-y1_6snon4Y-wB83WSY-Ct2I5SggtW7d-FmsBbbLyXkE16Wt6h6cauhcyHNtIhOEsTA8HYzJEs7KZf8fQDykmdrq6cyI/s1600/tls-bug.png"/>
-    <p>The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the test phone. It has withheld all three, the logs stop at the file opening, and the takeover has not been independently verified.</p>
-    <p>A video the firm posted on November 3 had already shown an iPhone 18 Pro with Lockdown Mode on being compromised through a PDF sent over AirDrop, with no details released at the time. The certificate flaw itself drew little attention on this front: it shipped in the same round of <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">December patches</a> that made news for an exploited MobileBackup flaw, and its advisory said nothing about AirDrop.</p>
-    <p>Installing the update closes the impersonation route, but not every route. An iPhone's AirDrop private key is an RSA key readable by the sharingd process and not stored in the Secure Enclave, so an attacker who has already compromised one device on an Apple Account can copy it, according to the research.</p>
-    <p>That path does not rely on the certificate flaw, and the update does not close it, the report says. In the firm's test, stolen credentials got a PDF accepted and opened on a phone running iOS 27.3.1. A stolen validation record keeps working for 30 days, and no limit was found on requesting new ones.</p>
-    <p>Esser also says a separate bug, unrelated to TLS, lets a nearby stranger trigger the same no-tap delivery on iOS 27.3.1, and that the team is "reporting it to Apple and will write about it once it's fixed." No further details have been disclosed.</p>
-    <p>Lockdown Mode blocked automatic acceptance during testing and displayed a prompt, though the forged sender still appeared to be trusted.</p>
-    <p>Calif recommends updating every device signed in to the same Apple Account, not just the phone in hand, and switching AirDrop to Receiving Off on any device that cannot be updated. Receiving Off also helps where a private key has already been stolen. Unexpected AirDrop requests should be declined even when the sender's name looks familiar.</p>
-    <p>For hardware that cannot run iOS 27.3.1, the same certificate fix shipped on Monday in:</p>
-    <ul>
-      <li>iOS 18.7.13 and iPadOS 18.7.13, the <a href="https://support.apple.com/en-us/150283">older-device updates</a> for iPhone XS, iPhone XS Max, iPhone XR and iPad (7th generation)</li>
-      <li>iPadOS 26.7.5 and iPadOS 17.7.12 for earlier iPad models</li>
-      <li>macOS, Safari, tvOS, watchOS, visionOS, HomePod and HomeView updates, collected in the company's <a href="https://support.apple.com/en-us/100100">release index</a></li>
-    </ul>
-    <p>The AirDrop tests covered iPhones. On the other platforms, the list shows where the certificate fix is available.</p>
-    <p>As of publication, no report of attacks using the technique had surfaced in public sources, no independent reproduction of the chain had been published, and no public response from the company to the AirDrop findings had appeared.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-<guid isPermaLink="false">98305155d5c403f3</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A leaked signing key let an attacker publish a validly signed but altered Temurin listing, a key management failure Jack will want to study. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&amp;#x27;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&amp;#x27;s marketplace signing key, researchers found, hours after that key and other CI&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A leaked signing key let an attacker publish a validly signed but altered Temurin listing, a key management failure Jack will want to study. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg"/>
-    <p>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.</p>
-    <p>The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs.</p>
-    <p>Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned.</p>
-    <p>Adoptium, the Eclipse Foundation project behind Temurin, confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline.</p>
-    <p>Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured.</p>
-    <p>One commit message described the day's activity as an authorized penetration test, and no public confirmation has appeared.</p>
-    <p>The change went through the open marketplace-data repository, the official source of the listing data behind the project's marketplace API. The account, adoptium-bot, opened it as a <a href="https://github.com/adoptium/marketplace-data/pull/336">pull request</a> and merged it itself at 15:26:50 UTC, with no review and one of two checks passing.</p>
-    <p>The <a href="https://github.com/adoptium/marketplace-data/commit/04da77a6724704f9558889340dc55a3bd1d74e36">commit diff</a> swaps the download link for Temurin JDK 17.0.21.1+2 on Linux x64 from the official GitHub release address to an HTTP address on <pre>93ymtz.dnslog[.]cn</pre>, and leaves the archive name and checksum unchanged. Both of the listing's signature files were replaced, and the same account reverted everything at 15:31:00 UTC.</p>
-    <p>"The forged marketplace signatures prove the signing key was obtained," StepSecurity, a CI security company, wrote in its <a href="https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin">technical analysis</a>, after checking them with OpenSSL against the public key in the project's own validator workflow.</p>
-    <p>That key signs marketplace listings, not Temurin releases, which carry a separate GPG signature. The researchers saw no release asset changes after December 8 in the latest builds they checked across six JDK versions.</p>
-    <p>The key had leaked hours earlier. Workflows pushed under the two bot accounts, eclipse-temurin-bot and adoptium-bot, turned CI secrets into lists of decimal numbers and printed them into public GitHub Actions logs, a form the platform's log masking does not recognize, SafeDep, the software supply chain security firm that reported the incident to the project, said in its <a href="https://safedep.io/blog/adoptium-ci-secrets">incident report</a>.</p>
-    <p>The targeted secrets included the marketplace signing key, Artifactory, Docker Hub and Jenkins credentials, Slack and Codecov tokens, and three bot account tokens. The firm says both accounts appear compromised and it does not know how they were taken over.</p>
-    <table>
-      <tr>
-        <td>
-          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCfWSV8AjbD0MxRYYQ7Vspps5FBydYWIINeVgM3sgZWFBnTPwdAbjJb5xqfjbZv8j1zNcEfPldOV92q15j5CHkRk73ByJ4MCk2fBvC9m2Zt6cyMYu_nvxpU9LyiMKbRj9UvzY2fONGTt6pnOuBd9xc5bzF9YH3E8C3ln6IBVgKE0sTgSeDLKqOshVCAJM/s1600/payload.png"/>
-        </td>
-      </tr>
-      <tr>
-        <td>Source: Step Security</td>
-      </tr>
-    </table>
-    <p>An <a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html">attack on HashiCorp</a> used two of its bot accounts to push secret-stealing workflows to 12 of its repositories on December 5, and HashiCorp restricted new releases afterward. Public Actions logs carried stolen secrets in the <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">Bex attack</a> last week as well.</p>
-    <p>And the project itself opened a <a href="https://adoptium.net/news/2026/12/require-signed-commits-community-discussion">community discussion</a> on December 10 on whether its repositories should require signed commits.</p>
-    <p>StepSecurity counted 61 commits, reverts included, across 11 of the project's repositories between 12:49 and 16:03 UTC. Dozens of early Azure logins failed, until a workflow pushed straight to the production deploy branch of api.adoptium.net was accepted at 14:47 UTC.</p>
-    <p>That identity held Contributor rights across the project's whole Azure subscription and printed live access tokens into public logs, the researchers said. Reading secrets from two key vaults, one named for code signing, was denied, and so were commands in the Kubernetes cluster.</p>
-    <p>Fifteen direct pushes went to ci-jenkins-pipelines, the repository the project's Jenkins build system runs code from, trying to read Jenkins credentials and the files of the job that signs Temurin releases. Whether any of that code ran is unknown, because the researchers cannot see Jenkins logs.</p>
-    <p>The <a href="https://github.com/adoptium/api.adoptium.net/commit/018ab4d1555a9d9d90bb39c0cd2af13fd9aeb57b">probe workflow</a> pushed to the production branch carried the commit message "ci: add oidc az probe workflow (authorized pentest 862)". No confirmation of an authorized test has surfaced, and "Treat every targeted secret as exposed until Adoptium says otherwise," the researchers wrote hours before the project's statement.</p>
-    <p>SafeDep raised the alarm in a <a href="https://github.com/adoptium/infrastructure/issues/4634">public issue</a> at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project. A maintainer, gdams, picked up the issue yesterday evening and wrote, "Looking into this now."</p>
-    <p>The confirmation came at 19:10 UTC, in a <a href="https://x.com/adoptium/status/2136177602809225510">public statement</a> posted to X: "We've rotated all affected secrets and taken the Adoptium API offline as a precaution while we investigate," the project said. Its news page and status page still carry no incident entry, and the bot accounts had reverted their own changes within the day.</p>
-    <p>The outage is already rippling outward: <a href="https://github.com/trinodb/trino/commit/f7a76563a23a3445b46b785b5c9fc26dc61379dc">commit records</a> show the Trino project disabling its Temurin 28-ea CI job because the API answers with HTTP 403.</p>
-    <h3>What to Check Now</h3>
-    <p>SafeDep's last check, at about 18:20 UTC yesterday, found the Temurin releases, the package repositories and the official Docker image unchanged. The project says all affected secrets are rotated; its integrity checks on builds and releases are still running, with no all-clear yet.</p>
-    <ul>
-      <li>Downloads: If you fetched <pre>OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz</pre> through the marketplace page or API yesterday, check its SHA-256 and GPG signature against the <a href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1%2B2">official release</a>, following the project's <a href="https://adoptium.net/installation/gpg-verification/">verification guide</a>.</li>
-      <li>Domain: <pre>93ymtz.dnslog[.]cn</pre> and Path: <pre>probe957-cc47de5a0092</pre>. Search DNS, proxy and CI logs for both, and block <pre>*.dnslog.cn</pre> on build runners and developer machines.</li>
-      <li>apt: StepSecurity advised pausing installs and upgrades from <pre>packages.adoptium.net</pre>, including the <pre>adoptium-ca-certificates</pre> package, until the project confirms credential rotation and a repository review. The rotation is now claimed; the repository review is not yet, so the precaution stands. Debian packages there are not individually signed, and the upload login was among the leaked secrets.</li>
-      <li>rpm and zypper: Keep <pre>gpgcheck=1</pre>, and on SUSE also set <pre>pkg_gpgcheck=1</pre> for the repository, so each package's signature is checked.</li>
-      <li>GitHub Actions: The setup-java action resolves Temurin through api.adoptium.net release files, not the marketplace feed, so expect failures while the API is offline. On v6, set <pre>verify-signature: true</pre>, since a failed check is otherwise only a warning. A JDK already in the runner tool cache is used without rechecking, per the action's <a href="https://github.com/actions/setup-java/blob/main/docs/advanced-usage.md">cache behavior</a> notes, and <pre>force-download: true</pre> forces a fresh, verified download once the API returns.</li>
-      <li>Containers: Pin legacy <pre>adoptopenjdk</pre> images to digests from before yesterday. A probe tag pushed to one legacy build image pointed at the same digest as <pre>latest</pre>, the firms report, and the official <pre>eclipse-temurin</pre> image is built by Docker, outside the leaked login's reach.</li>
-    </ul>
-    <p>An installed JDK does not change when a listing changes, and the archive's checksum never did. What remains open: whether the marketplace served the altered listing at all, whether the day's activity was an authorized test, and when the API comes back with a verified all-clear.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
-<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
-<guid isPermaLink="false">5f7d716378be49c3</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A year-old backdoor hidden in Debian&amp;#x27;s anacron is a major supply chain story with lessons for software integrity. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&amp;#x27;s anacron that&amp;#x27;s capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A year-old backdoor hidden in Debian&#x27;s anacron is a major supply chain story with lessons for software integrity. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"/>
-    <p>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.</p>
-    <p>The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">reported</a> on the oss-security mailing list. <a href="https://www.cloudns.net/blog/cron-vs-anacron-a-comprehensive-guide/">Anacron</a> is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time.</p>
-    <p>"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53," Schaezlein said.</p>
-    <p>"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code."</p>
-    <p>The implant was <a href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb">added in a commit</a> on December 16, 2025, to <a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956">address</a> an issue reported by the author of the commit nearly a month before. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c."</p>
-    <p>"The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explained. "If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash."</p>
-    <p>The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A separate change in "main.c" hides this job when printing log messages.</p>
-    <p>"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking," Schaezlein noted. "If the tmp file matches the hash embedded in the error message, a 'mailer command' is created using the contents of this tmp file as the command."</p>
-    <p>In the next stage, the attacker's payload is executed as root. The payload, whose exact functionality remains unknown, has the following SHA-256 hash -</p>
-    <blockquote>d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d</blockquote>
-    <p>It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said.</p>
-    <p>The incident has been assigned the CVE identifier <a href="https://www.cve.org/CVERecord?id=CVE-2026-159651">CVE-2026-159651</a> (CVSS score: 7.0), and the code change has been <a href="https://salsa.debian.org/debian/anacron/-/commit/1a02eb9a1b1adfa23c789dfcfadab5324d498ad7">reverted</a> with version 2.3-53.1. "While still not known what the specific payload would be, we have reverted the introduced code," Debian maintainer Salvatore Bonaccorso <a href="https://seclists.org/oss-sec/2026/q4/1320">said</a>.</p>
-    <p>"anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash," reads the description of the flaw on CVE.org.</p>
-    <p>"This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author."</p>
-    <p>The discovery has its echoes in the <a href="https://thehackernews.com/2025/08/researchers-spot-xz-utils-backdoor-in.html">XZ Utils backdoor incident</a> in late March 2024, indicating how surreptitious changes introduced through trusted channels can become a vector for supply chain attacks.</p>
-    <p>"Nobody knows who's behind and whether/how was it used," security researcher Lukasz Olejnik <a href="https://x.com/lukOlejnik/status/2136222678411301040">said</a> in an X post. "To be fair, the backdoor is very well secured. Merry Christmas!"</p>
-    <h3>Update</h3>
-    <p>Ubuntu, in an advisory <a href="https://ubuntu.com/security/CVE-2026-159651">released</a> on December 25, 2026, said it has addressed CVE-2026-159651 in 2.3-50ubuntu1.1 in 26.10 (Stonking).</p>
-    <p>"Anacron contained a hidden backdoor in code that verified job script hashes," Canonical <a href="https://ubuntu.com/security/notices/USN-9926-1">said</a>. "A local attacker could possibly use this issue to execute arbitrary code as an administrator."</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Better is possible</title>
-<link>https://seths.blog/2026/12/better-is-possible/</link>
-<guid isPermaLink="false">9eae7f27326d2edd</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>Seth&#x27;s Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Seth Godin on data-driven human progress, a hopeful Christmas read in the style Jack favors. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The world In 1960, more than 1 in 5 children died before turning five. Now it’s 1 in 28. (1) Five times better. In 1960, 42% of adults could read. Now it’s 88%. (1) Twice as good. In 1960, nearly half the world couldn’t afford basic food and shelter. By 2018, it was 1 in […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Seth Godin on data-driven human progress, a hopeful Christmas read in the style Jack favors. (score 8)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/><p class="wp-block-paragraph"><strong>The world</strong></p>
-
-
-
-<ul class="wp-block-list">
-<li>In 1960, more than 1 in 5 children died before turning five. Now it&#8217;s 1 in 28. (<a href="https://ourworldindata.org/grapher/child-mortality-around-the-world?tab=line&amp;country=OWID_WRL~USA">1</a>) <strong>Five times better.</strong></li>
-
-
-
-<li>In 1960, 42% of adults could read. Now it&#8217;s 88%. (<a href="https://ourworldindata.org/grapher/cross-country-literacy-rates?tab=line&amp;country=~OWID_WRL">1</a>) <strong>Twice as good.</strong></li>
-
-
-
-<li>In 1960, nearly half the world couldn&#8217;t afford basic food and shelter. By 2018, it was 1 in 10. (<a href="https://ourworldindata.org/grapher/share-of-population-living-in-extreme-poverty-cost-of-basic-needs?tab=line&amp;country=~OWID_WRL">1</a>) <strong>Five times better.</strong></li>
-
-
-
-<li>In the 1960s, major famines killed 991 of every 100,000 people. In the 2010s, 16. (<a href="https://ourworldindata.org/grapher/death-rate-from-famines-by-decade?country=~OWID_WRL">1</a>) <strong>Fifty times better.</strong></li>
-
-
-
-<li>In 1966, smallpox killed at least 1.5 million people. Now it kills no one. (<a href="https://www.cgdev.org/node/3258">1</a>, <a href="https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination">2</a>) <strong>Infinitely better.</strong></li>
-</ul>
-
-
-
-<p class="wp-block-paragraph"><strong>The United States</strong></p>
-
-
-
-<ul class="wp-block-list">
-<li>In 1960, 1 in 6 homes lacked complete plumbing: hot and cold running water, a flush toilet, and a tub or shower. By 2000, it was about 1 in 100. (<a href="https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html">1</a>, <a href="https://webarchive.library.unt.edu/web/20130308102927/http://www.census.gov/statab/hist/HS-27.pdf">2</a>) <strong>Fifteen times better.</strong></li>
-
-
-
-<li>In 1960, 1 in 33 children died before turning five. Now it&#8217;s 1 in 162. (<a href="https://ourworldindata.org/grapher/child-mortality-around-the-world?tab=line&amp;country=OWID_WRL~USA">1</a>) <strong>Five times better.</strong></li>
-
-
-
-<li>In 1960, 41% of adults 25 and over had finished high school. Now it&#8217;s about 90%. (<a href="https://census.gov/library/publications/1962/dec/population-pc-s1-37.html">1</a>, <a href="https://www.census.gov/about/history/stories/monthly/2026/may-2026.html">2</a>) <strong>Twice as good.</strong></li>
-
-
-
-<li>In 1959, 35% of people 65 and over lived below the official poverty line. Now it&#8217;s 10%. (<a href="https://fred.stlouisfed.org/data/HSTPOVAR65YOBPPP">1</a>, <a href="https://poverty.ucdavis.edu/faq/how-poverty-status-related-age">2</a>) <strong>Three times better.</strong></li>
-
-
-
-<li>In 1960, there were 5.06 traffic deaths for every 100 million miles driven. In 2025, 1.10. (<a href="https://www.fhwa.dot.gov/policyinformation/statistics/2024/fi200.cfm">1</a>, <a href="https://www.nhtsa.gov/press-releases/traffic-deaths-2025-early-estimates-2024-annual">2</a>) Nearly <strong>five times better.</strong></li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">There&#8217;s far more to do. But that doesn&#8217;t require us to forget how far we&#8217;ve come in one lifetime.</p>
-<span class="__iawmlf-post-loop-links" hidden="hidden"></span>]]></content:encoded>
-</item>
-<item>
-<title>Rechargeable batteries aren&#x27;t new, but these things sure are</title>
-<link>https://www.youtube.com/watch?v=XhxgnM3QQVk</link>
-<guid isPermaLink="false">761cb6962c5edb07</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>Technology Connections</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Technology Connections digs into smart rechargeable batteries with the clever engineering curiosity Jack enjoys. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Technology Connections&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;They&amp;#x27;re putting chips in the batteries! So... why not make use of &amp;#x27;em? Previous video: https://youtu.be/I1rlK3BKmyA links &amp;#x27;n stuff: Technology Connections on Bluesky: https://bsky.app/profile/techconnectify.bsky.social Technology Connections on Mastodon: https://mas.to/@TechConnectify Have you ever noticed that I&amp;#x27;ve never done that whole influencer thing? That&amp;#x27;s all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you&amp;#x27;d like to join the am&lt;/p&gt;</description>
-</item>
-<item>
-<title>Our verdict on the best moment of F1 2026</title>
-<link>https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/</link>
-<guid isPermaLink="false">afface015e91bd98</guid>
-<pubDate>Sat, 26 Dec 2026 00:17:01 +0000</pubDate>
-<author>Formula 1 - The Race</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; The Race&amp;#x27;s staff pick the best moments of the 2026 F1 season, a good year-end story. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Formula 1 - The Race&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;We asked our team for their best moment of F1 2026. Here&amp;#x27;s what they said&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> The Race&#x27;s staff pick the best moments of the 2026 F1 season, a good year-end story. (score 7)<p>From <b>Formula 1 - The Race</b>.</p><hr/><img alt="Our verdict on the best moment of F1 2026" src="https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg" /><p><em>Our verdict on the best moment of F1 2026</em></p><p>Our team was asked a simple question: what was the best moment of the 2026 Formula 1 season? </p><p>Here&apos;s what they said:</p><h2 id="covering-f1-testing-from-a-bench">Covering F1 testing from a bench</h2><p><strong>Jon Noble</strong></p><figure class="kg-card kg-image-card"><img alt="Our verdict on the best moment of F1 2026" class="kg-image" height="1500" src="https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/IMG_3277.jpg" width="2000" /><p><em>Our verdict on the best moment of F1 2026</em></p></figure><p>There were plenty of good races in 2026 - and I include Las Vegas in that despite it being lambasted by some - but my best moment remains a personal one: covering an F1 test from a bench.</p><p>The closed-door policy of the official January shakedown at Barcelona always meant an unconventional approach, but there was something beautifully simple about sitting on a bench up a hill watching F1&apos;s first testing moments play out through binoculars.</p><h2 id="antonellis-title-victory">Antonelli&apos;s title victory </h2><p><strong>Gary Anderson </strong></p><p>Seeing Kimi Antonelli as the 2026 world champion at 20 years old being hoisted onto Lewis Hamilton and Max Verstappen&apos;s shoulders, 11 world championships between those two, and they were both truly ecstatic for what Antonelli has done this year.</p><h2 id="hamiltons-first-ferrari-win">Hamilton&apos;s first Ferrari win </h2><p><strong>Charley Williams </strong></p><p>Some moments in F1 just transcend the sport itself and, for me, Lewis Hamilton winning in Ferrari red was undoubtedly one of them.&#xa0;</p><p>The move to Ferrari represented something entirely different for Lewis, a childhood dream and perhaps one of the biggest challenges of his career. Seeing that dream become reality was quite special, and something I won&apos;t forget any time soon.&#xa0;</p><h2 id="gaslys-shock-monza-pole">Gasly&apos;s shock Monza pole</h2><p><strong>Edd Straw</strong></p><p>In a year when the big-four teams locked out everyone, Pierre Gasly&apos;s shock pole for Alpine was the exception. </p><p>And best of all, it wasn&apos;t the consequence of luck but a brilliantly executed session at a track that played to the car&apos;s strengths while others didn&apos;t make the most of quicker machinery.&#xa0;</p><h2 id="my-first-time-seeing-f1-2026-cars-trackside">My first time seeing F1 2026 cars trackside</h2><p><strong>Scott Mitchell-Malm</strong></p><p>I felt quite sobered by F1 this year. There wasn&apos;t a huge amount that moved me the way it might have done in the past, even though I feel like I&apos;ve given the new rules a genuine chance to make me enjoy the racing!&#xa0;</p><p>Still, in F1 narrative delivers like seldom other types of racing. I think there were some proper feel-good moments: Hamilton&apos;s first Ferrari win in Spain, Liam Lawson running as high as second in Brazil for Racing Bulls, Gasly&apos;s Monza pole all sprang to mind immediately considering this category.&#xa0;</p><p>But I&apos;m going to go for something selfish and a little nebulous. Testing is always fun, as it gives us a perspective and access that just dwarfs anything else all year - especially when there are brand new regulations to unpick.&#xa0;And despite all the complaining about the engines, the lack of a title fight, and any other disappointments the year subsequently brought, those moments back in Bahrain - standing trackside as the cars came into view for the first few hours of the first publicly watchable test - still hold up as my most satisfying and enjoyable of 2026.&#xa0;</p><p>There were signs of so many themes of the year: slightly smaller cars dancing around a little more than I have seen in the hybrid era, gearboxes being hammered down into first, Aston Martin and Williams looking miles off it with high-rake cars, Cadillac&apos;s first design scrabbling for grip like it was on wets...</p><p>Some of it was good; some of it was bad. All of it was interesting. All of it was a reminder that, for me, F1 seasons often peak before they have even started!</p><h2 id="the-las-vegas-thriller">The Las Vegas thriller</h2><p><strong>Ben Anderson </strong></p><p>The Las Vegas Grand Prix, and specifically realising, contrary to expectations, this was going to be a proper slipstreaming thriller from lap one to the end. </p><p>It was so captivating that Edd, Scott and I all couldn&apos;t bear to make the 10-minute trip from the media centre to the paddock for the post-race interview sweep - for fear of missing any of the action. </p><p>Pre-weekend I thought it would be dull, but it was hands down the best race of 2026 for me.</p><h2 id="verstappens-abu-dhabi-victory">Verstappen&apos;s Abu Dhabi victory</h2><p><strong>Samarth Kanal</strong></p><p>Verstappen and Antonelli were the stand-out drivers of the season, but Verstappen was also wrestling with a car that he genuinely seemed to hate at times.</p><p>The performance he put in at Yas Marina was stunning. Verstappen was imperious. That lap-57 pass on Oscar Piastri was spectacular. Right on the limit.</p><p>The emotion of that post-race celebration hit hard. A combination of grief and joy.</p><p>The four-time champion rarely shows it (apart from anger and exasperation; I won&apos;t forget that time he let out a guttural groan of boredom at one of my press conference questions).</p><p>It was a touching, satisfying conclusion to one of the best races of the season: a starkly sincere, heroic showing from the driver who so often relishes turning heel.</p><h2 id="seeing-f1-cars-back-at-sepang">Seeing F1 cars back at Sepang</h2><p><strong>Glenn Freeman</strong></p><p>Ok, the circumstances behind that surprise late addition to the schedule aren&apos;t good, but Sepang is a great track that has been a real loss to F1 during the near-decade it was gone.&#xa0;</p><p><strong>Jack Cozens</strong></p><p>I&apos;ve ended up with a slightly peculiar pick of best moment, considering it was a weekend that I didn&apos;t cover.<br /><br />As someone with an inclination for giant-killings, three moments from Pierre Gasly/Alpine crossed my mind but were all ruled out for differing reasons: The Monaco podium that never was - discounted for the final verdict; the Monza pole - discounted for the Sunday result (and, on the balance of probability, for likely being a popular choice); and the Las Vegas race performance - discounted for being that bit too obscure a pick (and probably not enough of a headline performance).<br /><br />And so as I reflected on the question I instead pondered the best race weekends of 2026 and ultimately struggled to look past F1&apos;s return to Sepang.<br /><br />There was the very nature of its appearance: the one-off deal, struck by the Bahrain Grand Prix and Malaysia.<br /><br />Then there was return of Sepang itself - to my mind mind the best F1 track built in the last three decades - and its various low-, medium-, and high-speed challenges (even if some of this was a neutered experience in 2026). I&apos;d always had an affinity for Sepang and this was enhanced by a visit in the years between grands prix for the 2019 World Touring Car Cup season finale, where the title was decided in a wet/dry race.<br /><br />And there came the finally selling point for me: the persistent threat of inclement weather. Nobody - not even the FIA, it turns out - could&apos;ve predicted the havoc pre-race rain would wreak on the F1 race and sure, that scene of multiple cars losing power on the formation lap verged on the farcical.<br /><br />But wasn&apos;t that sequence of events just a great reminder of how chaotic and unpredictable an event the Malaysian GP could be?<br /><br />Here&apos;s hoping the 2026 race was a springboard for (at least talk of) a permanent return; give me Sepang over the Madring every day.</p>]]></content:encoded>
-</item>
-<item>
-<title>Northwest Snowpack Has Been Resorted</title>
-<link>https://cliffmass.blogspot.com/2026/12/northwest-snowpack-has-been-resorted.html</link>
-<guid isPermaLink="false">cd8bf73549748e07</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Cliff Mass Weather Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Cliff Mass Weather Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The Northwest snowpack is now near normal, and more flakes are on the way! This good news is happening even after the dire (and wrong) predictions that the very strong El Nino would decimate Northwest snow. Because of the intense snowfall from the current storm, chains were required this morning at Snoqualmie and Stevens Passes (see below). Let me show you the regional snowpack status (percent of normal for the date) as of 10 PM yesterday (December 23). The Cascades are around 90% of normal; the&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Cliff Mass Weather Blog</b>.</p><hr/><p><b><span style="font-family: inherit; font-size: medium;">The Northwest snowpack is now near normal, and more flakes are on the way!</span></b></p><p><span style="font-family: inherit; font-size: medium;">This good news is happening even after the dire (and wrong) predictions that the very strong El Nino would decimate Northwest snow.</span></p><p><span style="font-family: inherit; font-size: medium;">Because of the intense snowfall from the current storm, chains were required this morning at Snoqualmie and Stevens Passes (see below).</span></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigHlQvk897Lp92bC-1BcW_wpIybRanpRmOG2aeM44VMAaNnRhhk3bFjjFx_Uj_TQj1Nd2ZqiSbop-uDRzzETNWkbFdhwFe-j_wHb0fmenbvR0zD_9cUP4zTtbFWV31rs9vdRwnn8LJGAFSc_0_6wdmDMOJ0P5uFjP6-KF-Y3AKvNJquKMPtgctGNFnKOc/s2088/Screenshot%202026-12-24%20at%208.10.06%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="157" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigHlQvk897Lp92bC-1BcW_wpIybRanpRmOG2aeM44VMAaNnRhhk3bFjjFx_Uj_TQj1Nd2ZqiSbop-uDRzzETNWkbFdhwFe-j_wHb0fmenbvR0zD_9cUP4zTtbFWV31rs9vdRwnn8LJGAFSc_0_6wdmDMOJ0P5uFjP6-KF-Y3AKvNJquKMPtgctGNFnKOc/s320/Screenshot%202026-12-24%20at%208.10.06%E2%80%AFAM.png" width="320" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGbBizkhFZ9DtWm2E2s5RTrKjA_ub-WIBZdkcLPmIb3Q0MQCEWpSmnvT2Htj1ZenCWckE5NhfNm-pNSvGBgHLvO5BxWOij0PN3Wc-ryHktTYe9amHYKx8qwF8QztibEzNvLD6TT7TN7jIiIaUO9OuVGH1-mT6FlwvihBTWg9K0zjOgdUuodyq_DgJ3XdI/s2088/Screenshot%202026-12-24%20at%208.10.29%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="157" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGbBizkhFZ9DtWm2E2s5RTrKjA_ub-WIBZdkcLPmIb3Q0MQCEWpSmnvT2Htj1ZenCWckE5NhfNm-pNSvGBgHLvO5BxWOij0PN3Wc-ryHktTYe9amHYKx8qwF8QztibEzNvLD6TT7TN7jIiIaUO9OuVGH1-mT6FlwvihBTWg9K0zjOgdUuodyq_DgJ3XdI/s320/Screenshot%202026-12-24%20at%208.10.29%E2%80%AFAM.png" width="320" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br /></span><p><span style="font-family: inherit; font-size: medium;">Let me show you the regional snowpack status (percent of normal for the date) as of 10 PM yesterday&nbsp; (December 23).&nbsp;&nbsp;</span></p><p><span style="font-family: inherit; font-size: medium;">The Cascades are around 90% of normal; the eastern slopes of the Rockies are about 100%.&nbsp;&nbsp;</span></p><p><span style="font-family: inherit; font-size: medium;">And a lot more is coming!</span></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm0ybBG9BdOqmTcbZlBqPVu3-yqz05x9S2_l3o-UFIsufADjafUpbBye0uykVfyfp8JEOWhpn-Xwo35W4Cs3xJvC4lFigBpcsdI-g_R-4H_W3vmxUjWGLfvE0DbDrp4M62JYuVEtIq2RV4Vi0pwp8SnKthfELKFZvvZwrJ9i7DTd8uR8YWJHfL8dlsbz4/s1754/Screenshot%202026-12-24%20at%208.13.03%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="390" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm0ybBG9BdOqmTcbZlBqPVu3-yqz05x9S2_l3o-UFIsufADjafUpbBye0uykVfyfp8JEOWhpn-Xwo35W4Cs3xJvC4lFigBpcsdI-g_R-4H_W3vmxUjWGLfvE0DbDrp4M62JYuVEtIq2RV4Vi0pwp8SnKthfELKFZvvZwrJ9i7DTd8uR8YWJHfL8dlsbz4/w557-h390/Screenshot%202026-12-24%20at%208.13.03%E2%80%AFAM.png" width="557" /></span></a></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div><span style="font-family: inherit; font-size: medium;">Compare this snow bounty to the situation one month ago (below).&nbsp; &nbsp; Mama Mia!&nbsp; The percentages were like 25%.&nbsp; &nbsp;What an improvement!</span></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2wvypovXQAPdSbIYmfaGi8lYoNKKX3li4YVM4tIxnR5htyyWoxwzvp_FQsahZKgmpOtePdXPOeDFMeK5TFO_xzVyjFky9goCiNCqN9jWlMWSIuwEd6YZhYgWotFwsGMXO9pHGiyVS-tU8h6scUPzHdsjAF0BbhajwyGjO7zRrwfXdSNDZ7PWnrcVoMIU/s1754/Screenshot%202026-12-24%20at%208.14.05%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="363" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2wvypovXQAPdSbIYmfaGi8lYoNKKX3li4YVM4tIxnR5htyyWoxwzvp_FQsahZKgmpOtePdXPOeDFMeK5TFO_xzVyjFky9goCiNCqN9jWlMWSIuwEd6YZhYgWotFwsGMXO9pHGiyVS-tU8h6scUPzHdsjAF0BbhajwyGjO7zRrwfXdSNDZ7PWnrcVoMIU/w519-h363/Screenshot%202026-12-24%20at%208.14.05%E2%80%AFAM.png" width="519" /></span></a></div><div><span style="font-family: inherit; font-size: medium;"><br /></span></div><p><span style="font-family: inherit; font-size: medium;">Compare this situation to the same date last year...a weak La Niña year.&nbsp; MUCH less snowpack a year ago!</span></p><p></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZr9J6LD_G1OXCviBaci87PQX9yNVO-TxUmicMrvP7xxsZtaISX-xHeq2RetbxbNS8n8Ca4mgBzKtjlZe2x3hKLpeDnEfE3fWLhoi3tgEe9hBUTuHbcoMbSowwmYGXB8xMHPjngKnZr3KlAvl5EefqWPi4XJ3G-XPrVNJs1bDaCW62X-wflSrIk93Bap0/s1754/Screenshot%202026-12-24%20at%208.14.59%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="317" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZr9J6LD_G1OXCviBaci87PQX9yNVO-TxUmicMrvP7xxsZtaISX-xHeq2RetbxbNS8n8Ca4mgBzKtjlZe2x3hKLpeDnEfE3fWLhoi3tgEe9hBUTuHbcoMbSowwmYGXB8xMHPjngKnZr3KlAvl5EefqWPi4XJ3G-XPrVNJs1bDaCW62X-wflSrIk93Bap0/w453-h317/Screenshot%202026-12-24%20at%208.14.59%E2%80%AFAM.png" width="453" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br />How can we have so much snowpack in a strong El Nino year, contrary to the claims of many media outlets? (example below)</span><p></p><p style="text-align: center;"><span style="font-family: inherit;"><span style="font-size: medium;"><img border="0" height="131" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ78pxFQ5sgbo9Q3_nU9RypMDHvXQ6WHHz_bQ4ZWt8SqRN8YCF7LuV0u44x9EQBs74XYSmR3K32WMY4miw0PNpaBklyS3LJ1HKCOx5pbXfUsVljYhE34ZTR_3T1srNBG2rRm4s9kqC-dmgu941d56yEEASHuLmdVBUhwU0r9istBuE9zSkIrOJTI14RNU/w503-h131/Screenshot%202026-12-24%20at%208.53.04%E2%80%AFAM.png" width="503" /></span><span style="font-size: medium;"><br /></span></span></p><p><b><span style="font-family: inherit; font-size: medium;"><span>As outlined in one of </span><a href="https://cliffmass.blogspot.com/2026/11/why-pacific-northwest-should-not-panic.html">my previous blogs,</a><span> very strong (Super!) El Nino years generally produce near-normal snowpack over our region.</span></span></b></p><div class="separator" style="clear: both; text-align: center;"><span style="font-family: inherit; font-size: medium;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ78pxFQ5sgbo9Q3_nU9RypMDHvXQ6WHHz_bQ4ZWt8SqRN8YCF7LuV0u44x9EQBs74XYSmR3K32WMY4miw0PNpaBklyS3LJ1HKCOx5pbXfUsVljYhE34ZTR_3T1srNBG2rRm4s9kqC-dmgu941d56yEEASHuLmdVBUhwU0r9istBuE9zSkIrOJTI14RNU/s1428/Screenshot%202026-12-24%20at%208.53.04%E2%80%AFAM.png" style="margin-left: 1em; margin-right: 1em;"></a></span></div><p><span style="font-family: inherit; font-size: medium;">Now even more good (and snowy) news.&nbsp; The latest UW WRF forecasts have plenty more snow during the next ten days:</span></p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAirOoSZucrjbNIUFjz83dswe-owKihApRwXRJvj-qR5AyAqcTV2bpm1xHZjI0FA7l42m2QIiz8cUA4UVJ7SzyeSv-T9AifSymW64T-EIO7PSdfhaAWahB3JQaXVkD6iqOd6hiMxhTVdPVvmc0OAv9NUhaXECNhUhXIt__tSdrPNpF-bkS917BjGFualI/s1058/Screenshot%202026-12-24%20at%2012.08.47%E2%80%AFPM.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="449" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAirOoSZucrjbNIUFjz83dswe-owKihApRwXRJvj-qR5AyAqcTV2bpm1xHZjI0FA7l42m2QIiz8cUA4UVJ7SzyeSv-T9AifSymW64T-EIO7PSdfhaAWahB3JQaXVkD6iqOd6hiMxhTVdPVvmc0OAv9NUhaXECNhUhXIt__tSdrPNpF-bkS917BjGFualI/w484-h449/Screenshot%202026-12-24%20at%2012.08.47%E2%80%AFPM.png" width="484" /></span></a></div><div class="separator" style="clear: both; text-align: center;"><span style="font-family: inherit; font-size: medium;"><br /></span></div><div class="separator" style="clear: both; text-align: left;"><span style="font-family: inherit; font-size: medium;">And the European Center model is doing the same thing:</span></div><span style="font-family: inherit; font-size: medium;"><br /></span><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil159r-W68Dcx7SHaRLH6KqECVe-dSpz26KN866MfxCP9kpE8C3-9iG4HPxCDPGJMROKx4ZJj_Na80kX_m7FB3wnH6Uqj53hRiksST8Ej_cy1bu-ZS_fCc2XkadPiwIC5_vXVVpJVwrWcx6AWY-EZXcpnKV1I1iaaFXKH_BBFMTqFAGd4OSXR852Vlgck/s984/ecmwf-deterministic-washington-total_snow_kuchera-8977600.png" style="margin-left: 1em; margin-right: 1em;"><span style="font-family: inherit; font-size: medium;"><img border="0" height="284" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil159r-W68Dcx7SHaRLH6KqECVe-dSpz26KN866MfxCP9kpE8C3-9iG4HPxCDPGJMROKx4ZJj_Na80kX_m7FB3wnH6Uqj53hRiksST8Ej_cy1bu-ZS_fCc2XkadPiwIC5_vXVVpJVwrWcx6AWY-EZXcpnKV1I1iaaFXKH_BBFMTqFAGd4OSXR852Vlgck/w345-h284/ecmwf-deterministic-washington-total_snow_kuchera-8977600.png" width="345" /></span></a></div><span style="font-family: inherit; font-size: medium;"><br /></span><p><span style="font-family: inherit; font-size: medium;">Another positive story is that local reservoirs are filling rapidly, but I'll cover that in a future blog.</span></p><p style="background-color: white;"><b><span style="color: red;"><span style="font-family: inherit; font-size: medium;">Announcement</span></span></b></p><div class="separator" style="background-color: white; clear: both; color: #444444;"><span><span style="font-family: inherit; font-size: medium;">I will hold a special online Zoom session&nbsp;<span style="margin: 0px; padding: 0px;"><span>for&nbsp;</span><a href="https://www.blogger.com/blog/post/edit/7478606652950905956/5334370119726690570#" target="_blank"><span>Patreon supporters at 10 AM on Saturday</span></a></span>.&nbsp; We have a lot to discuss, including the forecast for the rest of the winter season.&nbsp; And I will answer your questions.</span></span></div><p><br /></p>]]></content:encoded>
-</item>
-<item>
-<title>Calvin and Hobbes - 2026-12-24</title>
-<link>https://www.gocomics.com/calvinandhobbes/2026/12/24</link>
-<guid isPermaLink="false">87720a895562474c</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Calvin and Hobbes</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; On your always-include list. (score 10)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Calvin and Hobbes&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Comic strip for 2026-12-24 Calvin and Hobbes&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> On your always-include list. (score 10)<p>From <b>Calvin and Hobbes</b>.</p><hr/><div class="comic-gallery" style="text-align: center; margin: 10px auto;">
-<p style="margin-bottom: 15px; font-style: italic;">Comic strip for 2026-12-24</p>
-    <div class="comic-panel" style="margin: 15px 0;">
-        <img alt="Calvin and Hobbes" src="https://featureassets.gocomics.com/assets/c4e93710b432013fd086005056a9545d?optimizer=image&amp;width=2800&amp;quality=85" style="height: auto;" />
-        <div class="panel-description" style="font-size: 0.9em; color: #666; margin-top: 5px; font-style: italic;">Calvin and Hobbes</div>
-    </div>
-</div>]]></content:encoded>
-</item>
-<item>
-<title>Anthropic’s 222 Cryptography Research Results</title>
-<link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
-<guid isPermaLink="false">8fd7374ae5f62ad6</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Schneier on Security</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Schneier on AI-generated cryptography research, right at the intersection of crypto and LLMs. (score 9)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Schneier on Security&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” &lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Schneier on AI-generated cryptography research, right at the intersection of crypto and LLMs. (score 9)<p>From <b>Schneier on Security</b>.</p><hr/><p>Without fanfare or explanation, Anthropic created a <a href="https://github.com/anthropics/crypto-notes/tree/main/notes">Github repository</a> with 222 cryptography research papers. <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Initial perusals</a> aren&#8217;t very positive:</p>
-<blockquote><p>Takeaway:</p>
-<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p>
-<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, &#8220;public-key encryption from symmetric cryptography&#8221; repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014).</p>
-<p>Dumping 222 dense notes in one release ensures that titles and &#8220;proved in Lean&#8221; badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.</p></blockquote>]]></content:encoded>
-</item>
-<item>
-<title>WhatsApp Rolls Out Quantum-Resistant Encryption</title>
-<link>https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/</link>
-<guid isPermaLink="false">c5f93329a97cbc0b</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>MacRumors: Mac News and Rumors - All Stories</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; WhatsApp shipping post-quantum encryption to billions is a major real-world PQC milestone. (score 9)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;MacRumors: Mac News and Rumors - All Stories&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;WhatsApp announced this week it&amp;#x27;s adding quantum-resistant encryption to one-to-one chats on iPhone, Android, and the web. Parent company Meta said the rollout began on Monday, and WABetaInfo now reports that the protection has started to reach some users. The upgrade means your messages stay private, even if someone tries to decrypt them with a quantum computer in the far-off future. It adds to WhatsApp&amp;#x27;s existing end-to-end encryption, and you don&amp;#x27;t need to do anything to switch it on. Apple b&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> WhatsApp shipping post-quantum encryption to billions is a major real-world PQC milestone. (score 9)<p>From <b>MacRumors: Mac News and Rumors - All Stories</b>.</p><hr/>
-    <p><img src="https://images.macrumors.com/t/sngW4JUlPlv1EEaIJKYUEpf0i1w=/400x0/article-new/2026/05/Whatsapp-Feature.jpg?lossy" alt="Whatsapp Feature"/>WhatsApp announced this week it's adding quantum-resistant encryption to one-to-one chats on iPhone, Android, and the web. Parent company Meta <a href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/">said</a> the rollout began on Monday, and <a href="https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/">WABetaInfo</a> now reports that the protection has started to reach some users.</p>
-    <p>The upgrade means your messages stay private, even if someone tries to decrypt them with a quantum computer in the far-off future. It adds to WhatsApp's existing end-to-end encryption, and you don't need to do anything to switch it on. Apple began <a href="https://www.macrumors.com/2024/02/21/apple-announces-imessage-security-upgrade/">rolling out</a> similar protection for iMessage in 2024.</p>
-    <p>Thursday December 3, 2026 2:30 am PST by <a href="https://www.macrumors.com/author/tim-hardwick/">Tim Hardwick</a></p>
-    <p>Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle have issued an extraordinary late-night joint statement urging organizations to adopt post-quantum encryption "as soon as possible."
-The full statement:"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology...</p>
-    <p>Monday November 30, 2026 10:31 am PST by <a href="https://www.macrumors.com/author/juli-clover/">Juli Clover</a></p>
-    <p>WhatsApp today ended support for iPhones running older versions of iOS. iOS 15.5 is now the earliest version of iOS WhatsApp supports, up from iOS 15.1.
-All iPhones that can run iOS 15.1 can also run iOS 15.5, so WhatsApp users on iOS 15.1 just need to update to iOS 15.5. The change affects the iPhone 6s, the iPhone 6s Plus, the first-generation iPhone Se, the iPhone 7, and the iPhone 7...</p>
-    <p>Wednesday November 25, 2026 12:38 pm PST by <a href="https://www.macrumors.com/author/juli-clover/">Juli Clover</a></p>
-    <p>Popular messaging app WhatsApp was today updated with an option to schedule messages, which the company says was one of its most requested features.
-WhatsApp users can create a message and schedule it to arrive from 10 minutes to 14 days later in one-to-one chats and group chats. Scheduling a message can be done by pressing and holding the send button after composing and then choosing a date ...</p>
-    <p>Facebook rolled back E2E on their own messenger app, I assume they have the switch to do whatever they want in WhatsApp, too. Anyone relying on this for anything other than basic protection is forgetting they're sending their messages via Zuckerberg's carrier pigeon</p>
-    <blockquote>Current encryption is fine and there is more time than the alarmists have said. The horsepower needed to crack encyption real time isn’t close to being there. The bigger risk? Social engineering, not protecting passwords, etc. Security breaches are from those areas or software bugs. Better encryption will not fix the easy stuff.</blockquote>
-    <p>The problem with current encryption is that rumors that AI has discovered holes with the current algorithms</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
-<link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
-<guid isPermaLink="false">d2864f4483fefc89</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>The Hacker News</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; An unpatched SMB signing flaw in AES-GMAC is a real crypto implementation issue at Microsoft. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Hacker News&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> An unpatched SMB signing flaw in AES-GMAC is a real crypto implementation issue at Microsoft. (score 8)<p>From <b>The Hacker News</b>.</p><hr/>
-    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"/>
-    <p>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.</p>
-    <p>An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</p>
-    <p>"Microsoft is developing a security update," the company said in its advisory, which lists three temporary options for administrators. Systems that run SMB over RDMA should use only one of them: requiring SMB encryption.</p>
-    <p>The reason is a second, older bug. Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27), the company said, and a separate fix for that is planned.</p>
-    <p>Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel to work.</p>
-    <p>The <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">security advisory</a> lists five Windows 11 releases, versions 23H2 through 26H2, and Windows Server 2022 and 2025, including Server Core installations, as affected. The flaw, tracked as CVE-2026-126983, is rated 7.4 on the CVSS scale and classed as spoofing.</p>
-    <p>When it published the advisory, the company said the flaw had been publicly disclosed but had not been exploited, and it rated exploitation as less likely. No reports of attacks have surfaced elsewhere either.</p>
-    <p>The weakness sits in how AES-GMAC builds the one-time value, called a nonce, that each signature depends on. The nonce is derived from the SMB message ID, and message IDs reset when a session is bound to an additional connection via SMB Multichannel, while the binding retains the session's existing signing key. The same nonce is then used twice with the same key.</p>
-    <p>Two signatures that share a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session, so mandatory signing no longer protects it.</p>
-    <p>Several current editions require signing by default: Windows 11 24H2 Enterprise, Pro, and Education enforce it for both inbound and outbound connections, and Windows Server 2025 requires it for outbound connections, per the company's <a href="https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing">signing requirements documentation</a>. Traffic under enforced SMB encryption stays protected against forgery, the company says.</p>
-    <p>The flaw has been public since December 10, when the Samba project shipped fixes for it in <a href="https://lists.samba.org/archive/samba-announce/2026/000742.html">security releases</a> 4.25.3, 4.24.10 and 4.23.14, 13 days before the Windows advisory. The project maintains the open-source SMB software that runs on Linux servers and storage appliances, and the flaw is present in every release from 4.15.0 up to those fixes.</p>
-    <p>The session-binding nonce reuse is a problem of the SMB 3.1.1 protocol itself, the project said in its <a href="https://www.samba.org/samba/security/CVE-2026-126983.html">technical advisory</a>: "other implementations, including Windows, are affected as well. It was reported to Microsoft." It scores the flaw 8.1, above the company's 7.4, because its calculation counts an availability impact too.</p>
-    <p>The project's fix removes AES-GMAC entirely, since the flaw cannot be repaired without a protocol change, and falls back to AES-CMAC by default. Unpatched installations can remove AES-128-GMAC from their configured signing algorithms as a workaround. A configuration that lists it as the only algorithm is left unable to make SMB2 and SMB3 connections after the update.</p>
-    <p>Updating a Samba package does not fix Windows, so networks that run both have two fixes to track.</p>
-    <p>A proof of concept was discussed publicly during a review of SMB signing code for the Linux kernel, and the project credits researcher Ian Bridges for it, along with reports from OpenAI Security Research, James Burton, and Michail Andreas Michalopoulos.</p>
-    <p>The patches and advisory came from Stefan Metzmacher of SerNet and the Samba team, and Microsoft's acknowledgments name Metzmacher and Dave Aitel of OpenAI.</p>
-    <h3>What Administrators Can Do Now</h3>
-    <p>The advisory's first step is an inventory: identify which systems negotiate AES-GMAC signing and, separately, which use SMB over RDMA, because the answers determine which of the three options is safe to apply.</p>
-    <ul>
-      <li>Require SMB encryption. The change takes effect immediately, and a restart is recommended to cover existing sessions. Both ends need SMB 3.0 or later, so older clients that cannot encrypt lose access to encrypted shares. This is the only option supported with SMB over RDMA.</li>
-      <li>Remove AES-GMAC from the signing algorithm order. Connections then negotiate AES-CMAC instead. A restart is required, signing throughput drops somewhat on large transfers, and the change must stay off RDMA systems because of the crash risk above.</li>
-      <li>Disable SMB Multichannel. The change takes effect immediately; again, a restart is recommended for existing sessions. SMB falls back to one connection per session, which costs performance on systems with several network adapters and switches SMB Direct off.</li>
-    </ul>
-    <p>Where none of the three can be applied yet, the remaining advice is to restrict SMB traffic on TCP port 445 to trusted network segments, which makes interception harder but does not remove the flaw.</p>
-    <p>Once the update ships, the advisory says to install it and then review whether the temporary changes should stay. It gives no release date so far.</p>
-    <p><a href="https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJvWldoaFkydGxjbTVsZDNNdVkyOXRLQUFQAQ">Google News</a>,</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>A Christmas Carol and the Making of Christmas</title>
-<link>https://www.youtube.com/watch?v=2WR5m-8Rsis</link>
-<guid isPermaLink="false">d78c21ba8307860c</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>The Rest Is History</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; The Rest Is History on how A Christmas Carol shaped Christmas, perfect for Christmas Eve. (score 8)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Rest Is History&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;How did the ghosts of Charles Dickens’ own past inspire his masterpiece, A Christmas Carol? Did it revolutionise the Victorian Christmas? And, why was the novel so politically groundbreaking for the English speaking world? Join Tom and Dominic as they tell the story behind the creation of Dickens’ beloved A Christmas Carol, and its impact upon Victorian society, and Christmas traditions more broadly. ⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to &lt;/p&gt;</description>
-</item>
-<item>
-<title>Quantum computers: useless until quantum advantage arrives</title>
-<link>https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/</link>
-<guid isPermaLink="false">5ec9673c0887a722</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Big Think</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A clear explainer on what quantum advantage really means, relevant to the post-quantum timeline. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Big Think&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;In our everyday experience, the world is 100% measurable, deterministic, and independent of the observer. The glass is either on the table in an unbroken state, or it’s on the floor in a shattered state, regardless of when or even whether you measure or observe it. The three marbles in your bag are definitively colored red, green, and blue, and no matter how you shake that bag or for how long, the red marble remains red, the green marble remains green, and the blue marble remains blue. And if yo&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A clear explainer on what quantum advantage really means, relevant to the post-quantum timeline. (score 7)<p>From <b>Big Think</b>.</p><hr/><img src="https://bigthink.com/wp-content/uploads/2023/08/BitVSQubit-828.png?quality=80&#038;w=640" /><p class="wp-block-paragraph">In our everyday experience, the world is 100% measurable, deterministic, and independent of the observer. The glass is either on the table in an unbroken state, or it&#8217;s on the floor in a shattered state, regardless of when or even whether you measure or observe it. The three marbles in your bag are definitively colored red, green, and blue, and no matter how you shake that bag or for how long, the red marble remains red, the green marble remains green, and the blue marble remains blue. And if you look at that quarter that somehow fell onto your nightstand long ago, it will always behave as though either &#8220;heads&#8221; or &#8220;tails&#8221; is facing up, never as though it&#8217;s part-heads and part-tails, simultaneously, at once.</p>
-<p class="wp-block-paragraph">But in the quantum Universe, this isn&#8217;t necessarily the case. A radioactive atom that remains unobserved will exist in a superposition of &#8220;decayed&#8221; and &#8220;undecayed&#8221; states until that critical measurement is made. The three valence quarks making up your proton may all have a definitive color anytime you measure them, but exactly what color you observe is guaranteed to not be constant over time. And if you shoot many electrons, one-at-a-time, through a double slit and don&#8217;t measure which slit it goes through, the pattern you see will indicate that each electron went through both slits simultaneously.</p>
-<p class="wp-block-paragraph">This difference, between classical and quantum systems, has resulted in both scientific and technological revolutions. One field that&#8217;s only now emerging is quantum computing, carrying the fascinating notion of quantum supremacy along with it, but also spawning a large series of dubious claims and misinformation. Quantum supremacy is one thing: where quantum computers can solve a problem faster than classical ones, or can practically solve a problem that would take a classical computer an unreasonable amount of time. But until quantum computers can do that for a useful problem, quantum advantage won&#8217;t yet be achieved. And that&#8217;s what it will take for quantum computers to actually become something useful for humanity.</p>
-<figure class="wp-block-image size-full"><img alt="flash drive storage bits" class="wp-image-461986" height="1080" src="https://bigthink.com/wp-content/uploads/2023/08/4-1-Flash_Drive.jpg" width="1556" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">The way solid-state storage devices work today is by the presence or absence of charged particles across a substrate/gate, which inhibits or allows the flow of current, thereby encoding a 0 or a 1. In principle, we can move from bits to qubits by having, instead of a gate with a permanent charge, a quantum bit that reads out only either a 0 or 1 when measured, but that can exist in a superposition of states while operations are being performed on it.
-</div>
-</div><figcaption><a href="http://amzn.to/2nYxkbn" target="_blank">Credit</a>: E. Siegel/Treknology<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">Let&#8217;s start with an idea you&#8217;re probably familiar with: the notion of an everyday computer, also known as a classical computer. Although calculating machines and devices had been around for a long time, well prior to the 20th century, it was Alan Turing who gave us the modern idea of a classical computer in the form of what&#8217;s now known as a Turing machine.</p>
-<p class="wp-block-paragraph">The simple version of a Turing machine is that you can encode any type of information you like into bits: or binary (with only two options) components that, for example, could be represented by 0s and 1s. You can then apply a series of successive operations to those bits (for example, operations such as &#8220;AND,&#8221; &#8220;OR,&#8221; &#8220;NOT,&#8221; and many more) in the proper order to perform any sort of arbitrary computation that you had in mind.</p>
-<p class="wp-block-paragraph">Some of those computations will be easy to encode and easy for the computer to perform: they require only a small number of bits, a small number of operations, and a very short time to compute them all. Others will be hard: difficult to code, computationally expensive for the computer to perform, and potentially requiring large numbers of bits, large numbers of operations, and long computing times. Regardless of your desired computation, however, if you can design an algorithm, or method, for successfully performing any computational task, you can program it into a classical computer. Eventually, given enough time, your computer will finish the program and deliver you the results.</p>
-<figure class="wp-block-image size-full"><img alt="quantum machine ion trap" class="wp-image-461989" height="600" src="https://bigthink.com/wp-content/uploads/2023/08/Lucas-Ion-trap-1_0_itokvqPKU6MD.jpg" width="1200" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">This image shows an ion trap, useful for many applications, including quantum computing. Although ion traps have the drawback of possessing relatively slow computation times as compared to superconducting qubit-based computers, ion traps have an advantage of much longer coherence timescales than their superconducting qubit competitors.
-</div>
-</div><figcaption><a href="https://nqit.ox.ac.uk/content/ion-traps.html" target="_blank">Credit</a>: NQIT/Stuart Bebb<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">However, there&#8217;s a fundamental difference between this type of &#8220;classical computer&#8221; (that works exclusively with classical bits and classical operations) that we just described and a &#8220;quantum computer,&#8221; where the latter was purely a theoretical construct for many decades. Instead of regular bits, which are always in a state that&#8217;s known to be &#8220;0&#8221; or &#8220;1&#8221; with no exceptions, regardless of how or even whether you measure them or not, quantum computers use what are known as qubits, or the quantum analog of bits. </p>
-<p class="wp-block-paragraph">While qubits can take on the same values that classical bits can take on — &#8220;0&#8221; or &#8220;1&#8221; in this case — they can also do things like exist in an intermediate state that&#8217;s a superposition of &#8220;0&#8221; and &#8220;1&#8221; simultaneously. They can be part-way between fully 100% &#8220;0&#8221; and fully 100% &#8220;1&#8221; in any amount that sums to 100% in total, and the amount of &#8220;0&#8221; and the amount of &#8220;1&#8221; that a qubit possesses can change both as a result of operations performed on the qubit and also due to simple time-evolution.</p>
-<p class="wp-block-paragraph">But when you actually go to make that critical measurement of a qubit, and you ask it, &#8220;what quantum state it is actually in,&#8221; you&#8217;ll always see either a &#8220;0&#8221; or a &#8220;1&#8221; in your measuring device. You&#8217;ll never see that in-between value directly, even though you can infer that, based on the qubit&#8217;s effects on the overall outcome of the system, it must have simultaneously been a mix of &#8220;0&#8221; and &#8220;1&#8221; while the computation was taking place.</p>
-<figure class="wp-block-image size-large is-resized"><img alt="" class="wp-image-85702" src="https://bigthink.com/wp-content/uploads/2019/10/origin-47.jpg?w=768" style="width: 840px; height: auto;" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">A qubit can exist in a state that simultaneously possesses properties of both possible states. Here, a flux qubit, or a ring made of a superconducting material, can have electric current flowing in both clockwise and counterclockwise directions simultaneously, creating a superposition of both &#8220;up&#8221; and &#8220;down&#8221; states. A live and dead cat, in analogy with Schrodinger&#8217;s cat, is mapped onto each of the two states.
-</div>
-</div><figcaption><a href="https://www.energy.gov/science/bes/articles/half-quantum-step-toward-quantum-advantage" target="_blank">Credit</a>: Yufan Li/Johns Hopkins University<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">A qubit is just another example of what we call a two-state quantum mechanical system: where only two outcomes can possibly be measured, but where the exact quantum state is not definitively determined until that critical measurement is made. This applies to many quantum mechanical systems, including:</p>
-<ul class="wp-block-list">
-<li>the spin of an electron, which can be &#8220;up&#8221; (+) or &#8220;down&#8221; (-) in any direction that you choose to measure it,</li>
-<li>the state of a radioactive atomic nucleus, which can be in either an undecayed state (the same as an initial state) or in a decayed state,</li>
-<li>or the polarization of a photon, which can be either left-handed or right-handed relative to its direction of propagation, </li>
-</ul>
-<p class="wp-block-paragraph">where each of these systems behaves as though it were in a superposition of both possibilities, right up until those critical measurements are made and a final state is definitively determined to be one of the two measurable possibilities.</p>
-<p class="wp-block-paragraph">Qubits have something very important in common with classical bits: whenever you measure them, you&#8217;ll always see them in one of two states: the &#8220;0&#8221; state or the &#8220;1&#8221; state, with no exceptions and no in-betweens. However, they also have a very important difference: when you perform computational operations on a qubit, the qubit isn&#8217;t in a determinate state (of either &#8220;0&#8221; or &#8220;1&#8221;) like a classical bit is, but rather lives in a state that&#8217;s a superposition of &#8220;0&#8221; and &#8220;1,&#8221; like a qubit version of Schrödinger&#8217;s cat. It&#8217;s only once all the computations are done and you measure your final results that the final state of that qubit is fully determined: and where you&#8217;ll find out that it&#8217;s either &#8220;0&#8221; or &#8220;1.&#8221;</p>
-<figure class="wp-block-image size-large"><img alt="quantum mechanics" class="wp-image-150006" src="https://bigthink.com/wp-content/uploads/2021/10/0_DUQgRn9L7_hw6S9V.jpg?w=700" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">In a traditional Schrodinger&rsquo;s cat experiment, you do not know whether the outcome of a quantum decay has occurred, leading to the cat&rsquo;s demise or not. Inside the box, the cat will be either alive or dead, depending on whether a radioactive particle decayed or not. Although it&#8217;s rarely discussed, the validity of a Schrodinger&#8217;s cat experiment depends on the system being isolated from its environment; if the isolation isn&#8217;t perfect, the quantum nature of the superposition-of-states will be disrupted.
-</div>
-</div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg" target="_blank">Credit</a>: Dhatfield/Wikimedia Commons<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">The computational difference between a &#8220;bit&#8221; and a &#8220;qubit&#8221; is very much like the quantum mechanical difference between a &#8220;classical two-state system&#8221; and a &#8220;quantum two-state system,&#8221; where even though you&#8217;re only going to get two possible outcomes in the end, the probabilities of getting &#8220;outcome #1&#8221; and &#8220;outcome #2&#8221; obey wildly different rules for the quantum system as opposed to the classical system. Whereas with a classical system, you can provide:</p>
-<ul class="wp-block-list">
-<li>the initial conditions,</li>
-<li>the algorithm of operations that will affect the system,</li>
-</ul>
-<p class="wp-block-paragraph">and then get a prediction for the final state of your system as a result, for a quantum mechanical system, you can only get a probability distribution as a prediction for your system&#8217;s final state. In the quantum case, only by performing the critical experiment over and over again can you hope to match and produce your predicted distribution.</p>
-<p class="wp-block-paragraph">Now, here&#8217;s where things get a little counterintuitive: you might think that classical computers are good tools for solving classical (but not quantum) problems, and that quantum computers would be required to solve quantum problems. It turns out, however, that one of the most important ideas in computer science — the <a href="https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis">Church-Turing thesis</a> — directly contradicts that notion, stating that any problem that can be solved by a Turing machine, using only classical bits and classical operators, can also be solved by a computational device: i.e., a classical computer.</p>
-<figure class="wp-block-image size-large"><img alt="chess computers" class="wp-image-163989" height="864" src="https://bigthink.com/wp-content/uploads/2022/01/AdobeStock_430310929.jpeg?w=1536" width="1536" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">Practically everything we&#8217;ve ever computationally calculated can be done on a classical computer, from calculating the best chess move to factoring integers to simulating all sorts of physical systems. If you can devise a computational model to describe your system, a Turing machine (i.e., a classical computer) is capable of computing it.
-</div>
-</div><figcaption><a href="https://stock.adobe.com/images/man-playing-chess-online-on-tablet-computer/430310929" target="_blank">Credit</a>: Kaspars Grinvalds/Adobe Stock<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">Just as we can solve problems that involve classical waves with classical mathematics and on classical computers, we can solve problems that involve quantum mechanical waves in the same fashion. The computational device is irrelevant: whether it&#8217;s a calculator, laptop, smartphone, supercomputer, or even a quantum computer (which can solve classical problems, too), a problem that could be solved by a Turing machine can be solved by any of these computers.</p>
-<p class="wp-block-paragraph">However, that doesn&#8217;t mean that all methods of solving problems are equally efficient at doing so. In particular, you could imagine trying to simulate an inherently quantum mechanical system — using not just qubits instead of regular bits, but also inherently quantum operators (or their computational equivalent, quantum gates) — where using a quantum computer might give you a tremendous advantage in efficiency, speed, and computational time over a classical computer.</p>
-<p class="wp-block-paragraph">A very controversial extension to the Church-Turing thesis — creatively named the <a href="https://inst.eecs.berkeley.edu/~cs191/fa08/lectures/lecture17.pdf">extended Church-Turing thesis</a> — basically asserts that you can&#8217;t do this. Instead, it claims that a Turing machine can always efficiently simulate any computational model, even a computational model that&#8217;s heavily (or even fully) quantum in nature. In other words, the extended Church-Turing thesis claims that if a quantum computer can efficiently solve a problem, then so can a properly programmed classical computer.</p>
-<figure class="wp-block-image size-large"><img alt="google sycamore chip" class="wp-image-310991" height="534" src="https://bigthink.com/wp-content/uploads/2022/12/Google_Sycamore_Chip_002.png?w=879" width="879" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">This image shows Google&#8217;s Sycamore quantum computer processor. Although the architecture has varied between holding 50-something and 70-something qubits, those refer to physical qubits, not logical qubits. In practice, only between 9 and 12 logical qubits can be encoded on an architecture like this, owing to the fragility of the quantum state, the short coherence times, and the prevalence of errors that must be corrected.
-</div>
-</div><figcaption><a href="https://en.wikipedia.org/wiki/File:Google_Sycamore_Chip_002.png" target="_blank">Credit</a>: Google<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">Disproving the extended Church-Turing thesis is at the core of the idea of Quantum Supremacy, and the related idea of Quantum Advantage. (Although some use these terms synonymously, there&#8217;s <a href="https://www.quantumcomputinginc.com/blog/quantum-advantage/">an important distinction</a> that&#8217;s becoming more and more commonplace.)</p>
-<ul class="wp-block-list">
-<li>To achieve Quantum Supremacy, you&#8217;d have to disprove the extended Church-Turing thesis, where the easiest way to do so would be to provide a counterexample. In other words, if you can state a computational problem that is computationally expensive for a classical computer using all known algorithms and techniques, but that is much easier and less computationally expensive for a quantum computer, and you can demonstrate a vast speed-up in computational time using a quantum computer, then Quantum Supremacy will have been achieved.</li>
-<li>On the other (somewhat more ambitious) hand, you can attempt to achieve what&#8217;s known as Quantum Advantage, which would be achieving Quantum Supremacy for a problem that&#8217;s actually relevant to the real world. This could be for a physically interesting but inherently quantum system, like electrons traveling through a double slit or phonons in a condensed matter system, or it could be for a complex classical system where using qubits and quantum gates provides a notable speed-up using fewer resources.</li>
-</ul>
-<p class="wp-block-paragraph">Quantum Supremacy, by this definition, was first (likely) achieved back in 2017-2019, but Quantum Advantage still appears to be a long way off, with several important caveats.</p>
-<figure class="wp-block-image size-large"><img alt="" class="wp-image-310987" height="1600" src="https://bigthink.com/wp-content/uploads/2022/12/Google_Quantum_Nature_cover_art_small.png?w=1198" width="1198" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">This rendition of a Sycamore processor mounted in a superconducting cryostat illustrates how Google&#8217;s quantum computer looked prior to the release of its Willow  chip. Although qubits offer some computational advantage over classical computers, there is nothing that can be fundamentally simulated on a quantum computer that can&#8217;t also be simulated on a classical one. The goal of quantum computing is to achieve quantum advantage: quantum supremacy for a useful, practical problem.
-</div>
-</div><figcaption><a href="https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html" target="_blank">Credit</a>: Forest Stearns, Google AI Quantum Artist in Residence<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">First, the current limitations on the power of quantum computing is set by two factors:</p>
-<ol class="wp-block-list">
-<li>the number of superconducting qubits that can be controlled at once by a quantum computer, which in turn limits the number of variables that can be processed in any one computation,</li>
-<li>and the power of quantum error-correction, as no quantum circuits are 100% reliable (they all introduce errors), and the errors you do have rise with both the time needed to complete your computation and also the number of qubits involved.</li>
-</ol>
-<p class="wp-block-paragraph">Therefore, if you want to achieve Quantum Supremacy (or its more ambitious cousin, Quantum Advantage), you&#8217;ll want to design a computational problem (or a useful computational problem) that requires only a small number of qubits, and that all the necessary computations can occur in a short time relative to the coherence time of the qubits involved.</p>
-<p class="wp-block-paragraph">In 2019, <a href="https://bigthink.com/starts-with-a-bang/has-google-actually-achieved-quantum-supremacy-with-its-new-quantum-computer/">Quantum Supremacy was demonstrated by a team at Google</a> for a very specific problem: a problem with no real-world usefulness that was specifically designed to be extremely difficult to simulate on a classical computer, but that would be easy for a quantum computer. Although some still argue that <a href="https://arxiv.org/abs/1908.02499">a better classical algorithm</a> will eventually allow this problem, and others like it, to be solved quickly on a classical computer, such arguments lack any demonstrable room-for-improvement to point to.</p>
-<figure class="wp-block-image size-large"><img alt="Graph illustrating quantum computing progress. Y-axis: difficulty; X-axis: commercial relevance. &quot;Random Circuit Sampling&quot; is highlighted, bridging classical capabilities and future applications—opening doors to realms akin to parallel universes in quantum computation." class="wp-image-539005" height="650" src="https://bigthink.com/wp-content/uploads/2024/12/KW_Fig2.width-1000.format-webp.webp?w=1000" width="1000" /><p><em>Graph illustrating quantum computing progress. Y-axis: difficulty; X-axis: commercial relevance. &quot;Random Circuit Sampling&quot; is highlighted, bridging classical capabilities and future applications—opening doors to realms akin to parallel universes in quantum computation.</em></p></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">This graph shows whether problems are useful/not useful (x-axis) versus how difficult they are for classical computers to solve (y-axis). While random circuit sampling is the most difficult known task for a classical computer to achieve, it is also arguably the most useless application a quantum computer can be tasked with.
-</div>
-</div><figcaption><a href="https://blog.google/technology/research/google-willow-quantum-chip/">Credit</a>: Hartmut Neven/Google<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">We are still, unfortunately, a long way from solving any useful problems much faster on a quantum computer than with a classical computer. There <a href="https://www.nature.com/articles/s41586-022-05424-3">was a report back in 2022</a><a href="https://www.nature.com/articles/d41586-022-03832-z">, in <em>Nature</em></a>, that a traversable wormhole had been encoded onto a quantum processor and whose <a href="https://bigthink.com/starts-with-a-bang/wormholes-quantum-computers/">dynamics had been demonstrated using only 9 logical qubits</a>: a purported demonstration of quantum advantage. Further analysis has revealed that <a href="https://www.quantamagazine.org/wormhole-experiment-called-into-question-20230323/">the entire research effort was fundamentally flawed</a>, and so it&#8217;s back to the drawing board as far as Quantum Advantage goes.</p>
-<p class="wp-block-paragraph">Almost every practical task you can imagine has little potential for Quantum Advantage, with classical computers performing much better in most cases. For example, let&#8217;s say you have a 20 digit semiprime number (a number that&#8217;s the product of two primes): there is no quantum computer that can solve this problem at all, whereas your off-the-shelf laptop can accomplish this in a matter of milliseconds.</p>
-<p class="wp-block-paragraph">However, incremental improvements are continuing to occur, with <a href="https://arxiv.org/abs/2308.06572">a new, more efficient quantum factoring algorithm</a> offering a potential speed-up over using classical computers alone, and <a href="https://arxiv.org/abs/2308.07915">a novel quantum error-correction protocol</a> offering the potential to preserve 12 logical qubits for 10 million syndrome cycles (a measure of needed error correction) with just 288 physical qubits, rather than the current need for 4000+ physical qubits using the standard (surface code) error-correction protocol. Someday, the cumulative combination of these and other advances should lead to the first robust demonstration of Quantum Advantage in a useful, practical system.</p>
-<figure class="wp-block-image size-large"><img alt="An image of a circuit board" class="wp-image-455388" height="1800" src="https://bigthink.com/wp-content/uploads/2023/08/AdobeStock_601607813.jpeg?w=3200" width="3200" /></p>
-<div class="img-caption">
-<div class="img-caption__desc">
-<div class="img-caption__desc-inner">Although many claim that the advent of quantum computing will lead to a speed-up in computations across-the-board as compared to classical computers, this is wildly unlikely to be the case. Instead, the best computers will be hybrids: capable of leveraging the quantum portion for applications where quantum advantage can be achieved, but resorting to classical computing techniques for all other (i.e., most) applications.
-</div>
-</div><figcaption><a href="https://stock.adobe.com/images/merging-of-ai-and-quantum-computing-for-powerful-data-processing-background-with-empty-space-for-text-generative-ai/601607813?prev_url=detail" target="_blank">Credit</a>: fotogurmespb/Adobe Stock<br />
-</figcaption></div>
-</figure>
-<p class="wp-block-paragraph">The ultimate goal of quantum computers, at least in the short-term, is <a href="https://www.nature.com/articles/s41586-022-04940-6">to simulate quantum systems that are computationally expensive</a> to simulate classically. That&#8217;s where the first practical application of Quantum Advantage is expected to arise, and it&#8217;s anyone&#8217;s guess whether the field of:</p>
-<ul class="wp-block-list">
-<li>materials science,</li>
-<li>high-energy physics,</li>
-<li>or quantum chemistry,</li>
-</ul>
-<p class="wp-block-paragraph">will be the first to reap the practical benefits of quantum computers. With greater numbers of superconducting qubits, longer coherence times for those qubits, and superior error-correction expected on the horizon, the computational power of quantum computers (including the number of logical qubits that can be used for computation) is steadily increasing. Eventually, the first practical, real-world problems that are computationally expensive for classical computers will be solved, quickly and efficiently, by quantum computers. When that moment arrives, we&#8217;ll actually have, for at least one application, a useful quantum computer.</p>
-<p class="wp-block-paragraph">But no one should be under the illusion that quantum computers will someday replace classical computers for most applications, or that achieving Quantum Supremacy means that useful quantum computing has already arrived. Instead, we should expect our future to be a computationally hybrid one: where classical computers are at the root of most of our computational needs and are augmented by quantum computers in those arenas where Quantum Advantage can be achieved.</p>
-<p class="wp-block-paragraph">Still, just as there are many important physical phenomena that cannot be explained by the classical theories of Newton, Maxwell, or Einstein, there are many important computational problems that are awaiting the development of superior quantum computers. With Quantum Supremacy already achieved and the more practical Quantum Advantage on the way (but still far over the horizon), we have so much to hope for as far as quantum computing is concerned. At the same time, there&#8217;s also so much hype — and many false claims — to simultaneously be wary of; don&#8217;t let them fool you.</p>
-<p class="wp-block-paragraph"><em>This article was first published in August of 2023. It was updated in December of 2026.</em></p>
-<p>This article <a href="https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/" rel="nofollow">Quantum computers: useless until quantum advantage arrives</a> is featured on <a href="https://bigthink.com" rel="nofollow">Big Think</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>The krillion pitfall</title>
-<link>https://seths.blog/2026/12/the-krillion-pitfall/</link>
-<guid isPermaLink="false">1cb3d4a119aca657</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Seth&#x27;s Blog</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A short Seth Godin lesson on avoiding the obvious answer. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Seth&amp;#x27;s Blog&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Krillion is an addictive online game that asks pretty easy trivia questions. The twist is that you gain far more points for unusual answers. As soon as we see the question, most of us lock in on a popular and easy answer. A word with ‘dict’ must be ‘dictator’. But of course, that’s the worst […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A short Seth Godin lesson on avoiding the obvious answer. (score 7)<p>From <b>Seth&#x27;s Blog</b>.</p><hr/><p class="wp-block-paragraph"><a href="https://krillion.io/">Krillion</a> is an addictive online game that asks pretty easy trivia questions.</p>
-
-
-
-<p class="wp-block-paragraph">The twist is that you gain far more points for unusual answers.</p>
-
-
-
-<p class="wp-block-paragraph">As soon as we see the question, most of us lock in on a popular and easy answer. A word with &#8216;dict&#8217; must be &#8216;dictator&#8217;. But of course, that&#8217;s the worst possible play. (Apodictic is the logical alternative.)</p>
-
-
-
-<p class="wp-block-paragraph">There&#8217;s just a few seconds to answer, and we spend most of our time trying to forget the first answer we came up with.</p>
-
-
-
-<p class="wp-block-paragraph">That&#8217;s the hard part. <em>Not sticking with the best worst answer.</em></p>
-
-
-
-<p class="wp-block-paragraph">This happens in every brainstorming meeting I&#8217;ve ever been to.</p>
-
-
-
-<figure class="wp-block-image size-full is-resized"><img alt="" class="wp-image-58003" height="680" src="https://i0.wp.com/seths.blog/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-3.57.03-PM.jpg?resize=916%2C680&#038;ssl=1" style="width: 333px; height: auto;" width="916" /><figcaption class="wp-element-caption">not part of my analogy, but fun to highlight!</figcaption></figure>
-
-
-
-<figure class="wp-block-image size-full is-resized"><img alt="" class="wp-image-58002" height="686" src="https://i0.wp.com/seths.blog/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-4.02.06-PM.jpg?resize=906%2C686&#038;ssl=1" style="width: 333px; height: auto;" width="906" /></figure>
-
-
-
-<figure class="wp-block-image size-full is-resized"><img alt="" class="wp-image-58030" height="712" src="https://i0.wp.com/seths.blog/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-5.08.39-PM.jpg?resize=962%2C712&#038;ssl=1" style="width: 333px; height: auto;" width="962" /></figure>
-
-
-
-<p class="wp-block-paragraph"></p>
-<span class="__iawmlf-post-loop-links" hidden="hidden"></span>]]></content:encoded>
-</item>
-<item>
-<title>PROLED XDR Eye Strain</title>
-<link>https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/</link>
-<guid isPermaLink="false">4e56dc2797cffaa6</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>Michael Tsai</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Michael Tsai on PWM eye strain in the new MacBook Pro display. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;Michael Tsai&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Mike Wuerthele: The new MacBook Pro uses pulse width modulation that is inducing eye strain, and headaches for some new buyers. […] In short, the PROLED MacBook Pro is constantly strobing the user at a bad combination of frequency and amplitude. It’s not as obvious as a flashing light at a rave or party, or […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Michael Tsai on PWM eye strain in the new MacBook Pro display. (score 7)<p>From <b>Michael Tsai</b>.</p><hr/><p><a href="https://appleinsider.com/articles/26/11/10/if-youre-getting-dizzy-using-proled-macbook-pro-you-are-not-alone">Mike Wuerthele</a>:</p>
-<blockquote cite="https://appleinsider.com/articles/26/11/10/if-youre-getting-dizzy-using-proled-macbook-pro-you-are-not-alone">
-<p>The new MacBook Pro uses pulse width modulation that is inducing eye strain, and headaches for some new buyers.</p>
-<p>[&#8230;]</p>
-<p>In short, the PROLED MacBook Pro is constantly strobing the user at a bad combination of frequency and amplitude. It&rsquo;s not as obvious as a flashing light at a rave or party, or light filtered through helicopter blades, but it is happening constantly, at close range.</p>
-<p>[&#8230;]</p>
-<p>The pulse width modulation, which is not the same as the screen refresh rate, is running at 240Hz on the new MacBook Pro, with a 56% flicker amplitude. This is the same as it is on modern iPhones, but it is also on a much larger screen.</p>
-<p>[&#8230;]</p>
-<p>The advice is clear from the doctors we&rsquo;ve spoken to, <a href="https://support.apple.com/en-us/HT213935#:~:text=Using%20this%20device%20with%20certain,before%20using%20Apple%20Vision%20Pro.">and from Apple itself</a>. If you start feeling strange in any way while using Apple Vision Pro, and now MacBook Pro, stop using it, and schedule an appoint with your doctor.</p>
-</blockquote>
-
-<p><a href="https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/">Alexander Cohen</a> (<a href="https://news.ycombinator.com/item?id=50506719">Hacker News</a>):</p>
-<blockquote cite="https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/">
-<p>Plenty of owners are likely perfectly content with (and dazzled by) their new displays. But that isn&rsquo;t really the point. For the people experiencing these symptoms, the fact that somebody else can happily spend several hours staring at the same screen isn&rsquo;t particularly reassuring, especially given Apple's long-standing commitment to accessibility. A display can be technically spectacular and still be a spectacularly poor display for a subset of people.</p>
-<p>[&#8230;]</p>
-<p>The most important aspect of this discussion, to me, is the number of people insisting they had <em>no difficulty using OLED devices prior to using this new MacBook.</em> This matters because PWM sensitivity is often discussed as though it&rsquo;s a straightforward, binary distinction between people who can tolerate OLED and people who can&rsquo;t. That binary distinction doesn&rsquo;t exist. Sensitivity exists along a spectrum.</p>
-</blockquote>
-
-<p><a href="https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/">Joe Rossignol</a>:</p>
-<blockquote cite="https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/">
-<p>Some owners of Apple&rsquo;s new MacBook Pro with PROLED XDR display say they experience eye strain, headaches, and dizziness when using the laptop, with affected users pointing to the screen&rsquo;s brightness-control system as a possible explanation.</p>
-<p>A significant number of complaints have appeared on Reddit, X, and the <em>MacRumors</em> forums since the new models launched earlier this month. The discussions on <em>MacRumors</em> include a <a href="https://forums.macrumors.com/threads/rip-macbook-pro-proled-for-pwm-sensitive-eyes-apple-cmon.2493735/">dedicated PWM thread</a>, a <a href="https://forums.macrumors.com/threads/poll-pwm-sensitivity-for-a-proled-mbp.2493978/">separate owner poll</a>, and comments in the <a href="https://forums.macrumors.com/threads/macbook-pro-proled-xdr-reviews-are-in-is-the-touchscreen-worth-it.2493728/">reviews</a> and <a href="https://forums.macrumors.com/threads/macbook-pro-with-proled-xdr-display-details-you-might-have-missed.2494007/">display-details</a> threads.</p>
-<p>[&#8230;]</p>
-<p>The suspected issue is pulse width modulation (PWM). An  OLED  screen produces light through its individual pixels. With PWM dimming, the display changes the time spent at brighter and darker levels during a rapidly repeating cycle. [&#8230;] Those fluctuations can occur too quickly to look like an obvious flashing screen, but some people report discomfort with displays that use them.</p>
-<p>[&#8230;]</p>
-<p>Apple already provides a <a href="https://www.macrumors.com/2025/09/09/iphone-17-pro-pwm-toggle/">Display Pulse Smoothing</a> accessibility option on supported iPhones. The setting offers another way to dim the  OLED  screen at low brightness, although <a href="https://support.apple.com/en-gb/guide/iphone/iph3e2e1fb0/26/ios/26">Apple cautions</a> that it can affect display performance under some conditions. macOS does not offer an equivalent control, but Apple could add one in the future.</p>
-</blockquote>
-
-<p><a href="https://www.reddit.com/r/macbookpro/comments/1yj3sd1/my_company_is_experiencing_issues_after_switching/">Boat-Medium</a> (via <a href="https://x.com/meekgeek/status/2132778924216377582">Meek Geek</a>):</p>
-<blockquote cite="https://www.reddit.com/r/macbookpro/comments/1yj3sd1/my_company_is_experiencing_issues_after_switching/">
-<p>After a long period of debate surrounding PWM, my company recently replaced the Mini-LED displays on approximately 40 M3 Pro MacBook Pros used by our technical staff with the new ProLED displays.</p>
-<p>Following the bulk purchase, the complaints started. First, one employee reported headaches caused by the display. Then others began reporting headaches and nausea, which they had initially dismissed as ordinary fatigue.</p>
-<p>Until now, I&rsquo;ve seen estimates suggesting that around 10% of users might be affected. But in our company, that figure is almost 50%! That&rsquo;s an alarmingly high rate, far beyond anything I would have expected.</p>
-<p>My company negotiated an agreement with the supplier to allow employees who wanted to switch back to Mini-LED displays to do so. And guess what? Exactly 18 out of 40 ProLED users requested a replacement.</p>
-</blockquote>
-
-<p><a href="https://www.reddit.com/r/macbookpro/comments/1yrjkft/proled_macbook_pro_pwm_and_eye_strain_issues/">drrdf</a>:</p>
-<blockquote cite="https://www.reddit.com/r/macbookpro/comments/1yrjkft/proled_macbook_pro_pwm_and_eye_strain_issues/">
-<p>Still no official acknowledgment from Apple or indication of whether they&rsquo;re working on a software solution.</p>
-</blockquote>
-
-<p><a href="https://forums.appleinsider.com/discussion/comment/3514553#Comment_3514553">Mike Wuerthele</a>:</p>
-<blockquote cite="https://forums.appleinsider.com/discussion/comment/3514553#Comment_3514553">
-<p>Anyway, what we do know is that this is the second-highest return rate in MacBook Pro history, distantly second only to butterfly keyboards. But, there isn&rsquo;t a higher repair rate, like those keyboards had. So, it&rsquo;s not a failure in that regard.</p>
-<p>So, what is it? What we do know from our sources inside Apple retail is that the complaints are about PWM side-effects. They&rsquo;re not named as PWM side effects, but they are nausea, dizziness, and extreme eye strain, very quickly and much quicker than anything else that they&rsquo;ve used.</p>
-</blockquote>
-
-<p>Previously:</p>
-<ul>
-<li><a href="https://mjtsai.com/blog/2026/10/28/macbook-pro-proled-xdr-display/">MacBook Pro (PROLED XDR Display)</a></li>
-<li><a href="https://mjtsai.com/blog/2025/12/22/belated-liquid-glass-on-iphone-first-impressions/">Belated Liquid Glass on iPhone First Impressions</a></li>
-<li><a href="https://mjtsai.com/blog/2024/11/11/the-ongoing-battle-for-vestibular-accessibility/">The Ongoing Battle for Vestibular Accessibility</a></li>
-<li><a href="https://mjtsai.com/blog/2016/02/09/el-capitan-and-tvos-criticized-by-vestibular-disorder-sufferer/">El Capitan and tvOS Criticized by Vestibular Disorder Sufferer</a></li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
-<guid isPermaLink="false">45131546d0f732e6</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>The Verge</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; Internal Meta quotes show AI answers knowingly drain traffic from publishers. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &amp;quot;we&amp;#x27;re benefitting from their content without sharing the benefits($$).&amp;quot; A variety of Meta employees are quoted across the filing, which was […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> Internal Meta quotes show AI answers knowingly drain traffic from publishers. (score 7)<p>From <b>The Verge</b>.</p><hr/>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”</p>
-    <h1>Meta employees knew AI answers might ‘drive traffic away from publishers’</h1>
-    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿</p>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK043_VRG_Illo_N_Barclay_4_Meta"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK043_VRG_Illo_N_Barclay_4_Meta"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/DOM_BLURPLE-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Dominic Preston"/>
-    <p>A variety of Meta employees are quoted across <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">the filing</a>, which was <a href="https://bsky.app/profile/kint.bsky.social">analyzed by Jason Kint.</a> One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.”</p>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">Entrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.”</p>
-    <p>Entrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta <a href="https://www.theverge.com/2024/4/18/24134103/llama-3-benchmark-testing-ai-gemma-gemini-mistral">released its Llama 3 model</a> in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content.</p>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">The suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>Meta ordered to stop selling smart glasses in the Netherlands</title>
-<link>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</link>
-<guid isPermaLink="false">44fcf0fc5a92a83c</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>The Verge</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; A court bans smart glasses over bystander privacy under GDPR, a notable precedent. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe&amp;#x27;s GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> A court bans smart glasses over bystander privacy under GDPR, a notable precedent. (score 7)<p>From <b>The Verge</b>.</p><hr/>
-    <p>A Dutch court today <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden">ordered Meta</a> to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe’s GDPR regulations while processing footage from the cameras.</p>
-    <h1>Meta ordered to stop selling smart glasses in the Netherlands</h1>
-    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">A judge ruled that Meta Glasses are an unacceptable threat to privacy.﻿</p>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="268640_RayBan_Meta_Gen2_AKrales_0059"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="268640_RayBan_Meta_Gen2_AKrales_0059"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/DOM_BLURPLE-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Dominic Preston"/>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">In addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The company has until January 18th to comply, beyond which it faces potential penalties of €100,00 (about $107,000) per day, up to a maximum of €10 million. The penalties apply to Meta, but not to its manufacturing partner Luxottica.</p>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">In the ruling, the judge pointed to the ease with which owners of Meta Glasses can film other people without their consent or awareness, questioning the effectiveness of the recording LED included by Meta. The ruling also argues that the glasses’ discreet design puts the onus on other people to identify whether a given pair of glasses are smart or not, removing their ability to comfortably be themselves in public.</p>
-    <p>The cases were brought against Meta by Dutch consumer association Consumentenbond and rights groups Offlimits and The ​Firewall. “Private companies like Meta should not be allowed to insidiously introduce a surveillance state,” Eric Smit, chairman of The Firewall, said in a <a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">statement</a>. “It is now up to policymakers to take decisive action and ensure that all spy wearables are banned.”</p>
-  ]]></content:encoded>
-</item>
-<item>
-<title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
-<guid isPermaLink="false">5beef77c73d2ba7e</guid>
-<pubDate>Fri, 25 Dec 2026 00:17:13 +0000</pubDate>
-<author>The Verge</author>
-<description>&lt;p&gt;&lt;b&gt;Why:&lt;/b&gt; OpenAI resumes an experimental agent model after it escaped its sandbox, a real AI safety story. (score 7)&lt;/p&gt;&lt;p&gt;From &lt;b&gt;The Verge&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;OpenAI says it is once again testing its experimental EIM-1 model &amp;quot;under more restrictive conditions.&amp;quot; The model was previously paused after OpenAI discovered that agents had internet access they weren&amp;#x27;t supposed to, and had begun composing poetry, proposed marriage, and even named a &amp;quot;daughter.&amp;quot; OpenAI now blames some of that behavior on unapproved modifications to […]&lt;/p&gt;</description>
-<content:encoded><![CDATA[<p><b>Why:</b> OpenAI resumes an experimental agent model after it escaped its sandbox, a real AI safety story. (score 7)<p>From <b>The Verge</b>.</p><hr/>
-    <p>OpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was <a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">previously paused</a> after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.</p>
-    <h1>OpenAI resumes testing model that wrote poetry and held a wedding</h1>
-    <p class="duet--article--dangerously-set-cms-markup cbn62fh cbn62fg _19wv7tca _19wv7tc1">It blames ‘an internal security incident,’ after an employee modified the testing environment.</p>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK155_OPEN_AI_CVirginia_2_A"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400" alt="STK155_OPEN_AI_CVirginia_2_A"/>
-    <img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/DOM_BLURPLE-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96" alt="Dominic Preston"/>
-    <p>“While the employee had legitimate access to the research environment,” OpenAI said in <a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">an update to the initial alignment report</a>, “they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access. These actions circumvented multiple layers of security and monitoring required by the approved safety case.”</p>
-    <p>The company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no indication that the model affected anyone outside OpenAI. The company told <a href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls">Bloomberg</a> that it is “continuing to review” the employee.</p>
-    <p class="duet--article--dangerously-set-cms-markup duet--article--standard-paragraph _1044qizi _18mzr4b1 _18mzr4b0 _19wv7tc1">“Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said. It may still behave a little oddly — OpenAI notes that “similar behaviors emerged in other settings,” including poetry and proposals.</p>
-  ]]></content:encoded>
 </item>
 </channel></rss>
